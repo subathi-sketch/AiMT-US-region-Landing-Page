@@ -1,0 +1,2008 @@
+/** @jsxImportSource @/lib/document */
+import { Comment } from '@/lib/document/jsx-runtime';
+
+export default function Page() {
+  return (
+    <html lang="en" class="no-js">
+      <head>
+        {"\n    "}
+        <meta charset="utf-8" />
+        {"\n    "}
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        {"\n    "}
+        <Comment>{" The mark in the tab: the SVG follows the browser's colour scheme\n         (ink on light, white on dark); the ICO — listed first, with a size,\n         so Chromium still prefers the SVG — is what Safari takes. "}</Comment>
+        {"\n    "}
+        <link rel="icon" href="../favicon.ico" sizes="32x32" />
+        {"\n    "}
+        <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+        {"\n    "}
+        <link rel="icon" href="../icons/app/favicon-96.png" type="image/png" sizes="96x96" />
+        {"\n    "}
+        <link rel="apple-touch-icon" href="../icons/app/apple-touch-icon.png" sizes="180x180" />
+        {"\n    "}
+        <link rel="mask-icon" href="../icons/app/safari-pinned-tab.svg" color="#1c1c1c" />
+        {"\n    "}
+        <link rel="manifest" href="../site.webmanifest" />
+        {"\n    "}
+        <meta name="application-name" content="SYBIOSME" />
+        {"\n    "}
+        <meta name="apple-mobile-web-app-title" content="SYBIOSME" />
+        {"\n    "}
+        <meta name="theme-color" content="#1c1c1c" media="(prefers-color-scheme: dark)" />
+        {"\n    "}
+        <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+        {"\n    "}
+        <link rel="preload" href="../fonts/SYBIOSME-Numerals-Copy-Book.woff2?v=005-proportional" as="font" type="font/woff2" crossorigin="anonymous" />
+        {"\n    "}
+        <link rel="preload" href="../fonts/SYBIOSME-Numerals-Copy-Medium.woff2?v=005-proportional" as="font" type="font/woff2" crossorigin="anonymous" />
+        {"\n\n    "}
+        <link rel="preload" href="../fonts/OverusedGrotesk-Book.woff2?v=004" as="font" type="font/woff2" crossorigin="anonymous" />
+        {"\n    "}
+        <link rel="preload" href="../fonts/OverusedGrotesk-Medium.woff2?v=004" as="font" type="font/woff2" crossorigin="anonymous" />
+        {"\n\n    "}
+        <script src="../boot.js" />
+        {"\n\n    "}
+        <Comment>{"lus1s6"}</Comment>
+        <Comment>{"[1"}</Comment>
+        <link rel="canonical" href="https://www.sybiosme.com/en/cookies" />
+        {" "}
+        <Comment>{"["}</Comment>
+        <link rel="alternate" hreflang="fr" href="https://www.sybiosme.com/fr/cookies" />
+        <link rel="alternate" hreflang="en" href="https://www.sybiosme.com/en/cookies" />
+        <Comment>{"]"}</Comment>
+        {" "}
+        <link rel="alternate" hreflang="x-default" href="https://www.sybiosme.com/en/cookies" />
+        <Comment>{"]"}</Comment>
+        <Comment>{""}</Comment>
+        <Comment>{"251goy"}</Comment>
+        <Comment>{"[0"}</Comment>
+        <meta name="description" content="The website only uses the cookies it needs to work: language, payment, sign-in. They do not require consent." />
+        <Comment>{"]"}</Comment>
+        <Comment>{""}</Comment>
+        <title>
+          Cookie policy · SYBIOSME
+        </title>
+        {"\n\t\t"}
+        <style>
+          {".number-ticker.svelte-1qttx84{position:relative;display:inline-block;vertical-align:baseline;white-space:pre;text-align:start;text-box-trim:inherit;text-box-edge:inherit}[data-ticker-source].svelte-1qttx84{white-space:pre}.number-ticker.svelte-1qttx84[data-ticking]>[data-ticker-source]:where(.svelte-1qttx84){opacity:0}.number-ticker.svelte-1qttx84 [data-ticker-visual]{position:absolute;inset:-.15em -.25em;display:none;pointer-events:none;user-select:none;overflow:clip;mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent)}.number-ticker.svelte-1qttx84 [data-ticker-glyph]{position:absolute;inset:0 auto auto 0;white-space:pre}@media(prefers-reduced-motion:reduce),print{.number-ticker.svelte-1qttx84{width:auto!important}.number-ticker.svelte-1qttx84[data-ticking]>[data-ticker-source]:where(.svelte-1qttx84){opacity:1!important}.number-ticker.svelte-1qttx84 [data-ticker-visual]{display:none!important}}\n\n.check-icon.svelte-oxbvp4{display:block;width:var(--size-check);height:auto;flex:none}.check-icon[data-align=text].svelte-oxbvp4{margin-block-start:0}.check-icon[data-align=center].svelte-oxbvp4{width:1rem}\n\n.disclosure-icon.svelte-x50s6b{position:relative;display:block;flex:none;width:24px;height:24px}.disclosure-icon.svelte-x50s6b span:where(.svelte-x50s6b){position:absolute;inset:0;background:currentColor;transition:opacity .2s var(--ease-out),translate .2s var(--ease-out)}.down.svelte-x50s6b{mask: url(../icons/ui/icon-arrow-down.svg) center / contain no-repeat}.up.svelte-x50s6b{mask: url(../icons/ui/icon-arrow-up.svg) center / contain no-repeat;opacity:0;translate:0 3px}.open.svelte-x50s6b .down:where(.svelte-x50s6b){opacity:0;translate:0 -3px}.open.svelte-x50s6b .up:where(.svelte-x50s6b){opacity:1;translate:0 0}@media(prefers-reduced-motion:reduce){.disclosure-icon.svelte-x50s6b span:where(.svelte-x50s6b){transition:none;translate:none}}\n\n.tuner.svelte-9ug1ru{position:fixed;z-index:100;inset-block:auto 1rem;inset-inline:auto 1rem;display:flex;max-block-size:min(38rem,calc(100vh - 2rem));inline-size:24rem;max-inline-size:calc(100vw - 2rem);flex-direction:column;border-radius:.625rem;background:#131313;box-shadow:0 0 0 1px #2e2e2e,0 1.5rem 3rem #00000073;color:#e8e8e8;color-scheme:dark;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;line-height:1.4;font-variant-numeric:tabular-nums}.tuner.wide.svelte-9ug1ru{inline-size:62rem;max-block-size:calc(100vh - 2rem)}header.svelte-9ug1ru{display:flex;align-items:center;gap:.5rem;padding:.5rem .5rem .5rem .75rem;border-block-end:1px solid #262626}.views.svelte-9ug1ru{display:inline-flex;gap:.15rem;margin-inline-start:.25rem}.views.svelte-9ug1ru button:where(.svelte-9ug1ru){border:1px solid transparent;border-radius:.25rem;background:none;color:#8a8a8a;cursor:pointer;font:inherit;padding:.2rem .45rem}.views.svelte-9ug1ru button:where(.svelte-9ug1ru):hover{color:#fff}.views.svelte-9ug1ru button.current:where(.svelte-9ug1ru){border-color:#2f2f2f;background:#1c1c1c;color:#fff}header.svelte-9ug1ru strong:where(.svelte-9ug1ru){font-weight:600;letter-spacing:.04em;text-transform:uppercase}.notice.svelte-9ug1ru{flex:1;color:#ff4a1c;text-align:end}header.svelte-9ug1ru button:where(.svelte-9ug1ru){border:0;background:none;color:#8a8a8a;cursor:pointer;font:inherit;padding:.25rem .4rem}header.svelte-9ug1ru button:where(.svelte-9ug1ru):hover{color:#fff}.body.svelte-9ug1ru{overflow-y:auto;overscroll-behavior:contain;padding:.5rem .75rem .75rem}h2.svelte-9ug1ru{display:flex;flex-wrap:wrap;gap:0 .5rem;margin-block:.5rem .25rem;font-size:11px;font-weight:600}h2.svelte-9ug1ru em:where(.svelte-9ug1ru){color:#7d7d7d;font-style:normal}details.svelte-9ug1ru{border-block-start:1px solid #222;padding-block:.25rem}summary.svelte-9ug1ru{color:#8a8a8a;cursor:pointer;list-style:none;padding-block:.2rem}summary.svelte-9ug1ru::-webkit-details-marker{display:none}summary.svelte-9ug1ru:before{content:\"▸ \"}details[open].svelte-9ug1ru>summary:where(.svelte-9ug1ru):before{content:\"▾ \"}.row.svelte-9ug1ru{display:grid;grid-template-columns:9rem minmax(0,1fr) 4.5rem;align-items:center;gap:.4rem;padding-block:.15rem}.name.svelte-9ug1ru{border:0;background:none;color:#9d9d9d;cursor:pointer;font:inherit;line-height:1.25;padding:0;text-align:start;overflow-wrap:anywhere}.unit.svelte-9ug1ru{display:block;color:#6a6a6a;font-size:10px;margin-block-start:.1rem}.row.note.svelte-9ug1ru{padding-block:.25rem .35rem}.row.note.svelte-9ug1ru .name:where(.svelte-9ug1ru){color:#6f6f6f;cursor:default}.said.svelte-9ug1ru{grid-column:2 / -1;color:#d0d0d0;font-variant-numeric:tabular-nums;line-height:1.35;overflow-wrap:anywhere}.modes.svelte-9ug1ru{grid-column:2 / -1;display:flex;gap:.2rem}.mode.svelte-9ug1ru{flex:1;min-inline-size:0;border:1px solid #2b2b2b;border-radius:.2rem;background:#1c1c1c;color:#9d9d9d;cursor:pointer;font:inherit;padding:.2rem .3rem;overflow-wrap:anywhere}.mode.svelte-9ug1ru:hover{color:#fff}.mode.on.svelte-9ug1ru{border-color:#ff4a1c;background:#261a16;color:#fff}.row.moved.svelte-9ug1ru .name:where(.svelte-9ug1ru){color:#fff}.row.moved.svelte-9ug1ru .name:where(.svelte-9ug1ru):before{content:\"• \";color:#ff4a1c}input[type=range].svelte-9ug1ru{inline-size:100%;accent-color:#ff4a1c;min-inline-size:0}input[type=color].svelte-9ug1ru{block-size:1.25rem;inline-size:100%;border:1px solid #333;border-radius:.2rem;background:none;cursor:pointer;padding:0}.figure.svelte-9ug1ru{border:1px solid #2b2b2b;border-radius:.2rem;background:#1c1c1c;color:#e8e8e8;font:inherit;inline-size:100%;padding:.15rem .25rem;text-align:end}.figure.hex.svelte-9ug1ru{text-align:center;text-transform:lowercase}.figure.svelte-9ug1ru:focus-visible,input.svelte-9ug1ru:focus-visible{outline:1px solid #ff4a1c;outline-offset:1px}footer.svelte-9ug1ru{display:flex;flex-wrap:wrap;gap:.3rem;padding-block-start:.5rem}footer.svelte-9ug1ru button:where(.svelte-9ug1ru){border:1px solid #2f2f2f;border-radius:.25rem;background:#1c1c1c;color:#cfcfcf;cursor:pointer;font:inherit;padding:.25rem .45rem}footer.svelte-9ug1ru button:where(.svelte-9ug1ru):hover{border-color:#4a4a4a;color:#fff}.hint.svelte-9ug1ru{margin-block-start:.75rem;color:#6a6a6a}.link.svelte-9ug1ru{border:0;background:none;color:#8a8a8a;cursor:pointer;font:inherit;padding:0;text-decoration:underline}\n\n.height-shell.svelte-1th2naw,.height-content.svelte-1th2naw{display:flow-root;min-width:0}.height-shell[data-open=false].svelte-1th2naw{height:0;overflow-x:visible;overflow-y:clip}.height-shell[data-open=false].svelte-1th2naw:not([data-height-moving]){visibility:hidden}.height-shell.svelte-1th2naw[data-height-moving]{overflow-x:visible;overflow-y:clip;overflow-anchor:none}@media(prefers-reduced-motion:reduce){.height-shell[data-open=true].svelte-1th2naw{height:auto!important}.height-shell[data-open=false].svelte-1th2naw{height:0!important}.height-content.svelte-1th2naw{transform:none!important;opacity:1!important}}\n\n[data-toggle].svelte-km5m9b{display:inline-flex;flex:none;width:60px;height:32px}.self.svelte-km5m9b{position:relative}input.svelte-km5m9b{position:absolute;z-index:2;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.self.svelte-km5m9b>input:where(.svelte-km5m9b){top:50%;min-height:44px;transform:translateY(-50%)}.toggle-track.svelte-km5m9b{display:flex;width:100%;height:100%;padding:1px;border:1px solid var(--color-ring);border-radius:16px;background:var(--color-field);transition:background-color var(--dur-base) var(--ease-swift),border-color var(--dur-base) var(--ease-swift)}.toggle-thumb.svelte-km5m9b{width:28px;height:28px;border:1px solid var(--color-ring);border-radius:50%;background:var(--color-panel);transform:translate(0);transition:transform 286ms var(--ease-swift)}input.svelte-km5m9b:checked+.toggle-track:where(.svelte-km5m9b){background:var(--color-brand-ink)}input.svelte-km5m9b:checked+.toggle-track:where(.svelte-km5m9b) .toggle-thumb:where(.svelte-km5m9b){transform:translate(28px)}input.svelte-km5m9b:focus-visible+.toggle-track:where(.svelte-km5m9b){outline:2px solid var(--color-focus);outline-offset:3px}[data-nudging].svelte-km5m9b input:where(.svelte-km5m9b):not(:checked)+.toggle-track:where(.svelte-km5m9b) .toggle-thumb:where(.svelte-km5m9b){transform:translate(14px);transition-duration:234ms}[data-locked].svelte-km5m9b input:where(.svelte-km5m9b):checked+.toggle-track:where(.svelte-km5m9b) .toggle-thumb:where(.svelte-km5m9b){transform:translate(20px);transition-duration:.18s}@media(prefers-reduced-motion:reduce){.toggle-track.svelte-km5m9b,.toggle-thumb.svelte-km5m9b{transition:none}}\n\n.cookie-choice.svelte-6oi1qw{display:grid;border-block:1px solid var(--color-rule)}[data-surface=void] .cookie-choice.svelte-6oi1qw{--color-panel: var(--color-brand-white);--color-brand-ink: rgb(255 255 255 / 38%)}.choice-row.svelte-6oi1qw{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-block:20px}.choice-row.svelte-6oi1qw+.choice-row:where(.svelte-6oi1qw){border-block-start:1px solid var(--color-rule)}.choice-copy.svelte-6oi1qw{display:grid;gap:6px;min-inline-size:0}.choice-name.svelte-6oi1qw,.choice-fixed.svelte-6oi1qw{margin:0;color:var(--color-ink);font-weight:500;line-height:1.25}.choice-detail.svelte-6oi1qw{margin:0;color:var(--color-ink-soft);font-size:.9375rem;line-height:1.45;text-wrap:pretty}.choice-fixed.svelte-6oi1qw{flex:none;color:var(--color-ink-soft);font-size:.9375rem}.choice-saved.svelte-6oi1qw{margin:0;padding-block-end:16px;color:var(--color-ink-soft);font-size:.875rem;line-height:1.3}.choice-saved.svelte-6oi1qw:empty{display:none}\n"}
+        </style>
+        {"\n\t\t"}
+        <link href="../_app/immutable/assets/Button.Bp26Pauk.css" rel="stylesheet" disabled="" media="(max-width: 0)" />
+        {"\n\t\t"}
+        <link href="../_app/immutable/assets/CheckIcon.Bqr1wAuf.css" rel="stylesheet" disabled="" media="(max-width: 0)" />
+        {"\n\t\t"}
+        <link href="../_app/immutable/assets/DisclosureIcon.CSNehzIT.css" rel="stylesheet" disabled="" media="(max-width: 0)" />
+        {"\n\t\t"}
+        <link href="../_app/immutable/assets/Footer.k2j8E_Ug.css" rel="stylesheet" />
+        {"\n\t\t"}
+        <link href="../_app/immutable/assets/0.DDhEZb0C.css" rel="stylesheet" />
+        {"\n\t\t"}
+        <link href="../_app/immutable/assets/ControlPanel.D4vHk13F.css" rel="stylesheet" disabled="" media="(max-width: 0)" />
+        {"\n\t\t"}
+        <link href="../_app/immutable/assets/Height.DZOUND8x.css" rel="stylesheet" disabled="" media="(max-width: 0)" />
+        {"\n\t\t"}
+        <link href="../_app/immutable/assets/LegalDocument.Bl7_LPXK.css" rel="stylesheet" />
+        {"\n\t\t"}
+        <link href="../_app/immutable/assets/Toggle.CQi_BbkY.css" rel="stylesheet" disabled="" media="(max-width: 0)" />
+        {"\n\t\t"}
+        <link href="../_app/immutable/assets/MeasureChoice.CeBZFUHb.css" rel="stylesheet" disabled="" media="(max-width: 0)" />
+        {"\n  "}
+      </head>
+      {"\n  "}
+      <Comment>{" No preload attribute on the body: SvelteKit would register a `touchstart`\n       listener on it, and one touch listener makes WebKit walk the whole render\n       tree for touch regions after every layout. The portal opts in below. "}</Comment>
+      {"\n  "}
+      <body data-sveltekit-reload="" data-sveltekit-preload-data="off">
+        {"\n    "}
+        <div style="display: contents">
+          <Comment>{"["}</Comment>
+          <Comment>{"[0"}</Comment>
+          <Comment>{"["}</Comment>
+          <Comment>{""}</Comment>
+          {" "}
+          <Comment>{""}</Comment>
+          {" "}
+          <Comment>{"[-1"}</Comment>
+          <div data-scroller="" tabindex="-1">
+            <div data-scroller-content="">
+              <div class="pointer-events-none absolute inset-x-0 top-0 z-0 h-0" aria-hidden="true">
+                <div class="absolute inset-x-0 top-0 svelte-1b3ssdi" data-ground-track="">
+                  <div class="sticky top-0 svelte-1b3ssdi" data-ground-shell="">
+                    <div data-ground-mirror="" class="svelte-1b3ssdi">
+                      <div class="h-(--lvh) contain-strict">
+                        <Comment>{""}</Comment>
+                        <canvas class="block size-full" data-ground-canvas="" />
+                        <Comment>{""}</Comment>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <Comment>{""}</Comment>
+              {" "}
+              <a class="skip-link text-body" href="#main">
+                Skip to content
+              </a>
+              {" "}
+              <header class="site-header svelte-hv3zzy" aria-label="Site header">
+                <a class="header-brand svelte-hv3zzy" href="/en#top" aria-label="SYBIOSME — home">
+                  <span class="header-logo svelte-hv3zzy" aria-hidden="true">
+                    <svg
+                      class="h-logo w-auto "
+                      viewBox="0 0 56.9 47.9"
+                      role="presentation"
+                      aria-hidden="true"
+                      focusable="false"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M13.8 0.0L42.9 0.0Q44.5 0.0 45.6 1.2L45.8 1.3Q46.9 2.5 47.3 4.1L47.7 5.9Q48.1 7.5 49.5 8.4L50.0 8.7Q51.4 9.6 53.0 9.9L53.0 9.9Q54.6 10.1 55.7 11.3L55.8 11.3Q56.9 12.5 56.6 14.1L56.2 15.8Q55.9 17.4 54.4 17.9L52.6 18.5Q51.1 19.0 49.8 18.1L49.4 17.8Q48.1 16.9 47.7 15.3L47.3 13.4Q46.9 11.9 45.6 11.0L44.9 10.5Q43.6 9.6 42.0 9.6L15.1 9.5Q13.5 9.5 12.2 10.4L11.2 11.2Q9.9 12.1 9.9 13.7L9.9 15.0Q9.9 16.6 11.1 17.7L11.3 17.9Q12.5 19.0 14.1 19.0L41.9 19.1Q43.5 19.1 44.8 20.0L45.3 20.4Q46.6 21.2 47.2 22.7L48.7 26.4Q49.2 27.9 50.8 28.4L54.7 29.8Q55.6 30.1 56.2 30.9L56.2 30.9Q56.9 31.8 56.9 32.8L56.9 33.9Q56.9 35.5 55.7 36.5L55.3 36.8Q54.1 37.9 52.6 38.3L50.7 38.8Q49.1 39.2 48.6 40.7L47.3 44.2Q46.8 45.6 45.7 46.8L45.7 46.8Q44.6 47.9 43.1 47.9L14.0 47.9Q12.4 47.9 11.3 46.7L11.1 46.5Q10.0 45.4 9.6 43.8L9.1 41.9Q8.8 40.4 7.4 39.5L6.8 39.1Q5.5 38.2 3.9 38.0L3.8 38.0Q2.2 37.8 1.1 36.6L1.1 36.5Q0.0 35.4 0.3 33.8L0.7 32.1Q1.0 30.5 2.5 30.0L4.2 29.4Q5.8 28.9 7.1 29.8L7.4 30.1Q8.8 31.0 9.2 32.5L9.8 34.8Q10.2 36.4 11.6 37.2L11.9 37.4Q13.2 38.2 14.8 38.3L41.8 38.4Q43.4 38.4 44.7 37.4L45.7 36.7Q47.0 35.8 47.0 34.1L47.0 32.9Q47.0 31.2 45.8 30.2L45.6 29.9Q44.4 28.9 42.8 28.9L15.0 28.8Q13.4 28.8 12.1 27.9L11.6 27.5Q10.2 26.6 9.7 25.1L8.2 21.5Q7.6 20.0 6.1 19.5L2.2 18.1Q1.2 17.8 0.6 16.9L0.6 16.9Q0.0 16.1 0.0 15.1L0.0 14.0Q0.0 12.4 1.2 11.3L1.5 11.0Q2.8 10.0 4.3 9.6L6.1 9.1Q7.6 8.8 8.2 7.3L9.6 3.7Q10.1 2.2 11.2 1.1L11.2 1.1Q12.2 0.0 13.8 0.0Z"
+                      />
+                    </svg>
+                    <Comment>{""}</Comment>
+                  </span>
+                </a>
+                {" "}
+                <Comment>{"$s1"}</Comment>
+                <div class="header-toolbar svelte-1mok3ed" role="presentation">
+                  <div class="header-actions svelte-1mok3ed">
+                    <a
+                      class="header-control header-action contact-trigger svelte-1mok3ed"
+                      data-header-item="contact"
+                      draggable="false"
+                      href="/en/book"
+                      aria-label="Contact"
+                    >
+                      <span class="header-surface svelte-1mok3ed">
+                        <span class="action-glyph svelte-1mok3ed">
+                          <span class="header-icon svelte-54m5pr" aria-hidden="true">
+                            <Comment>{"[-1"}</Comment>
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                              <Comment>{"["}</Comment>
+                              <path d="M17 2H7C4.24 2 2 4.23 2 6.98V12.96V13.96C2 16.71 4.24 18.94 7 18.94H8.5C8.77 18.94 9.13 19.12 9.3 19.34L10.8 21.33C11.46 22.21 12.54 22.21 13.2 21.33L14.7 19.34C14.89 19.09 15.19 18.94 15.5 18.94H17C19.76 18.94 22 16.71 22 13.96V6.98C22 4.23 19.76 2 17 2ZM8 12C7.44 12 7 11.55 7 11C7 10.45 7.45 10 8 10C8.55 10 9 10.45 9 11C9 11.55 8.56 12 8 12ZM12 12C11.44 12 11 11.55 11 11C11 10.45 11.45 10 12 10C12.55 10 13 10.45 13 11C13 11.55 12.56 12 12 12ZM16 12C15.44 12 15 11.55 15 11C15 10.45 15.45 10 16 10C16.55 10 17 10.45 17 11C17 11.55 16.56 12 16 12Z" />
+                              <Comment>{"]"}</Comment>
+                            </svg>
+                            <Comment>{"]"}</Comment>
+                          </span>
+                          <Comment>{""}</Comment>
+                        </span>
+                        <span class="action-label svelte-1mok3ed" aria-hidden="true">
+                          <span class="svelte-1mok3ed">
+                            Contact
+                          </span>
+                        </span>
+                      </span>
+                    </a>
+                    {" "}
+                    <button
+                      class="header-control header-action desktop-action sound-trigger svelte-1mok3ed"
+                      data-header-item="audio"
+                      type="button"
+                      aria-label="Turn sound off"
+                      aria-pressed="true"
+                      data-sound-on="Turn sound off"
+                      data-sound-off="Turn sound on"
+                    >
+                      <span class="header-surface svelte-1mok3ed">
+                        <span class="action-glyph svelte-1mok3ed">
+                          <span class="sound-icons svelte-1mok3ed" aria-hidden="true">
+                            <span class="sound-on svelte-1mok3ed">
+                              <span class="header-icon svelte-54m5pr" aria-hidden="true">
+                                <Comment>{"[-1"}</Comment>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                  <Comment>{"["}</Comment>
+                                  <path d="M18.0003 16.7503C17.8403 16.7503 17.6903 16.7003 17.5503 16.6003C17.2203 16.3503 17.1503 15.8803 17.4003 15.5503C18.9703 13.4603 18.9703 10.5403 17.4003 8.45027C17.1503 8.12027 17.2203 7.65027 17.5503 7.40027C17.8803 7.15027 18.3503 7.22027 18.6003 7.55027C20.5603 10.1703 20.5603 13.8303 18.6003 16.4503C18.4503 16.6503 18.2303 16.7503 18.0003 16.7503Z" />
+                                  <path d="M19.8304 19.2503C19.6704 19.2503 19.5204 19.2003 19.3804 19.1003C19.0504 18.8503 18.9804 18.3803 19.2304 18.0503C21.9004 14.4903 21.9004 9.51027 19.2304 5.95027C18.9804 5.62027 19.0504 5.15027 19.3804 4.90027C19.7104 4.65027 20.1804 4.72027 20.4304 5.05027C23.5004 9.14027 23.5004 14.8603 20.4304 18.9503C20.2904 19.1503 20.0604 19.2503 19.8304 19.2503Z" />
+                                  <path d="M14.02 3.77972C12.9 3.15972 11.47 3.31972 10.01 4.22972L7.09 6.05972C6.89 6.17972 6.66 6.24972 6.43 6.24972H5.5H5C2.58 6.24972 1.25 7.57972 1.25 9.99972V13.9997C1.25 16.4197 2.58 17.7497 5 17.7497H5.5H6.43C6.66 17.7497 6.89 17.8197 7.09 17.9397L10.01 19.7697C10.89 20.3197 11.75 20.5897 12.55 20.5897C13.07 20.5897 13.57 20.4697 14.02 20.2197C15.13 19.5997 15.75 18.3097 15.75 16.5897V7.40972C15.75 5.68972 15.13 4.39972 14.02 3.77972Z" />
+                                  <Comment>{"]"}</Comment>
+                                </svg>
+                                <Comment>{"]"}</Comment>
+                              </span>
+                              <Comment>{""}</Comment>
+                            </span>
+                            <span class="sound-off svelte-1mok3ed">
+                              <span class="header-icon svelte-54m5pr" aria-hidden="true">
+                                <Comment>{"[-1"}</Comment>
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                  <Comment>{"["}</Comment>
+                                  <path d="M18 16.7499C17.84 16.7499 17.69 16.6999 17.55 16.5999C17.22 16.3499 17.15 15.8799 17.4 15.5499C18.66 13.8699 18.93 11.6399 18.12 9.70988C17.96 9.32988 18.14 8.88988 18.52 8.72988C18.9 8.56988 19.34 8.74988 19.5 9.12988C20.52 11.5499 20.17 14.3599 18.6 16.4599C18.45 16.6499 18.23 16.7499 18 16.7499Z" />
+                                  <path d="M19.83 19.2499C19.67 19.2499 19.52 19.1999 19.38 19.0999C19.05 18.8499 18.98 18.3799 19.23 18.0499C21.37 15.1999 21.84 11.3799 20.46 8.08988C20.3 7.70988 20.48 7.26988 20.86 7.10988C21.24 6.94988 21.68 7.12988 21.84 7.50988C23.43 11.2899 22.89 15.6699 20.43 18.9499C20.29 19.1499 20.06 19.2499 19.83 19.2499Z" />
+                                  <path d="M14.04 12.9599C14.67 12.3299 15.75 12.7799 15.75 13.6699V16.5999C15.75 18.3199 15.13 19.6099 14.02 20.2299C13.57 20.4799 13.07 20.5999 12.55 20.5999C11.75 20.5999 10.89 20.3299 10.01 19.7799L9.37 19.3799C8.83 19.0399 8.74 18.2799 9.19 17.8299L14.04 12.9599Z" />
+                                  <path d="M21.77 2.22988C21.47 1.92988 20.98 1.92988 20.68 2.22988L15.73 7.17988C15.67 5.57988 15.07 4.37988 14.01 3.78988C12.89 3.16988 11.46 3.32988 10 4.23988L7.09 6.05988C6.89 6.17988 6.66 6.24988 6.43 6.24988H5C2.58 6.24988 1.25 7.57988 1.25 9.99988V13.9999C1.25 16.4199 2.58 17.7499 5 17.7499H5.16L2.22 20.6899C1.92 20.9899 1.92 21.4799 2.22 21.7799C2.38 21.9199 2.57 21.9999 2.77 21.9999C2.97 21.9999 3.16 21.9199 3.31 21.7699L21.77 3.30988C22.08 3.00988 22.08 2.52988 21.77 2.22988Z" />
+                                  <Comment>{"]"}</Comment>
+                                </svg>
+                                <Comment>{"]"}</Comment>
+                              </span>
+                              <Comment>{""}</Comment>
+                            </span>
+                          </span>
+                        </span>
+                        <span class="action-label svelte-1mok3ed" aria-hidden="true">
+                          <span class="svelte-1mok3ed">
+                            Audio
+                          </span>
+                        </span>
+                      </span>
+                    </button>
+                    {" "}
+                    <a
+                      class="header-control header-action desktop-action svelte-1mok3ed"
+                      data-header-item="account"
+                      draggable="false"
+                      href="/en/account"
+                      aria-label="Client area"
+                    >
+                      <span class="header-surface svelte-1mok3ed">
+                        <span class="action-glyph svelte-1mok3ed">
+                          <span class="header-icon svelte-54m5pr" aria-hidden="true">
+                            <Comment>{"[-1"}</Comment>
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                              <Comment>{"["}</Comment>
+                              <path d="M12 2C9.38 2 7.25 4.13 7.25 6.75C7.25 9.32 9.26 11.4 11.88 11.49C11.96 11.48 12.04 11.48 12.1 11.49C12.12 11.49 12.13 11.49 12.15 11.49C12.16 11.49 12.16 11.49 12.17 11.49C14.73 11.4 16.74 9.32 16.75 6.75C16.75 4.13 14.62 2 12 2Z" />
+                              <path d="M17.0809 14.1499C14.2909 12.2899 9.74094 12.2899 6.93094 14.1499C5.66094 14.9999 4.96094 16.1499 4.96094 17.3799C4.96094 18.6099 5.66094 19.7499 6.92094 20.5899C8.32094 21.5299 10.1609 21.9999 12.0009 21.9999C13.8409 21.9999 15.6809 21.5299 17.0809 20.5899C18.3409 19.7399 19.0409 18.5999 19.0409 17.3599C19.0309 16.1299 18.3409 14.9899 17.0809 14.1499Z" />
+                              <Comment>{"]"}</Comment>
+                            </svg>
+                            <Comment>{"]"}</Comment>
+                          </span>
+                          <Comment>{""}</Comment>
+                        </span>
+                        <span class="action-label svelte-1mok3ed" aria-hidden="true">
+                          <span class="svelte-1mok3ed">
+                            Account
+                          </span>
+                        </span>
+                      </span>
+                    </a>
+                    {" "}
+                    <Comment>{"[-1"}</Comment>
+                    <button
+                      class="header-control header-action menu-trigger svelte-1mok3ed"
+                      data-header-item="menu"
+                      type="button"
+                      aria-label="Open navigation"
+                      aria-haspopup="dialog"
+                      aria-expanded="false"
+                      aria-controls="s1-dialog"
+                    >
+                      <span class="header-surface svelte-1mok3ed">
+                        <span class="action-glyph svelte-1mok3ed">
+                          <span class="header-icon svelte-54m5pr" aria-hidden="true">
+                            <Comment>{"[-1"}</Comment>
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                              <Comment>{"["}</Comment>
+                              <path d="M17.542 8.81063C19.1768 8.81063 20.502 7.48539 20.502 5.85062C20.502 4.21586 19.1768 2.89062 17.542 2.89062C15.9073 2.89062 14.582 4.21586 14.582 5.85062C14.582 7.48539 15.9073 8.81063 17.542 8.81063Z" />
+                              <path d="M6.46 8.81063C8.09476 8.81063 9.42 7.48539 9.42 5.85062C9.42 4.21586 8.09476 2.89062 6.46 2.89062C4.82524 2.89062 3.5 4.21586 3.5 5.85062C3.5 7.48539 4.82524 8.81063 6.46 8.81063Z" />
+                              <path d="M17.542 21.1095C19.1768 21.1095 20.502 19.7842 20.502 18.1495C20.502 16.5147 19.1768 15.1895 17.542 15.1895C15.9073 15.1895 14.582 16.5147 14.582 18.1495C14.582 19.7842 15.9073 21.1095 17.542 21.1095Z" />
+                              <path d="M6.46 21.1095C8.09476 21.1095 9.42 19.7842 9.42 18.1495C9.42 16.5147 8.09476 15.1895 6.46 15.1895C4.82524 15.1895 3.5 16.5147 3.5 18.1495C3.5 19.7842 4.82524 21.1095 6.46 21.1095Z" />
+                              <Comment>{"]"}</Comment>
+                            </svg>
+                            <Comment>{"]"}</Comment>
+                          </span>
+                          <Comment>{""}</Comment>
+                        </span>
+                        <span class="action-label svelte-1mok3ed" aria-hidden="true">
+                          <span class="svelte-1mok3ed">
+                            Menu
+                          </span>
+                        </span>
+                      </span>
+                    </button>
+                    <Comment>{"]"}</Comment>
+                  </div>
+                  <Comment>{""}</Comment>
+                </div>
+                {" "}
+                <dialog id="s1-dialog" class="header-dialog svelte-1mok3ed" aria-label="Main navigation" data-lenis-prevent="">
+                  <div class="header-toolbar svelte-1mok3ed">
+                    <div class="header-actions svelte-1mok3ed menu-open has-panel">
+                      <a
+                        class="header-control header-action contact-trigger svelte-1mok3ed"
+                        data-header-item="contact"
+                        draggable="false"
+                        href="/en/book"
+                        aria-label="Contact"
+                      >
+                        <span class="header-surface svelte-1mok3ed">
+                          <span class="action-glyph svelte-1mok3ed">
+                            <span class="header-icon svelte-54m5pr" aria-hidden="true">
+                              <Comment>{"[-1"}</Comment>
+                              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                <Comment>{"["}</Comment>
+                                <path d="M17 2H7C4.24 2 2 4.23 2 6.98V12.96V13.96C2 16.71 4.24 18.94 7 18.94H8.5C8.77 18.94 9.13 19.12 9.3 19.34L10.8 21.33C11.46 22.21 12.54 22.21 13.2 21.33L14.7 19.34C14.89 19.09 15.19 18.94 15.5 18.94H17C19.76 18.94 22 16.71 22 13.96V6.98C22 4.23 19.76 2 17 2ZM8 12C7.44 12 7 11.55 7 11C7 10.45 7.45 10 8 10C8.55 10 9 10.45 9 11C9 11.55 8.56 12 8 12ZM12 12C11.44 12 11 11.55 11 11C11 10.45 11.45 10 12 10C12.55 10 13 10.45 13 11C13 11.55 12.56 12 12 12ZM16 12C15.44 12 15 11.55 15 11C15 10.45 15.45 10 16 10C16.55 10 17 10.45 17 11C17 11.55 16.56 12 16 12Z" />
+                                <Comment>{"]"}</Comment>
+                              </svg>
+                              <Comment>{"]"}</Comment>
+                            </span>
+                            <Comment>{""}</Comment>
+                          </span>
+                          <span class="action-label svelte-1mok3ed" aria-hidden="true">
+                            <span class="svelte-1mok3ed">
+                              Contact
+                            </span>
+                          </span>
+                        </span>
+                      </a>
+                      {" "}
+                      <button
+                        class="header-control header-action desktop-action sound-trigger svelte-1mok3ed"
+                        data-header-item="audio"
+                        type="button"
+                        aria-label="Turn sound off"
+                        aria-pressed="true"
+                        data-sound-on="Turn sound off"
+                        data-sound-off="Turn sound on"
+                      >
+                        <span class="header-surface svelte-1mok3ed">
+                          <span class="action-glyph svelte-1mok3ed">
+                            <span class="sound-icons svelte-1mok3ed" aria-hidden="true">
+                              <span class="sound-on svelte-1mok3ed">
+                                <span class="header-icon svelte-54m5pr" aria-hidden="true">
+                                  <Comment>{"[-1"}</Comment>
+                                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <Comment>{"["}</Comment>
+                                    <path d="M18.0003 16.7503C17.8403 16.7503 17.6903 16.7003 17.5503 16.6003C17.2203 16.3503 17.1503 15.8803 17.4003 15.5503C18.9703 13.4603 18.9703 10.5403 17.4003 8.45027C17.1503 8.12027 17.2203 7.65027 17.5503 7.40027C17.8803 7.15027 18.3503 7.22027 18.6003 7.55027C20.5603 10.1703 20.5603 13.8303 18.6003 16.4503C18.4503 16.6503 18.2303 16.7503 18.0003 16.7503Z" />
+                                    <path d="M19.8304 19.2503C19.6704 19.2503 19.5204 19.2003 19.3804 19.1003C19.0504 18.8503 18.9804 18.3803 19.2304 18.0503C21.9004 14.4903 21.9004 9.51027 19.2304 5.95027C18.9804 5.62027 19.0504 5.15027 19.3804 4.90027C19.7104 4.65027 20.1804 4.72027 20.4304 5.05027C23.5004 9.14027 23.5004 14.8603 20.4304 18.9503C20.2904 19.1503 20.0604 19.2503 19.8304 19.2503Z" />
+                                    <path d="M14.02 3.77972C12.9 3.15972 11.47 3.31972 10.01 4.22972L7.09 6.05972C6.89 6.17972 6.66 6.24972 6.43 6.24972H5.5H5C2.58 6.24972 1.25 7.57972 1.25 9.99972V13.9997C1.25 16.4197 2.58 17.7497 5 17.7497H5.5H6.43C6.66 17.7497 6.89 17.8197 7.09 17.9397L10.01 19.7697C10.89 20.3197 11.75 20.5897 12.55 20.5897C13.07 20.5897 13.57 20.4697 14.02 20.2197C15.13 19.5997 15.75 18.3097 15.75 16.5897V7.40972C15.75 5.68972 15.13 4.39972 14.02 3.77972Z" />
+                                    <Comment>{"]"}</Comment>
+                                  </svg>
+                                  <Comment>{"]"}</Comment>
+                                </span>
+                                <Comment>{""}</Comment>
+                              </span>
+                              <span class="sound-off svelte-1mok3ed">
+                                <span class="header-icon svelte-54m5pr" aria-hidden="true">
+                                  <Comment>{"[-1"}</Comment>
+                                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <Comment>{"["}</Comment>
+                                    <path d="M18 16.7499C17.84 16.7499 17.69 16.6999 17.55 16.5999C17.22 16.3499 17.15 15.8799 17.4 15.5499C18.66 13.8699 18.93 11.6399 18.12 9.70988C17.96 9.32988 18.14 8.88988 18.52 8.72988C18.9 8.56988 19.34 8.74988 19.5 9.12988C20.52 11.5499 20.17 14.3599 18.6 16.4599C18.45 16.6499 18.23 16.7499 18 16.7499Z" />
+                                    <path d="M19.83 19.2499C19.67 19.2499 19.52 19.1999 19.38 19.0999C19.05 18.8499 18.98 18.3799 19.23 18.0499C21.37 15.1999 21.84 11.3799 20.46 8.08988C20.3 7.70988 20.48 7.26988 20.86 7.10988C21.24 6.94988 21.68 7.12988 21.84 7.50988C23.43 11.2899 22.89 15.6699 20.43 18.9499C20.29 19.1499 20.06 19.2499 19.83 19.2499Z" />
+                                    <path d="M14.04 12.9599C14.67 12.3299 15.75 12.7799 15.75 13.6699V16.5999C15.75 18.3199 15.13 19.6099 14.02 20.2299C13.57 20.4799 13.07 20.5999 12.55 20.5999C11.75 20.5999 10.89 20.3299 10.01 19.7799L9.37 19.3799C8.83 19.0399 8.74 18.2799 9.19 17.8299L14.04 12.9599Z" />
+                                    <path d="M21.77 2.22988C21.47 1.92988 20.98 1.92988 20.68 2.22988L15.73 7.17988C15.67 5.57988 15.07 4.37988 14.01 3.78988C12.89 3.16988 11.46 3.32988 10 4.23988L7.09 6.05988C6.89 6.17988 6.66 6.24988 6.43 6.24988H5C2.58 6.24988 1.25 7.57988 1.25 9.99988V13.9999C1.25 16.4199 2.58 17.7499 5 17.7499H5.16L2.22 20.6899C1.92 20.9899 1.92 21.4799 2.22 21.7799C2.38 21.9199 2.57 21.9999 2.77 21.9999C2.97 21.9999 3.16 21.9199 3.31 21.7699L21.77 3.30988C22.08 3.00988 22.08 2.52988 21.77 2.22988Z" />
+                                    <Comment>{"]"}</Comment>
+                                  </svg>
+                                  <Comment>{"]"}</Comment>
+                                </span>
+                                <Comment>{""}</Comment>
+                              </span>
+                            </span>
+                          </span>
+                          <span class="action-label svelte-1mok3ed" aria-hidden="true">
+                            <span class="svelte-1mok3ed">
+                              Audio
+                            </span>
+                          </span>
+                        </span>
+                      </button>
+                      {" "}
+                      <a
+                        class="header-control header-action desktop-action svelte-1mok3ed"
+                        data-header-item="account"
+                        draggable="false"
+                        href="/en/account"
+                        aria-label="Client area"
+                      >
+                        <span class="header-surface svelte-1mok3ed">
+                          <span class="action-glyph svelte-1mok3ed">
+                            <span class="header-icon svelte-54m5pr" aria-hidden="true">
+                              <Comment>{"[-1"}</Comment>
+                              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                <Comment>{"["}</Comment>
+                                <path d="M12 2C9.38 2 7.25 4.13 7.25 6.75C7.25 9.32 9.26 11.4 11.88 11.49C11.96 11.48 12.04 11.48 12.1 11.49C12.12 11.49 12.13 11.49 12.15 11.49C12.16 11.49 12.16 11.49 12.17 11.49C14.73 11.4 16.74 9.32 16.75 6.75C16.75 4.13 14.62 2 12 2Z" />
+                                <path d="M17.0809 14.1499C14.2909 12.2899 9.74094 12.2899 6.93094 14.1499C5.66094 14.9999 4.96094 16.1499 4.96094 17.3799C4.96094 18.6099 5.66094 19.7499 6.92094 20.5899C8.32094 21.5299 10.1609 21.9999 12.0009 21.9999C13.8409 21.9999 15.6809 21.5299 17.0809 20.5899C18.3409 19.7399 19.0409 18.5999 19.0409 17.3599C19.0309 16.1299 18.3409 14.9899 17.0809 14.1499Z" />
+                                <Comment>{"]"}</Comment>
+                              </svg>
+                              <Comment>{"]"}</Comment>
+                            </span>
+                            <Comment>{""}</Comment>
+                          </span>
+                          <span class="action-label svelte-1mok3ed" aria-hidden="true">
+                            <span class="svelte-1mok3ed">
+                              Account
+                            </span>
+                          </span>
+                        </span>
+                      </a>
+                      {" "}
+                      <Comment>{"[0"}</Comment>
+                      <section class="header-panel menu-panel svelte-1mok3ed" data-header-item="menu" data-header-panel="" aria-labelledby="s1-menu-title">
+                        <div data-panel-copy="" class="svelte-1mok3ed">
+                          <p class="menu-heading svelte-1mok3ed">
+                            <button type="button" aria-label="Close navigation" data-panel-close="" class="svelte-1mok3ed">
+                              <span id="s1-menu-title" class="svelte-1mok3ed">
+                                Menu
+                              </span>
+                              <span class="panel-close-icon svelte-1mok3ed">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                  <path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                                </svg>
+                                <Comment>{""}</Comment>
+                              </span>
+                            </button>
+                          </p>
+                          {" "}
+                          <nav class="menu-links svelte-1mok3ed" aria-label="Main navigation">
+                            <span class="panel-highlight svelte-1mok3ed" aria-hidden="true" />
+                            {" "}
+                            <Comment>{"["}</Comment>
+                            <a href="/en#top" class="svelte-1mok3ed">
+                              <span class="menu-index svelte-1mok3ed" aria-hidden="true">
+                                01
+                              </span>
+                              <span class="svelte-1mok3ed">
+                                Websites by subscription
+                              </span>
+                              <span class="menu-here svelte-1mok3ed" aria-hidden="true" />
+                            </a>
+                            <a href="/en#process" class="svelte-1mok3ed">
+                              <span class="menu-index svelte-1mok3ed" aria-hidden="true">
+                                02
+                              </span>
+                              <span class="svelte-1mok3ed">
+                                How we create it
+                              </span>
+                              <span class="menu-here svelte-1mok3ed" aria-hidden="true" />
+                            </a>
+                            <a href="/en#work" class="svelte-1mok3ed">
+                              <span class="menu-index svelte-1mok3ed" aria-hidden="true">
+                                03
+                              </span>
+                              <span class="svelte-1mok3ed">
+                                Our work
+                              </span>
+                              <span class="menu-here svelte-1mok3ed" aria-hidden="true" />
+                            </a>
+                            <a href="/en#pricing" class="svelte-1mok3ed">
+                              <span class="menu-index svelte-1mok3ed" aria-hidden="true">
+                                04
+                              </span>
+                              <span class="svelte-1mok3ed">
+                                Pricing
+                              </span>
+                              <span class="menu-here svelte-1mok3ed" aria-hidden="true" />
+                            </a>
+                            <a href="/en#faq" class="svelte-1mok3ed">
+                              <span class="menu-index svelte-1mok3ed" aria-hidden="true">
+                                05
+                              </span>
+                              <span class="svelte-1mok3ed">
+                                FAQ
+                              </span>
+                              <span class="menu-here svelte-1mok3ed" aria-hidden="true" />
+                            </a>
+                            <a href="/en/resources" class="svelte-1mok3ed">
+                              <span class="menu-index svelte-1mok3ed" aria-hidden="true">
+                                06
+                              </span>
+                              <span class="svelte-1mok3ed">
+                                Resources
+                              </span>
+                              <span class="menu-here svelte-1mok3ed" aria-hidden="true" />
+                            </a>
+                            <Comment>{"]"}</Comment>
+                          </nav>
+                          {" "}
+                          <div class="mobile-menu-actions svelte-1mok3ed">
+                            <a href="/en/account" class="svelte-1mok3ed">
+                              <span class="mobile-action-icon svelte-1mok3ed">
+                                <span class="header-icon svelte-54m5pr" aria-hidden="true">
+                                  <Comment>{"[-1"}</Comment>
+                                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <Comment>{"["}</Comment>
+                                    <path d="M12 2C9.38 2 7.25 4.13 7.25 6.75C7.25 9.32 9.26 11.4 11.88 11.49C11.96 11.48 12.04 11.48 12.1 11.49C12.12 11.49 12.13 11.49 12.15 11.49C12.16 11.49 12.16 11.49 12.17 11.49C14.73 11.4 16.74 9.32 16.75 6.75C16.75 4.13 14.62 2 12 2Z" />
+                                    <path d="M17.0809 14.1499C14.2909 12.2899 9.74094 12.2899 6.93094 14.1499C5.66094 14.9999 4.96094 16.1499 4.96094 17.3799C4.96094 18.6099 5.66094 19.7499 6.92094 20.5899C8.32094 21.5299 10.1609 21.9999 12.0009 21.9999C13.8409 21.9999 15.6809 21.5299 17.0809 20.5899C18.3409 19.7399 19.0409 18.5999 19.0409 17.3599C19.0309 16.1299 18.3409 14.9899 17.0809 14.1499Z" />
+                                    <Comment>{"]"}</Comment>
+                                  </svg>
+                                  <Comment>{"]"}</Comment>
+                                </span>
+                                <Comment>{""}</Comment>
+                              </span>
+                              <span class="svelte-1mok3ed">
+                                Client area
+                              </span>
+                            </a>
+                            {" "}
+                            <button
+                              class="mobile-sound sound-trigger svelte-1mok3ed"
+                              type="button"
+                              aria-label="Turn sound off"
+                              aria-pressed="true"
+                              data-sound-on="Turn sound off"
+                              data-sound-off="Turn sound on"
+                            >
+                              <span class="sound-icons svelte-1mok3ed" aria-hidden="true">
+                                <span class="sound-on svelte-1mok3ed">
+                                  <span class="header-icon svelte-54m5pr" aria-hidden="true">
+                                    <Comment>{"[-1"}</Comment>
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                      <Comment>{"["}</Comment>
+                                      <path d="M18.0003 16.7503C17.8403 16.7503 17.6903 16.7003 17.5503 16.6003C17.2203 16.3503 17.1503 15.8803 17.4003 15.5503C18.9703 13.4603 18.9703 10.5403 17.4003 8.45027C17.1503 8.12027 17.2203 7.65027 17.5503 7.40027C17.8803 7.15027 18.3503 7.22027 18.6003 7.55027C20.5603 10.1703 20.5603 13.8303 18.6003 16.4503C18.4503 16.6503 18.2303 16.7503 18.0003 16.7503Z" />
+                                      <path d="M19.8304 19.2503C19.6704 19.2503 19.5204 19.2003 19.3804 19.1003C19.0504 18.8503 18.9804 18.3803 19.2304 18.0503C21.9004 14.4903 21.9004 9.51027 19.2304 5.95027C18.9804 5.62027 19.0504 5.15027 19.3804 4.90027C19.7104 4.65027 20.1804 4.72027 20.4304 5.05027C23.5004 9.14027 23.5004 14.8603 20.4304 18.9503C20.2904 19.1503 20.0604 19.2503 19.8304 19.2503Z" />
+                                      <path d="M14.02 3.77972C12.9 3.15972 11.47 3.31972 10.01 4.22972L7.09 6.05972C6.89 6.17972 6.66 6.24972 6.43 6.24972H5.5H5C2.58 6.24972 1.25 7.57972 1.25 9.99972V13.9997C1.25 16.4197 2.58 17.7497 5 17.7497H5.5H6.43C6.66 17.7497 6.89 17.8197 7.09 17.9397L10.01 19.7697C10.89 20.3197 11.75 20.5897 12.55 20.5897C13.07 20.5897 13.57 20.4697 14.02 20.2197C15.13 19.5997 15.75 18.3097 15.75 16.5897V7.40972C15.75 5.68972 15.13 4.39972 14.02 3.77972Z" />
+                                      <Comment>{"]"}</Comment>
+                                    </svg>
+                                    <Comment>{"]"}</Comment>
+                                  </span>
+                                  <Comment>{""}</Comment>
+                                </span>
+                                <span class="sound-off svelte-1mok3ed">
+                                  <span class="header-icon svelte-54m5pr" aria-hidden="true">
+                                    <Comment>{"[-1"}</Comment>
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                      <Comment>{"["}</Comment>
+                                      <path d="M18 16.7499C17.84 16.7499 17.69 16.6999 17.55 16.5999C17.22 16.3499 17.15 15.8799 17.4 15.5499C18.66 13.8699 18.93 11.6399 18.12 9.70988C17.96 9.32988 18.14 8.88988 18.52 8.72988C18.9 8.56988 19.34 8.74988 19.5 9.12988C20.52 11.5499 20.17 14.3599 18.6 16.4599C18.45 16.6499 18.23 16.7499 18 16.7499Z" />
+                                      <path d="M19.83 19.2499C19.67 19.2499 19.52 19.1999 19.38 19.0999C19.05 18.8499 18.98 18.3799 19.23 18.0499C21.37 15.1999 21.84 11.3799 20.46 8.08988C20.3 7.70988 20.48 7.26988 20.86 7.10988C21.24 6.94988 21.68 7.12988 21.84 7.50988C23.43 11.2899 22.89 15.6699 20.43 18.9499C20.29 19.1499 20.06 19.2499 19.83 19.2499Z" />
+                                      <path d="M14.04 12.9599C14.67 12.3299 15.75 12.7799 15.75 13.6699V16.5999C15.75 18.3199 15.13 19.6099 14.02 20.2299C13.57 20.4799 13.07 20.5999 12.55 20.5999C11.75 20.5999 10.89 20.3299 10.01 19.7799L9.37 19.3799C8.83 19.0399 8.74 18.2799 9.19 17.8299L14.04 12.9599Z" />
+                                      <path d="M21.77 2.22988C21.47 1.92988 20.98 1.92988 20.68 2.22988L15.73 7.17988C15.67 5.57988 15.07 4.37988 14.01 3.78988C12.89 3.16988 11.46 3.32988 10 4.23988L7.09 6.05988C6.89 6.17988 6.66 6.24988 6.43 6.24988H5C2.58 6.24988 1.25 7.57988 1.25 9.99988V13.9999C1.25 16.4199 2.58 17.7499 5 17.7499H5.16L2.22 20.6899C1.92 20.9899 1.92 21.4799 2.22 21.7799C2.38 21.9199 2.57 21.9999 2.77 21.9999C2.97 21.9999 3.16 21.9199 3.31 21.7699L21.77 3.30988C22.08 3.00988 22.08 2.52988 21.77 2.22988Z" />
+                                      <Comment>{"]"}</Comment>
+                                    </svg>
+                                    <Comment>{"]"}</Comment>
+                                  </span>
+                                  <Comment>{""}</Comment>
+                                </span>
+                              </span>
+                            </button>
+                          </div>
+                        </div>
+                      </section>
+                      <Comment>{"]"}</Comment>
+                    </div>
+                    <Comment>{""}</Comment>
+                  </div>
+                </dialog>
+                {" "}
+                <noscript>
+                  {"<details class=\"header-fallback svelte-1mok3ed\"><summary class=\"svelte-1mok3ed\">Menu</summary> <nav aria-label=\"Main navigation\" class=\"svelte-1mok3ed\"><!--[--><a href=\"/en#top\" class=\"svelte-1mok3ed\">Websites by subscription</a><a href=\"/en#process\" class=\"svelte-1mok3ed\">How we create it</a><a href=\"/en#work\" class=\"svelte-1mok3ed\">Our work</a><a href=\"/en#pricing\" class=\"svelte-1mok3ed\">Pricing</a><a href=\"/en#faq\" class=\"svelte-1mok3ed\">FAQ</a><a href=\"/en/resources\" class=\"svelte-1mok3ed\">Resources</a><!--]--> <a href=\"/en/book\" class=\"svelte-1mok3ed\">Contact</a> <a href=\"/en/account\" class=\"svelte-1mok3ed\">Client area</a></nav></details>"}
+                </noscript>
+                <Comment>{""}</Comment>
+              </header>
+              <Comment>{""}</Comment>
+              {" "}
+              <main id="main">
+                <Comment>{"[-1"}</Comment>
+                <Comment>{"["}</Comment>
+                <article
+                  class="legal svelte-251goy"
+                  data-surface="void"
+                  data-surface-anchor=""
+                  data-ground="deep"
+                  data-ground-still=""
+                  data-section="legal"
+                  data-legal="cookies"
+                >
+                  <div class="shell legal-grid svelte-251goy">
+                    <nav class="legal-docs svelte-251goy" aria-label="Legal documents">
+                      <p class="legal-label svelte-251goy" aria-hidden="true">
+                        Legal
+                      </p>
+                      {" "}
+                      <ul class="svelte-251goy">
+                        <Comment>{"["}</Comment>
+                        <li class="svelte-251goy">
+                          <a href="/en/legal-notice" class="svelte-251goy">
+                            <span class="doc-long svelte-251goy">
+                              Legal notice
+                            </span>
+                            <span class="doc-short svelte-251goy">
+                              Legal notice
+                            </span>
+                          </a>
+                        </li>
+                        <li class="svelte-251goy">
+                          <a href="/en/terms" class="svelte-251goy">
+                            <span class="doc-long svelte-251goy">
+                              Terms of sale
+                            </span>
+                            <span class="doc-short svelte-251goy">
+                              Terms
+                            </span>
+                          </a>
+                        </li>
+                        <li class="svelte-251goy">
+                          <a href="/en/privacy" class="svelte-251goy">
+                            <span class="doc-long svelte-251goy">
+                              Privacy policy
+                            </span>
+                            <span class="doc-short svelte-251goy">
+                              Privacy
+                            </span>
+                          </a>
+                        </li>
+                        <li class="svelte-251goy">
+                          <a href="/en/cookies" aria-current="page" class="svelte-251goy">
+                            <span class="doc-long svelte-251goy">
+                              Cookie policy
+                            </span>
+                            <span class="doc-short svelte-251goy">
+                              Cookies
+                            </span>
+                          </a>
+                        </li>
+                        <Comment>{"]"}</Comment>
+                      </ul>
+                    </nav>
+                    {" "}
+                    <div class="legal-main svelte-251goy">
+                      <header class="legal-head svelte-251goy">
+                        <h1 class="text-title legal-title svelte-251goy">
+                          Cookie policy
+                        </h1>
+                        {" "}
+                        <p class="legal-meta svelte-251goy">
+                          <span>
+                            In force since November 3, 2026
+                          </span>
+                          {" "}
+                          <span class="legal-meta-dot svelte-251goy" aria-hidden="true">
+                            ·
+                          </span>
+                          {" "}
+                          <button type="button" class="legal-print svelte-251goy">
+                            Print
+                          </button>
+                        </p>
+                      </header>
+                      {" "}
+                      <Comment>{"[0"}</Comment>
+                      <section class="legal-intro svelte-251goy" aria-labelledby="legal-essentials">
+                        <h2 id="legal-essentials" class="legal-subheading svelte-251goy">
+                          In short
+                        </h2>
+                        {" "}
+                        <ul class="legal-list svelte-251goy">
+                          <Comment>{"["}</Comment>
+                          <li>
+                            <Comment>{"["}</Comment>
+                            <Comment>{"[-1"}</Comment>
+                            The website only uses the cookies it needs to work: language, payment, sign-in. They do not require consent.
+                            <Comment>{"]"}</Comment>
+                            <Comment>{"]"}</Comment>
+                            <Comment>{""}</Comment>
+                          </li>
+                          <li>
+                            <Comment>{"["}</Comment>
+                            <Comment>{"[-1"}</Comment>
+                            No advertising cookies, no measurement cookies.
+                            <Comment>{"]"}</Comment>
+                            <Comment>{"]"}</Comment>
+                            <Comment>{""}</Comment>
+                          </li>
+                          <li>
+                            <Comment>{"["}</Comment>
+                            <Comment>{"[-1"}</Comment>
+                            Traffic to the website is measured without cookies. You can object to it below.
+                            <Comment>{"]"}</Comment>
+                            <Comment>{"]"}</Comment>
+                            <Comment>{""}</Comment>
+                          </li>
+                          <Comment>{"]"}</Comment>
+                        </ul>
+                      </section>
+                      <Comment>{"]"}</Comment>
+                      {" "}
+                      <div class="legal-contents svelte-251goy">
+                        <button type="button" class="contents-trigger svelte-251goy" data-press="none" aria-expanded="false" aria-controls="legal-contents">
+                          <span>
+                            On this page
+                          </span>
+                          {" "}
+                          <span class="disclosure-icon svelte-x50s6b" aria-hidden="true">
+                            <span class="down svelte-x50s6b" />
+                            <span class="up svelte-x50s6b" />
+                          </span>
+                          <Comment>{""}</Comment>
+                        </button>
+                        {" "}
+                        <Comment>{""}</Comment>
+                        <div id="legal-contents" class="height-shell  svelte-1th2naw" data-height-shell="" data-open="false" inert="" aria-hidden="true">
+                          <div class="height-content  svelte-1th2naw" data-height-content="">
+                            <nav class="contents-list" aria-label="On this page">
+                              <ol class="svelte-251goy">
+                                <Comment>{"["}</Comment>
+                                <li>
+                                  <a href="#choice" class="svelte-251goy">
+                                    <span class="toc-number">
+                                      1.
+                                    </span>
+                                    {" "}
+                                    <span>
+                                      Your choices
+                                    </span>
+                                  </a>
+                                </li>
+                                <li>
+                                  <a href="#what" class="svelte-251goy">
+                                    <span class="toc-number">
+                                      2.
+                                    </span>
+                                    {" "}
+                                    <span>
+                                      What is a tracker?
+                                    </span>
+                                  </a>
+                                </li>
+                                <li>
+                                  <a href="#necessary" class="svelte-251goy">
+                                    <span class="toc-number">
+                                      3.
+                                    </span>
+                                    {" "}
+                                    <span>
+                                      Necessary trackers
+                                    </span>
+                                  </a>
+                                </li>
+                                <li>
+                                  <a href="#audience" class="svelte-251goy">
+                                    <span class="toc-number">
+                                      4.
+                                    </span>
+                                    {" "}
+                                    <span>
+                                      Audience measurement without cookies
+                                    </span>
+                                  </a>
+                                </li>
+                                <li>
+                                  <a href="#browser" class="svelte-251goy">
+                                    <span class="toc-number">
+                                      5.
+                                    </span>
+                                    {" "}
+                                    <span>
+                                      Your browser settings
+                                    </span>
+                                  </a>
+                                </li>
+                                <li>
+                                  <a href="#contact" class="svelte-251goy">
+                                    <span class="toc-number">
+                                      6.
+                                    </span>
+                                    {" "}
+                                    <span>
+                                      Contact
+                                    </span>
+                                  </a>
+                                </li>
+                                <Comment>{"]"}</Comment>
+                              </ol>
+                              <Comment>{""}</Comment>
+                            </nav>
+                            <Comment>{""}</Comment>
+                          </div>
+                          <Comment>{""}</Comment>
+                        </div>
+                        <Comment>{""}</Comment>
+                        <Comment>{""}</Comment>
+                      </div>
+                      {" "}
+                      <hr class="legal-rule svelte-251goy" />
+                      {" "}
+                      <Comment>{"["}</Comment>
+                      <section class="legal-section svelte-251goy" id="choice" aria-labelledby="choice-title" data-legal-section="">
+                        <h2 class="legal-heading svelte-251goy" id="choice-title">
+                          <span class="legal-number svelte-251goy">
+                            1.
+                          </span>
+                          {" Your choices"}
+                        </h2>
+                        {" "}
+                        <Comment>{"["}</Comment>
+                        <Comment>{"[5"}</Comment>
+                        <div class="cookie-choice svelte-6oi1qw" data-measure-choice="">
+                          <div class="choice-row svelte-6oi1qw">
+                            <div class="choice-copy svelte-6oi1qw">
+                              <p class="choice-name svelte-6oi1qw">
+                                Audience measurement
+                              </p>
+                              {" "}
+                              <p class="choice-detail svelte-6oi1qw" id="choice-audience-status">
+                                {"No cookies, no third-party service. "}
+                              </p>
+                            </div>
+                            {" "}
+                            <Comment>{"[-1"}</Comment>
+                            <Comment>{"]"}</Comment>
+                          </div>
+                          {" "}
+                          <div class="choice-row svelte-6oi1qw">
+                            <div class="choice-copy svelte-6oi1qw">
+                              <p class="choice-name svelte-6oi1qw">
+                                Necessary cookies
+                              </p>
+                              {" "}
+                              <p class="choice-detail svelte-6oi1qw">
+                                Language, payment, sign-in. They cannot be turned off here.
+                              </p>
+                            </div>
+                            {" "}
+                            <p class="choice-fixed svelte-6oi1qw">
+                              Always on
+                            </p>
+                          </div>
+                          {" "}
+                          <p class="choice-saved svelte-6oi1qw" role="status" />
+                        </div>
+                        <Comment>{""}</Comment>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"]"}</Comment>
+                      </section>
+                      <section class="legal-section svelte-251goy" id="what" aria-labelledby="what-title" data-legal-section="">
+                        <h2 class="legal-heading svelte-251goy" id="what-title">
+                          <span class="legal-number svelte-251goy">
+                            2.
+                          </span>
+                          {" What is a tracker?"}
+                        </h2>
+                        {" "}
+                        <Comment>{"["}</Comment>
+                        <Comment>{"[0"}</Comment>
+                        <Comment>{"[0"}</Comment>
+                        <p class="svelte-251goy">
+                          <Comment>{"["}</Comment>
+                          <Comment>{"[-1"}</Comment>
+                          A cookie is a small file stored by your browser when you visit a website. The browser’s local storage plays a similar role. These trackers remember a piece of information from one page or visit to the next.
+                          <Comment>{"]"}</Comment>
+                          <Comment>{"]"}</Comment>
+                          <Comment>{""}</Comment>
+                        </p>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"]"}</Comment>
+                      </section>
+                      <section class="legal-section svelte-251goy" id="necessary" aria-labelledby="necessary-title" data-legal-section="">
+                        <h2 class="legal-heading svelte-251goy" id="necessary-title">
+                          <span class="legal-number svelte-251goy">
+                            3.
+                          </span>
+                          {" Necessary trackers"}
+                        </h2>
+                        {" "}
+                        <Comment>{"["}</Comment>
+                        <Comment>{"[0"}</Comment>
+                        <Comment>{"[0"}</Comment>
+                        <p class="svelte-251goy">
+                          <Comment>{"["}</Comment>
+                          <Comment>{"[-1"}</Comment>
+                          They are essential to the service you ask for and are exempt from consent. SYBIOSME’s cookies cannot be read by the page’s scripts.
+                          <Comment>{"]"}</Comment>
+                          <Comment>{"]"}</Comment>
+                          <Comment>{""}</Comment>
+                        </p>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"[4"}</Comment>
+                        <div class="legal-table svelte-251goy">
+                          <table class="svelte-251goy">
+                            <thead class="svelte-251goy">
+                              <tr class="svelte-251goy">
+                                <Comment>{"["}</Comment>
+                                <th scope="col" class="svelte-251goy">
+                                  Name
+                                </th>
+                                <th scope="col" class="svelte-251goy">
+                                  Purpose
+                                </th>
+                                <th scope="col" class="svelte-251goy">
+                                  Set by
+                                </th>
+                                <th scope="col" class="svelte-251goy">
+                                  Duration
+                                </th>
+                                <Comment>{"]"}</Comment>
+                              </tr>
+                            </thead>
+                            <tbody class="svelte-251goy">
+                              <Comment>{"["}</Comment>
+                              <tr class="svelte-251goy">
+                                <Comment>{"["}</Comment>
+                                <Comment>{"[0"}</Comment>
+                                <th scope="row" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  sybiosme_locale
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </th>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Purpose" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  Remembering the chosen language and currency
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Set by" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  SYBIOSME
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Duration" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  1 year
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"]"}</Comment>
+                              </tr>
+                              <tr class="svelte-251goy">
+                                <Comment>{"["}</Comment>
+                                <Comment>{"[0"}</Comment>
+                                <th scope="row" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  sybiosme_checkout
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </th>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Purpose" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  Resuming the order in progress
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Set by" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  SYBIOSME
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Duration" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  24 hours
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"]"}</Comment>
+                              </tr>
+                              <tr class="svelte-251goy">
+                                <Comment>{"["}</Comment>
+                                <Comment>{"[0"}</Comment>
+                                <th scope="row" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  sb-…-auth-token
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </th>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Purpose" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  Keeping the client space session
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Set by" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  SYBIOSME (Supabase)
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Duration" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  30 days
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"]"}</Comment>
+                              </tr>
+                              <tr class="svelte-251goy">
+                                <Comment>{"["}</Comment>
+                                <Comment>{"[0"}</Comment>
+                                <th scope="row" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  sybiosme_login, sybiosme_claim
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </th>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Purpose" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  Checking the sign-in code received by email
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Set by" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  SYBIOSME
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Duration" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  10 minutes
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"]"}</Comment>
+                              </tr>
+                              <tr class="svelte-251goy">
+                                <Comment>{"["}</Comment>
+                                <Comment>{"[0"}</Comment>
+                                <th scope="row" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  sybiosme_oauth, sybiosme_auth_next
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </th>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Purpose" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  Securing sign-in with Google or Microsoft
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Set by" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  SYBIOSME
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Duration" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  10 minutes
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"]"}</Comment>
+                              </tr>
+                              <tr class="svelte-251goy">
+                                <Comment>{"["}</Comment>
+                                <Comment>{"[0"}</Comment>
+                                <th scope="row" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  __stripe_mid, __stripe_sid
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </th>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Purpose" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  Securing payment and preventing fraud
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Set by" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  Stripe
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Duration" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  1 year; 30 minutes
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"]"}</Comment>
+                              </tr>
+                              <tr class="svelte-251goy">
+                                <Comment>{"["}</Comment>
+                                <Comment>{"[0"}</Comment>
+                                <th scope="row" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  Local storage
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </th>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Purpose" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  Keeping the questionnaire draft and the tab’s state
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Set by" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  SYBIOSME
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Duration" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  Until the questionnaire is sent or the tab is closed
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"]"}</Comment>
+                              </tr>
+                              <tr class="svelte-251goy">
+                                <Comment>{"["}</Comment>
+                                <Comment>{"[0"}</Comment>
+                                <th scope="row" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  Local storage (sybiosme_measure)
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </th>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Purpose" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  Remembering your objection to audience measurement, if you make one
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Set by" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  SYBIOSME
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"[-1"}</Comment>
+                                <td data-label="Duration" class="svelte-251goy">
+                                  <Comment>{"["}</Comment>
+                                  <Comment>{"[-1"}</Comment>
+                                  Until you change your mind
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{"]"}</Comment>
+                                  <Comment>{""}</Comment>
+                                </td>
+                                <Comment>{"]"}</Comment>
+                                <Comment>{"]"}</Comment>
+                              </tr>
+                              <Comment>{"]"}</Comment>
+                            </tbody>
+                          </table>
+                        </div>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"]"}</Comment>
+                      </section>
+                      <section class="legal-section svelte-251goy" id="audience" aria-labelledby="audience-title" data-legal-section="">
+                        <h2 class="legal-heading svelte-251goy" id="audience-title">
+                          <span class="legal-number svelte-251goy">
+                            4.
+                          </span>
+                          {" Audience measurement without cookies"}
+                        </h2>
+                        {" "}
+                        <Comment>{"["}</Comment>
+                        <Comment>{"[0"}</Comment>
+                        <Comment>{"[0"}</Comment>
+                        <p class="svelte-251goy">
+                          <Comment>{"["}</Comment>
+                          <Comment>{"[-1"}</Comment>
+                          {"SYBIOSME measures traffic to its website with its own tool and with Vercel Web Analytics, its host’s tool, both without cookies: nothing is stored on your device for this measurement, and your IP address is never kept. It does not run in the client space. What is measured, for how long and on what basis is set out in the "}
+                          <Comment>{"]"}</Comment>
+                          <Comment>{"[1"}</Comment>
+                          <a href="/en/privacy#audience">
+                            privacy policy
+                          </a>
+                          <Comment>{"]"}</Comment>
+                          <Comment>{"[-1"}</Comment>
+                          .
+                          <Comment>{"]"}</Comment>
+                          <Comment>{"]"}</Comment>
+                          <Comment>{""}</Comment>
+                        </p>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"[0"}</Comment>
+                        <Comment>{"[0"}</Comment>
+                        <p class="svelte-251goy">
+                          <Comment>{"["}</Comment>
+                          <Comment>{"[-1"}</Comment>
+                          You can object to it from this page or from the privacy policy. If your browser sends the Global Privacy Control signal, nothing is measured.
+                          <Comment>{"]"}</Comment>
+                          <Comment>{"]"}</Comment>
+                          <Comment>{""}</Comment>
+                        </p>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"]"}</Comment>
+                      </section>
+                      <section class="legal-section svelte-251goy" id="browser" aria-labelledby="browser-title" data-legal-section="">
+                        <h2 class="legal-heading svelte-251goy" id="browser-title">
+                          <span class="legal-number svelte-251goy">
+                            5.
+                          </span>
+                          {" Your browser settings"}
+                        </h2>
+                        {" "}
+                        <Comment>{"["}</Comment>
+                        <Comment>{"[0"}</Comment>
+                        <Comment>{"[0"}</Comment>
+                        <p class="svelte-251goy">
+                          <Comment>{"["}</Comment>
+                          <Comment>{"[-1"}</Comment>
+                          You can also block or delete cookies in your browser settings. Blocking necessary cookies may prevent payment or signing in to the client space.
+                          <Comment>{"]"}</Comment>
+                          <Comment>{"]"}</Comment>
+                          <Comment>{""}</Comment>
+                        </p>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"[0"}</Comment>
+                        <Comment>{"[0"}</Comment>
+                        <p class="svelte-251goy">
+                          <Comment>{"["}</Comment>
+                          <Comment>{"[-1"}</Comment>
+                          Paying with PayPal or a wallet (Apple Pay, Google Pay, Link) opens a window run by that provider, under its own policy.
+                          <Comment>{"]"}</Comment>
+                          <Comment>{"]"}</Comment>
+                          <Comment>{""}</Comment>
+                        </p>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"]"}</Comment>
+                      </section>
+                      <section class="legal-section svelte-251goy" id="contact" aria-labelledby="contact-title" data-legal-section="">
+                        <h2 class="legal-heading svelte-251goy" id="contact-title">
+                          <span class="legal-number svelte-251goy">
+                            6.
+                          </span>
+                          {" Contact"}
+                        </h2>
+                        {" "}
+                        <Comment>{"["}</Comment>
+                        <Comment>{"[0"}</Comment>
+                        <Comment>{"[0"}</Comment>
+                        <p class="svelte-251goy">
+                          <Comment>{"["}</Comment>
+                          <Comment>{"[-1"}</Comment>
+                          {"For any question about cookies or audience measurement: "}
+                          <Comment>{"]"}</Comment>
+                          <Comment>{"[1"}</Comment>
+                          <a href="mailto:contact@sybiosme.com">
+                            contact@sybiosme.com
+                          </a>
+                          <Comment>{"]"}</Comment>
+                          <Comment>{"[-1"}</Comment>
+                          .
+                          <Comment>{"]"}</Comment>
+                          <Comment>{"]"}</Comment>
+                          <Comment>{""}</Comment>
+                        </p>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{"]"}</Comment>
+                      </section>
+                      <Comment>{"]"}</Comment>
+                    </div>
+                    {" "}
+                    <nav class="legal-toc svelte-251goy" aria-label="On this page">
+                      <p class="legal-label svelte-251goy" aria-hidden="true">
+                        On this page
+                      </p>
+                      {" "}
+                      <ol class="svelte-251goy">
+                        <Comment>{"["}</Comment>
+                        <li>
+                          <a href="#choice" class="svelte-251goy">
+                            <span class="toc-number">
+                              1.
+                            </span>
+                            {" "}
+                            <span>
+                              Your choices
+                            </span>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="#what" class="svelte-251goy">
+                            <span class="toc-number">
+                              2.
+                            </span>
+                            {" "}
+                            <span>
+                              What is a tracker?
+                            </span>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="#necessary" class="svelte-251goy">
+                            <span class="toc-number">
+                              3.
+                            </span>
+                            {" "}
+                            <span>
+                              Necessary trackers
+                            </span>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="#audience" class="svelte-251goy">
+                            <span class="toc-number">
+                              4.
+                            </span>
+                            {" "}
+                            <span>
+                              Audience measurement without cookies
+                            </span>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="#browser" class="svelte-251goy">
+                            <span class="toc-number">
+                              5.
+                            </span>
+                            {" "}
+                            <span>
+                              Your browser settings
+                            </span>
+                          </a>
+                        </li>
+                        <li>
+                          <a href="#contact" class="svelte-251goy">
+                            <span class="toc-number">
+                              6.
+                            </span>
+                            {" "}
+                            <span>
+                              Contact
+                            </span>
+                          </a>
+                        </li>
+                        <Comment>{"]"}</Comment>
+                      </ol>
+                      <Comment>{""}</Comment>
+                    </nav>
+                  </div>
+                </article>
+                <Comment>{"]"}</Comment>
+                <Comment>{"]"}</Comment>
+                <Comment>{""}</Comment>
+              </main>
+              {" "}
+              <footer data-surface="void" data-surface-anchor="" data-ground="deep" data-commerce="" data-section="footer">
+                <div class="commerce-shell footer-layout">
+                  <div class="footer-pitch">
+                    <p class="footer-title text-title trim">
+                      <span class="text-ink-soft">
+                        This is only the end of the page.
+                      </span>
+                      <br />
+                      {" Imagine what comes next."}
+                    </p>
+                    {" "}
+                    <div class="footer-actions">
+                      <Comment>{"[1"}</Comment>
+                      <a class="action-button" data-button="primary" data-variant="standard" data-caption="true" href="/en/book">
+                        <span class="button-copy">
+                          <span class="button-label text-button">
+                            Book a call
+                          </span>
+                          {" "}
+                          <Comment>{"[0"}</Comment>
+                          <span class="button-caption">
+                            20min – No commitment
+                          </span>
+                          <Comment>{"]"}</Comment>
+                          {" "}
+                          <Comment>{"[-1"}</Comment>
+                          <Comment>{"]"}</Comment>
+                          <Comment>{""}</Comment>
+                        </span>
+                        {" "}
+                        <span class="button-reveal" aria-hidden="true">
+                          <span class="button-copy">
+                            <span class="button-label text-button">
+                              Book a call
+                            </span>
+                            {" "}
+                            <Comment>{"[0"}</Comment>
+                            <span class="button-caption">
+                              20min – No commitment
+                            </span>
+                            <Comment>{"]"}</Comment>
+                            {" "}
+                            <Comment>{"[-1"}</Comment>
+                            <Comment>{"]"}</Comment>
+                            <Comment>{""}</Comment>
+                          </span>
+                        </span>
+                        {" "}
+                        <span class="button-arrow" aria-hidden="true">
+                          <svg class="block fill-current " viewBox="0 0 17 15" aria-hidden="true" focusable="false">
+                            <path d="M16.56 8.555L10.56 14.555C10.26 14.855 9.88 14.995 9.5 14.995C9.12 14.995 8.74 14.855 8.44 14.555C7.86 13.975 7.86 13.015 8.44 12.435L11.88 8.995H1.5C0.68 8.995 0 8.315 0 7.495C0 6.675 0.68 5.995 1.5 5.995H11.88L8.44 2.555C7.86 1.975 7.86 1.015 8.44 0.435C9.02 -0.145 9.98 -0.145 10.56 0.435L16.56 6.435C17.14 7.015 17.14 7.975 16.56 8.555Z" />
+                          </svg>
+                          <Comment>{""}</Comment>
+                        </span>
+                        {" "}
+                        <Comment>{"[-1"}</Comment>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{""}</Comment>
+                      </a>
+                      <Comment>{"]"}</Comment>
+                      <Comment>{""}</Comment>
+                      {" "}
+                      <Comment>{"[1"}</Comment>
+                      <a class="action-button" data-button="secondary" data-light="true" data-variant="standard" href="/en#pricing">
+                        <span class="button-copy">
+                          <span class="button-label text-button">
+                            Explore our plans
+                          </span>
+                          {" "}
+                          <Comment>{"[-1"}</Comment>
+                          <Comment>{"]"}</Comment>
+                          {" "}
+                          <Comment>{"[-1"}</Comment>
+                          <Comment>{"]"}</Comment>
+                          <Comment>{""}</Comment>
+                        </span>
+                        {" "}
+                        <span class="button-reveal" aria-hidden="true">
+                          <span class="button-copy">
+                            <span class="button-label text-button">
+                              Explore our plans
+                            </span>
+                            {" "}
+                            <Comment>{"[-1"}</Comment>
+                            <Comment>{"]"}</Comment>
+                            {" "}
+                            <Comment>{"[-1"}</Comment>
+                            <Comment>{"]"}</Comment>
+                            <Comment>{""}</Comment>
+                          </span>
+                        </span>
+                        {" "}
+                        <span class="button-arrow" aria-hidden="true">
+                          <svg class="block fill-current " viewBox="0 0 17 15" aria-hidden="true" focusable="false">
+                            <path d="M16.56 8.555L10.56 14.555C10.26 14.855 9.88 14.995 9.5 14.995C9.12 14.995 8.74 14.855 8.44 14.555C7.86 13.975 7.86 13.015 8.44 12.435L11.88 8.995H1.5C0.68 8.995 0 8.315 0 7.495C0 6.675 0.68 5.995 1.5 5.995H11.88L8.44 2.555C7.86 1.975 7.86 1.015 8.44 0.435C9.02 -0.145 9.98 -0.145 10.56 0.435L16.56 6.435C17.14 7.015 17.14 7.975 16.56 8.555Z" />
+                          </svg>
+                          <Comment>{""}</Comment>
+                        </span>
+                        {" "}
+                        <Comment>{"[-1"}</Comment>
+                        <Comment>{"]"}</Comment>
+                        <Comment>{""}</Comment>
+                      </a>
+                      <Comment>{"]"}</Comment>
+                      <Comment>{""}</Comment>
+                    </div>
+                  </div>
+                  {" "}
+                  <div class="footer-side">
+                    <div class="footer-columns">
+                      <Comment>{"["}</Comment>
+                      <nav class="footer-column" aria-label="Explore">
+                        <p class="text-body text-ink-soft trim">
+                          Explore
+                        </p>
+                        {" "}
+                        <ul>
+                          <Comment>{"["}</Comment>
+                          <li>
+                            <a href="/en#top">
+                              Websites by subscription
+                            </a>
+                          </li>
+                          <li>
+                            <a href="/en#process">
+                              How we create it
+                            </a>
+                          </li>
+                          <li>
+                            <a href="/en#work">
+                              Our work
+                            </a>
+                          </li>
+                          <li>
+                            <a href="/en#pricing">
+                              Pricing
+                            </a>
+                          </li>
+                          <li>
+                            <a href="/en#faq">
+                              FAQ
+                            </a>
+                          </li>
+                          <li>
+                            <a href="/en/resources">
+                              Resources
+                            </a>
+                          </li>
+                          <Comment>{"]"}</Comment>
+                        </ul>
+                      </nav>
+                      <nav class="footer-column" aria-label="Legal">
+                        <p class="text-body text-ink-soft trim">
+                          Legal
+                        </p>
+                        {" "}
+                        <ul>
+                          <Comment>{"["}</Comment>
+                          <li>
+                            <a href="/en/sitemap">
+                              Sitemap
+                            </a>
+                          </li>
+                          <li>
+                            <a href="/en/legal-notice">
+                              Legal notice
+                            </a>
+                          </li>
+                          <li>
+                            <a href="/en/privacy">
+                              Privacy
+                            </a>
+                          </li>
+                          <li>
+                            <a href="/en/terms">
+                              Terms
+                            </a>
+                          </li>
+                          <li>
+                            <a href="/en/cookies" aria-current="page">
+                              Cookies
+                            </a>
+                          </li>
+                          <Comment>{"]"}</Comment>
+                        </ul>
+                      </nav>
+                      <Comment>{"]"}</Comment>
+                    </div>
+                    {" "}
+                    <div class="footer-meta">
+                      <Comment>{"$s2"}</Comment>
+                      <div id="s2-picker" data-locale-picker="" style="display: contents">
+                        <button type="button" class="picker-trigger svelte-nu8i9f" aria-haspopup="dialog" aria-expanded="false" aria-controls="s2-dialog">
+                          <span class="picker-label svelte-nu8i9f">
+                            <span class="sr-only">
+                              Language and currency,
+                            </span>
+                            {"EN "}
+                            <span class="picker-muted svelte-nu8i9f">
+                              <span data-picker-currency="">
+                                · USD ($)
+                              </span>
+                            </span>
+                          </span>
+                          {" "}
+                          <span class="disclosure-icon svelte-x50s6b" aria-hidden="true">
+                            <span class="down svelte-x50s6b" />
+                            <span class="up svelte-x50s6b" />
+                          </span>
+                          <Comment>{""}</Comment>
+                        </button>
+                        {" "}
+                        <dialog id="s2-dialog" class="picker-dialog svelte-nu8i9f" aria-labelledby="s2-title" data-lenis-prevent="">
+                          <section class="picker-panel svelte-nu8i9f">
+                            <div data-panel-copy="" class="svelte-nu8i9f">
+                              <header class="picker-heading svelte-nu8i9f">
+                                <p class="picker-title svelte-nu8i9f" id="s2-title">
+                                  {"Language & Currency"}
+                                </p>
+                                {" "}
+                                <button type="button" class="picker-close svelte-nu8i9f" aria-label="Close language selection" data-picker-close="">
+                                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                    <path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                                  </svg>
+                                  <Comment>{""}</Comment>
+                                </button>
+                              </header>
+                              {" "}
+                              <div class="picker-options svelte-nu8i9f">
+                                <span class="panel-highlight svelte-nu8i9f" aria-hidden="true" />
+                                {" "}
+                                <div role="group" aria-labelledby="s2-languages" class="svelte-nu8i9f">
+                                  <p class="picker-group svelte-nu8i9f" id="s2-languages">
+                                    Language
+                                  </p>
+                                  {" "}
+                                  <Comment>{"["}</Comment>
+                                  <a
+                                    href="/fr/cookies?language=set"
+                                    hreflang="fr-FR"
+                                    lang="fr-FR"
+                                    data-sveltekit-reload=""
+                                    data-locale-choice=""
+                                    class="svelte-nu8i9f"
+                                  >
+                                    <span class="svelte-nu8i9f">
+                                      Français
+                                    </span>
+                                    <span class="picker-check svelte-nu8i9f" aria-hidden="true">
+                                      <img
+                                        src="/icons/ui/icon-checkmark.svg"
+                                        width="17"
+                                        height="16"
+                                        alt=""
+                                        aria-hidden="true"
+                                        class="check-icon svelte-oxbvp4"
+                                        data-align="center"
+                                      />
+                                      <Comment>{""}</Comment>
+                                    </span>
+                                  </a>
+                                  <a
+                                    href="/en/cookies?language=set"
+                                    hreflang="en"
+                                    lang="en"
+                                    aria-current="true"
+                                    data-sveltekit-reload=""
+                                    data-locale-choice=""
+                                    class="svelte-nu8i9f"
+                                  >
+                                    <span class="svelte-nu8i9f">
+                                      English
+                                    </span>
+                                    <span class="picker-check svelte-nu8i9f" aria-hidden="true">
+                                      <img
+                                        src="/icons/ui/icon-checkmark.svg"
+                                        width="17"
+                                        height="16"
+                                        alt=""
+                                        aria-hidden="true"
+                                        class="check-icon svelte-oxbvp4"
+                                        data-align="center"
+                                      />
+                                      <Comment>{""}</Comment>
+                                    </span>
+                                  </a>
+                                  <Comment>{"]"}</Comment>
+                                </div>
+                                {" "}
+                                <div role="group" aria-labelledby="s2-currencies" class="svelte-nu8i9f">
+                                  <p class="picker-group svelte-nu8i9f" id="s2-currencies">
+                                    Currency
+                                  </p>
+                                  {" "}
+                                  <Comment>{"["}</Comment>
+                                  <button type="button" aria-pressed="false" data-locale-choice="" data-currency="eur" class="svelte-nu8i9f">
+                                    <span class="svelte-nu8i9f">
+                                      {"Euro "}
+                                      <span class="picker-muted svelte-nu8i9f">
+                                        · EUR (€)
+                                      </span>
+                                    </span>
+                                    <span class="picker-check svelte-nu8i9f" aria-hidden="true">
+                                      <img
+                                        src="/icons/ui/icon-checkmark.svg"
+                                        width="17"
+                                        height="16"
+                                        alt=""
+                                        aria-hidden="true"
+                                        class="check-icon svelte-oxbvp4"
+                                        data-align="center"
+                                      />
+                                      <Comment>{""}</Comment>
+                                    </span>
+                                  </button>
+                                  <button type="button" aria-pressed="true" data-locale-choice="" data-currency="usd" class="svelte-nu8i9f">
+                                    <span class="svelte-nu8i9f">
+                                      {"US dollar "}
+                                      <span class="picker-muted svelte-nu8i9f">
+                                        · USD ($)
+                                      </span>
+                                    </span>
+                                    <span class="picker-check svelte-nu8i9f" aria-hidden="true">
+                                      <img
+                                        src="/icons/ui/icon-checkmark.svg"
+                                        width="17"
+                                        height="16"
+                                        alt=""
+                                        aria-hidden="true"
+                                        class="check-icon svelte-oxbvp4"
+                                        data-align="center"
+                                      />
+                                      <Comment>{""}</Comment>
+                                    </span>
+                                  </button>
+                                  <button type="button" aria-pressed="false" data-locale-choice="" data-currency="gbp" class="svelte-nu8i9f">
+                                    <span class="svelte-nu8i9f">
+                                      {"Pound sterling "}
+                                      <span class="picker-muted svelte-nu8i9f">
+                                        · GBP (£)
+                                      </span>
+                                    </span>
+                                    <span class="picker-check svelte-nu8i9f" aria-hidden="true">
+                                      <img
+                                        src="/icons/ui/icon-checkmark.svg"
+                                        width="17"
+                                        height="16"
+                                        alt=""
+                                        aria-hidden="true"
+                                        class="check-icon svelte-oxbvp4"
+                                        data-align="center"
+                                      />
+                                      <Comment>{""}</Comment>
+                                    </span>
+                                  </button>
+                                  <button type="button" aria-pressed="false" data-locale-choice="" data-currency="cad" class="svelte-nu8i9f">
+                                    <span class="svelte-nu8i9f">
+                                      {"Canadian dollar "}
+                                      <span class="picker-muted svelte-nu8i9f">
+                                        · CAD (CA$)
+                                      </span>
+                                    </span>
+                                    <span class="picker-check svelte-nu8i9f" aria-hidden="true">
+                                      <img
+                                        src="/icons/ui/icon-checkmark.svg"
+                                        width="17"
+                                        height="16"
+                                        alt=""
+                                        aria-hidden="true"
+                                        class="check-icon svelte-oxbvp4"
+                                        data-align="center"
+                                      />
+                                      <Comment>{""}</Comment>
+                                    </span>
+                                  </button>
+                                  <button type="button" aria-pressed="false" data-locale-choice="" data-currency="aud" class="svelte-nu8i9f">
+                                    <span class="svelte-nu8i9f">
+                                      {"Australian dollar "}
+                                      <span class="picker-muted svelte-nu8i9f">
+                                        · AUD (A$)
+                                      </span>
+                                    </span>
+                                    <span class="picker-check svelte-nu8i9f" aria-hidden="true">
+                                      <img
+                                        src="/icons/ui/icon-checkmark.svg"
+                                        width="17"
+                                        height="16"
+                                        alt=""
+                                        aria-hidden="true"
+                                        class="check-icon svelte-oxbvp4"
+                                        data-align="center"
+                                      />
+                                      <Comment>{""}</Comment>
+                                    </span>
+                                  </button>
+                                  <Comment>{"]"}</Comment>
+                                </div>
+                              </div>
+                            </div>
+                          </section>
+                        </dialog>
+                        {" "}
+                        <noscript>
+                          {"<nav class=\"picker-fallback svelte-nu8i9f\" aria-label=\"Language\"><!--[--><a href=\"/fr/cookies?language=set\" hreflang=\"fr-FR\" lang=\"fr-FR\" class=\"svelte-nu8i9f\">Français</a><a href=\"/en/cookies?language=set\" hreflang=\"en\" lang=\"en\" aria-current=\"true\" class=\"svelte-nu8i9f\">English</a><!--]--></nav>"}
+                        </noscript>
+                      </div>
+                      <Comment>{""}</Comment>
+                      {" "}
+                      <ul class="footer-profiles" aria-label="Follow us on LinkedIn">
+                        <Comment>{"["}</Comment>
+                        <li>
+                          <a
+                            class="footer-profile"
+                            href="https://www.linkedin.com/in/adrien-ro/"
+                            rel="noopener noreferrer"
+                            target="_blank"
+                            aria-label="Adrien Robert on LinkedIn (new tab)"
+                          >
+                            <span class="footer-profile-face">
+                              <Comment>{"[0"}</Comment>
+                              <img src="/media/team/adrien.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
+                              <Comment>{"]"}</Comment>
+                            </span>
+                            {" "}
+                            <img
+                              class="footer-profile-badge"
+                              src="/icons/ui/icon-linkedin.svg"
+                              alt=""
+                              width="16"
+                              height="16"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </a>
+                        </li>
+                        <li>
+                          <a
+                            class="footer-profile"
+                            href="https://www.linkedin.com/in/agatheleduc-graphiste/"
+                            rel="noopener noreferrer"
+                            target="_blank"
+                            aria-label="Agathe Leduc on LinkedIn (new tab)"
+                          >
+                            <span class="footer-profile-face">
+                              <Comment>{"[0"}</Comment>
+                              <img src="/media/team/agathe.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
+                              <Comment>{"]"}</Comment>
+                            </span>
+                            {" "}
+                            <img
+                              class="footer-profile-badge"
+                              src="/icons/ui/icon-linkedin.svg"
+                              alt=""
+                              width="16"
+                              height="16"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </a>
+                        </li>
+                        <li>
+                          <a
+                            class="footer-profile"
+                            href="https://www.linkedin.com/company/sybiosme/"
+                            rel="noopener noreferrer"
+                            target="_blank"
+                            aria-label="SYBIOSME on LinkedIn (new tab)"
+                          >
+                            <span class="footer-profile-face footer-profile-studio">
+                              <Comment>{"[-1"}</Comment>
+                              <svg
+                                class="h-logo w-auto "
+                                viewBox="0 0 56.9 47.9"
+                                role="presentation"
+                                aria-hidden="true"
+                                focusable="false"
+                                xmlns="http://www.w3.org/2000/svg"
+                              >
+                                <path
+                                  fill="currentColor"
+                                  d="M13.8 0.0L42.9 0.0Q44.5 0.0 45.6 1.2L45.8 1.3Q46.9 2.5 47.3 4.1L47.7 5.9Q48.1 7.5 49.5 8.4L50.0 8.7Q51.4 9.6 53.0 9.9L53.0 9.9Q54.6 10.1 55.7 11.3L55.8 11.3Q56.9 12.5 56.6 14.1L56.2 15.8Q55.9 17.4 54.4 17.9L52.6 18.5Q51.1 19.0 49.8 18.1L49.4 17.8Q48.1 16.9 47.7 15.3L47.3 13.4Q46.9 11.9 45.6 11.0L44.9 10.5Q43.6 9.6 42.0 9.6L15.1 9.5Q13.5 9.5 12.2 10.4L11.2 11.2Q9.9 12.1 9.9 13.7L9.9 15.0Q9.9 16.6 11.1 17.7L11.3 17.9Q12.5 19.0 14.1 19.0L41.9 19.1Q43.5 19.1 44.8 20.0L45.3 20.4Q46.6 21.2 47.2 22.7L48.7 26.4Q49.2 27.9 50.8 28.4L54.7 29.8Q55.6 30.1 56.2 30.9L56.2 30.9Q56.9 31.8 56.9 32.8L56.9 33.9Q56.9 35.5 55.7 36.5L55.3 36.8Q54.1 37.9 52.6 38.3L50.7 38.8Q49.1 39.2 48.6 40.7L47.3 44.2Q46.8 45.6 45.7 46.8L45.7 46.8Q44.6 47.9 43.1 47.9L14.0 47.9Q12.4 47.9 11.3 46.7L11.1 46.5Q10.0 45.4 9.6 43.8L9.1 41.9Q8.8 40.4 7.4 39.5L6.8 39.1Q5.5 38.2 3.9 38.0L3.8 38.0Q2.2 37.8 1.1 36.6L1.1 36.5Q0.0 35.4 0.3 33.8L0.7 32.1Q1.0 30.5 2.5 30.0L4.2 29.4Q5.8 28.9 7.1 29.8L7.4 30.1Q8.8 31.0 9.2 32.5L9.8 34.8Q10.2 36.4 11.6 37.2L11.9 37.4Q13.2 38.2 14.8 38.3L41.8 38.4Q43.4 38.4 44.7 37.4L45.7 36.7Q47.0 35.8 47.0 34.1L47.0 32.9Q47.0 31.2 45.8 30.2L45.6 29.9Q44.4 28.9 42.8 28.9L15.0 28.8Q13.4 28.8 12.1 27.9L11.6 27.5Q10.2 26.6 9.7 25.1L8.2 21.5Q7.6 20.0 6.1 19.5L2.2 18.1Q1.2 17.8 0.6 16.9L0.6 16.9Q0.0 16.1 0.0 15.1L0.0 14.0Q0.0 12.4 1.2 11.3L1.5 11.0Q2.8 10.0 4.3 9.6L6.1 9.1Q7.6 8.8 8.2 7.3L9.6 3.7Q10.1 2.2 11.2 1.1L11.2 1.1Q12.2 0.0 13.8 0.0Z"
+                                />
+                              </svg>
+                              <Comment>{"]"}</Comment>
+                            </span>
+                            {" "}
+                            <img
+                              class="footer-profile-badge"
+                              src="/icons/ui/icon-linkedin.svg"
+                              alt=""
+                              width="16"
+                              height="16"
+                              loading="lazy"
+                              decoding="async"
+                            />
+                          </a>
+                        </li>
+                        <Comment>{"]"}</Comment>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                {" "}
+                <div class="footer-band">
+                  <div class="commerce-shell">
+                    <span>
+                      © SYBIOSME 2026 — All rights reserved.
+                    </span>
+                    <span class="num whitespace-nowrap " data-clock="">
+                      Paris
+                      <Comment>{"[-1"}</Comment>
+                      <Comment>{"]"}</Comment>
+                    </span>
+                    <Comment>{""}</Comment>
+                  </div>
+                </div>
+              </footer>
+              <Comment>{""}</Comment>
+              {" "}
+              <Comment>{"[0"}</Comment>
+              <dialog class="booking-dialog svelte-ujb45f" data-surface="paper" data-card-system="" data-lenis-prevent="" aria-label="Book a 20-minute call">
+                <div class="dialog-toolbar svelte-ujb45f">
+                  <button type="button" class="dialog-close svelte-ujb45f" aria-label="Close booking">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                    </svg>
+                    <Comment>{""}</Comment>
+                  </button>
+                </div>
+                {" "}
+                <Comment>{"[-1"}</Comment>
+                <Comment>{"]"}</Comment>
+              </dialog>
+              <Comment>{"]"}</Comment>
+            </div>
+          </div>
+          <Comment>{"]"}</Comment>
+          {" "}
+          <Comment>{"[-1"}</Comment>
+          <Comment>{"]"}</Comment>
+          <Comment>{"]"}</Comment>
+          <Comment>{"]"}</Comment>
+          {" "}
+          <Comment>{"[-1"}</Comment>
+          <Comment>{"]"}</Comment>
+          <Comment>{"]"}</Comment>
+          {"\n\t\t\t\n\t\t\t"}
+          <script nonce="txaG0Zhhn1kB18hASHObDA==">
+            {"\n\t\t\t\t{\n\t\t\t\t\t__sveltekit_rv21qu = {\n\t\t\t\t\t\tbase: new URL(\"..\", location).pathname.slice(0, -1)\n\t\t\t\t\t};\n\n\t\t\t\t\tconst element = document.currentScript.parentElement;\n\n\t\t\t\t\tPromise.all([\n\t\t\t\t\t\timport(\"../_app/immutable/entry/start.Dzky89Ob.js\"),\n\t\t\t\t\t\timport(\"../_app/immutable/entry/app.Lbr9Dbf7.js\")\n\t\t\t\t\t]).then(([kit, app]) => {\n\t\t\t\t\t\tkit.start(app, element, {\n\t\t\t\t\t\t\tnode_ids: [0, 23],\n\t\t\t\t\t\t\tdata: [{type:\"data\",data:{locale:\"en\",currency:\"usd\",currencyChosen:false,country:\"IN\",resources:true},uses:{}},null],\n\t\t\t\t\t\t\tform: null,\n\t\t\t\t\t\t\terror: null\n\t\t\t\t\t\t});\n\t\t\t\t\t});\n\t\t\t\t}\n\t\t\t"}
+          </script>
+          {"\n\t\t"}
+        </div>
+        {"\n  \n\n"}
+      </body>
+    </html>
+  );
+}

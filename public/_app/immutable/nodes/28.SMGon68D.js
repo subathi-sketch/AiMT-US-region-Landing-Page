@@ -1,0 +1,1 @@
+import"../chunks/q4rag5QO.js";import{L as c}from"../chunks/D59AGt6S.js";import{M as r}from"../chunks/CiUl4R0u.js";import{p as t}from"../chunks/470q_YwG.js";function n(o){c(o,{get doc(){return t},choice:e=>{r(e,{})},$$slots:{choice:!0}})}export{n as component};
