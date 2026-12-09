@@ -17,8 +17,8 @@ const copy = new Map(Object.entries({
   "Not the other way around.": "Pretty doesn’t pay the bills. Calls do.",
   "Your tailor-made website is online in 10 days, with no setup fee. Your budget goes to what matters: analysing it, improving it and turning it into a real asset. From month 13, it is yours.": "An outdated mobile site can cost you calls. We design, write and launch your new site for you, with a clear offer, proof customers can see, and a call button they can reach.",
   "Get started": "See what I get",
-  "Performance": "Clear offer",
-  "Designed to be visible. Built to be useful.": "Tell customers what you do and why they should call.",
+  "Performance": "Direct communication",
+  "Designed to be visible. Built to be useful.": "Talk directly with the team building your website, from the first call to launch.",
   "Subscription": "Proof customers can see",
   "Website creation included. A predictable budget.": "Give people a reason to trust you before they reach out.",
   "Improvement": "Easy to call",
@@ -38,8 +38,6 @@ const copy = new Map(Object.entries({
   "Going live is just one step.": "Love it or it’s free.",
   "The journey continues to turn your website into a real": "Live in 7 days, or you don’t pay. If you don’t love it after two rounds of changes, it’s",
   "asset": "free",
-  "Made for you.": "Explore what’s possible.",
-  "Without limits.": "Design examples",
   "Your website, ready in ten working days.": "Want a site like this? Book your free call.",
   "Subscriptions": "The 7-Day Phone-Ringer Website",
   "Choose.": "Everything you need.",
@@ -186,26 +184,11 @@ function updateCopy() {
   }
 
   const portfolio = document.querySelector('[data-section="portfolio"]');
-  const letters = portfolio?.querySelectorAll("[data-hi] [data-ch]");
-  const label = "Design examples";
-  if (letters?.length === label.length) {
-    letters.forEach((letter, index) => {
-      if (letter.firstChild?.nodeType === Node.TEXT_NODE) letter.firstChild.data = label[index];
-    });
-  }
   for (const image of portfolio?.querySelectorAll("img[alt]") ?? []) {
     if (image.alt && !image.alt.startsWith("Design reference:")) image.alt = "Design reference: " + image.alt;
   }
 
   const offer = document.querySelector('[data-section="subscription"]');
-  const checkout = offer?.querySelector("form.card-stack");
-  if (checkout) {
-    checkout.inert = true;
-    replaceText(checkout.querySelector(".payment-terms p"), "Preview only. Discuss your project on a free call.");
-    for (const paragraph of checkout.querySelectorAll(".payment-terms p:not(:first-child), fieldset p")) {
-      if (/SYBIOSME|Stripe|IBAN|tax code|\$\d/i.test(paragraph.textContent)) replaceText(paragraph, "");
-    }
-  }
   for (const status of offer?.querySelectorAll('[role="status"][aria-atomic="true"]') ?? []) {
     replaceText(status, "Built, written and live in 7 days.");
   }

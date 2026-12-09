@@ -45,21 +45,13 @@ export default function Page() {
         {"\n    "}
         <Comment>{" The mark in the tab: the SVG follows the browser's colour scheme\n         (ink on light, white on dark); the ICO — listed first, with a size,\n         so Chromium still prefers the SVG — is what Safari takes. "}</Comment>
         {"\n    "}
-        <link rel="icon" href="../favicon.ico" sizes="32x32" />
+        <link rel="icon" href="/icons/app/favicon-96.png" type="image/png" sizes="96x96" />
+        <link rel="apple-touch-icon" href="/icons/app/apple-touch-icon.png" sizes="180x180" />
+        <link rel="manifest" href="/site.webmanifest" />
         {"\n    "}
-        <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+        <meta name="application-name" content="AiMT" />
         {"\n    "}
-        <link rel="icon" href="../icons/app/favicon-96.png" type="image/png" sizes="96x96" />
-        {"\n    "}
-        <link rel="apple-touch-icon" href="../icons/app/apple-touch-icon.png" sizes="180x180" />
-        {"\n    "}
-        <link rel="mask-icon" href="../icons/app/safari-pinned-tab.svg" color="#1c1c1c" />
-        {"\n    "}
-        <link rel="manifest" href="../site.webmanifest" />
-        {"\n    "}
-        <meta name="application-name" content="SYBIOSME" />
-        {"\n    "}
-        <meta name="apple-mobile-web-app-title" content="SYBIOSME" />
+        <meta name="apple-mobile-web-app-title" content="AiMT" />
         {"\n    "}
         <meta name="theme-color" content="#1c1c1c" media="(prefers-color-scheme: dark)" />
         {"\n    "}
@@ -214,6 +206,8 @@ export default function Page() {
           {".resources-intro.svelte-gczoum{min-inline-size:0}.resources-eyebrow.svelte-gczoum{margin:0 0 var(--spacing-xs);font-size:var(--text-body);color:var(--color-ink);font-weight:500;line-height:1}.resources-eyebrow.svelte-gczoum:before{content:\"\";background:var(--color-brand-orange);vertical-align:.1em;border-radius:50%;block-size:6px;inline-size:6px;margin-inline-end:8px;display:inline-block}.resources-title.svelte-gczoum{text-wrap:balance;max-inline-size:none;margin:0}.resources-title.svelte-gczoum>span:where(.svelte-gczoum){display:block}.resources-lede.svelte-gczoum{max-inline-size:43rem;color:var(--color-ink-soft);font-size:var(--text-body);text-wrap:pretty;margin:24px 0 0;line-height:1.45}.resources-library.svelte-gczoum{gap:var(--spacing-xl) var(--spacing-gutter);padding-block:var(--page-top) var(--spacing-2xl);align-items:start;display:grid}.resources-library.svelte-gczoum>:where(.svelte-gczoum){min-inline-size:0}.resources-controls.svelte-gczoum{gap:var(--spacing-gutter);display:grid}.resources-search.svelte-gczoum{gap:12px;display:grid}.resources-search-label.svelte-gczoum{margin-block-end:0;font-size:.875rem;font-weight:500}.resources-search-field.svelte-gczoum{border-radius:var(--radius-pill);background:var(--color-field);min-block-size:48px;box-shadow:inset 0 0 0 1px var(--color-ring);align-items:center;gap:0;padding-inline:4px 16px;display:flex}.resources-search-field.svelte-gczoum:focus-within{outline:2px solid var(--color-focus);outline-offset:3px}.resources-search-submit.svelte-gczoum{border-radius:var(--radius-pill);min-block-size:44px;inline-size:40px;color:var(--color-ink);cursor:pointer;background:0 0;border:0;flex:none;place-items:center;padding:0;display:grid}.resources-search-submit.svelte-gczoum:focus-visible{outline:2px solid var(--color-focus);outline-offset:-2px}.resources-search-icon.svelte-gczoum{opacity:.65;border:2px solid;border-radius:50%;flex:none;block-size:16px;inline-size:16px;position:relative}.resources-search-icon.svelte-gczoum:after{content:\"\";background:currentColor;width:6px;height:2px;position:absolute;inset:auto -5px -2px auto;rotate:45deg}.resources-search-field.svelte-gczoum input:where(.svelte-gczoum){inline-size:100%;min-inline-size:0;color:var(--color-ink);font:inherit;background:0 0;border:0;outline:none;padding-block:12px;font-size:1rem}.resources-search-field.svelte-gczoum input:where(.svelte-gczoum)::placeholder{color:var(--color-ink-soft);opacity:1}.resources-filter.svelte-gczoum{border:0;min-inline-size:0;margin:0;padding:0}.resources-filter.svelte-gczoum legend:where(.svelte-gczoum){border-block-end:1px solid var(--color-rule);inline-size:100%;padding:0 0 16px;display:none}.resources-filter-row.svelte-gczoum{display:none}.resources-topic-picker.svelte-gczoum{min-inline-size:0;min-block-size:var(--spacing-field);border-radius:var(--radius-field);background:var(--color-field);color:var(--color-ink);display:block;position:relative}.resources-topic-label.svelte-gczoum{inset:16px auto auto var(--spacing-field-x);pointer-events:none;position:absolute}.resources-topic-picker.svelte-gczoum select:where(.svelte-gczoum){appearance:none;inline-size:100%;min-block-size:var(--spacing-field);padding:32px calc(var(--spacing-field-x) + 24px + var(--spacing-field-gap)) 16px var(--spacing-field-x);color:inherit;font:inherit;font-size:var(--text-body);letter-spacing:var(--tracking-copy);cursor:pointer;background:0 0;border:0;border-radius:0;outline:none;margin:0;font-weight:500;line-height:1.25;display:block}.resources-topic-picker.svelte-gczoum select:where(.svelte-gczoum) option:where(.svelte-gczoum){background:var(--color-field);color:var(--color-ink)}.resources-topic-picker.svelte-gczoum:focus-within{outline:2px solid var(--color-focus);outline-offset:-2px}.resources-topic-chevron.svelte-gczoum{pointer-events:none;position:absolute;inset-block-start:calc(50% - 12px);inset-inline-end:var(--spacing-field-x)}.resources-filter-row.svelte-gczoum label:where(.svelte-gczoum){border-block-end:1px solid var(--color-rule);min-block-size:48px;color:var(--color-ink-soft);cursor:pointer;transition:background-color var(--dur-fast),color var(--dur-fast);align-items:center;gap:12px;padding:12px 0;font-size:.9375rem;line-height:1.3;display:flex}.resources-filter-count.svelte-gczoum{font-variant-numeric:tabular-nums;margin-inline-start:auto;font-size:.8125rem}.resources-filter.svelte-gczoum input:where(.svelte-gczoum):checked+label:where(.svelte-gczoum){color:var(--color-ink)}.resources-filter.svelte-gczoum input:where(.svelte-gczoum):checked+label:where(.svelte-gczoum) .radio-mark{border-color:currentColor}.resources-filter.svelte-gczoum input:where(.svelte-gczoum):checked+label:where(.svelte-gczoum) .radio-mark>span{opacity:1;transform:scale(1)}.resources-filter.svelte-gczoum input:where(.svelte-gczoum):focus-visible+label:where(.svelte-gczoum){outline:2px solid var(--color-focus);outline-offset:2px}.resources-filter-row.svelte-gczoum label:where(.svelte-gczoum):hover{color:var(--color-ink)}.resources-sidebar-next.svelte-gczoum{gap:var(--card-gap);grid-template-columns:minmax(0,1fr);min-inline-size:0;display:grid}.resources-section-title.svelte-gczoum{margin:0}.resources-feature-grid.svelte-gczoum{gap:var(--card-gap);margin:var(--spacing-gutter) 0 0;padding:0;list-style:none;display:grid}.resources-browse.svelte-gczoum{scroll-margin-top:var(--page-top);margin-block-start:var(--spacing-xl)}.resources-browse-head.svelte-gczoum{flex-wrap:wrap;justify-content:space-between;gap:8px 12px}.resources-result-count.svelte-gczoum{color:var(--color-ink-soft);margin:0;font-size:.875rem}.resources-grid.svelte-gczoum{margin:0;padding:0;list-style:none}.resources-grid.svelte-gczoum>li:where(.svelte-gczoum){padding-block:var(--spacing-gutter);border-block-end:1px solid var(--color-rule)}.resources-library.svelte-gczoum:has(input[value=choose]:where(.svelte-gczoum):checked) .resources-grid:where(.svelte-gczoum)>li:where(.svelte-gczoum):not([data-topic=choose]),.resources-library.svelte-gczoum:has(input[value=prepare]:where(.svelte-gczoum):checked) .resources-grid:where(.svelte-gczoum)>li:where(.svelte-gczoum):not([data-topic=prepare]),.resources-library.svelte-gczoum:has(input[value=grow]:where(.svelte-gczoum):checked) .resources-grid:where(.svelte-gczoum)>li:where(.svelte-gczoum):not([data-topic=grow]),.resources-library[data-filtered].svelte-gczoum .resources-featured:where(.svelte-gczoum){display:none}.resources-library[data-filtered].svelte-gczoum .resources-browse:where(.svelte-gczoum){margin-block-start:0}.resources-empty.svelte-gczoum{padding-block:var(--spacing-lg)}.resources-empty.svelte-gczoum p:where(.svelte-gczoum){line-height:1.4}.resources-reset.svelte-gczoum{margin-block-start:24px;display:inline-block}.resources-library.svelte-gczoum [hidden]:where(.svelte-gczoum){display:none}.resources-library.svelte-gczoum a:where(.svelte-gczoum):focus-visible{outline:2px solid var(--color-focus);outline-offset:4px}@media (width>=40rem){.resources-feature-grid.svelte-gczoum{grid-template-columns:repeat(2,minmax(0,1fr))}.resources-feature-lead.svelte-gczoum{grid-column:1/-1}}@media (40rem<=width<80rem){.resources-library.svelte-gczoum[data-enhanced] .resources-filter-row:where(.svelte-gczoum){gap:var(--spacing-xs);flex-wrap:wrap;padding-block-start:16px;display:flex}.resources-filter-row.svelte-gczoum label:where(.svelte-gczoum){border-radius:var(--radius-pill);background:var(--color-field);border:0;padding:12px}.resources-filter.svelte-gczoum input:where(.svelte-gczoum):checked+label:where(.svelte-gczoum){box-shadow:inset 0 0 0 1px var(--color-ring)}}@media (width>=40rem){.resources-library.svelte-gczoum[data-enhanced] .resources-topic-picker:where(.svelte-gczoum){display:none}.resources-library.svelte-gczoum[data-enhanced] .resources-filter:where(.svelte-gczoum) legend:where(.svelte-gczoum){display:block}}@media (width>=48rem) and (width<80rem){.resources-sidebar-next.svelte-gczoum{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}}@media (width>=80rem){.resources-library.svelte-gczoum[data-enhanced] .resources-filter-row:where(.svelte-gczoum){display:grid}.resources-filter-row.svelte-gczoum label:where(.svelte-gczoum){padding-inline-end:var(--spacing-xs)}.resources-library.svelte-gczoum{grid-template-columns:repeat(12,minmax(0,1fr))}.resources-intro.svelte-gczoum{grid-area:1/4/auto/span 6;margin-block-start:calc((var(--header-control) - var(--text-body)) / 2 - var(--header-control) - var(--header-inset))}.resources-sidebar.svelte-gczoum{grid-area:1/1/span 2/span 3;align-self:stretch}.resources-results.svelte-gczoum{grid-area:2/4/auto/span 6}.resources-actions.svelte-gczoum{grid-area:1/10/span 2/span 3;align-self:stretch}.resources-controls.svelte-gczoum,.resources-sidebar-next.svelte-gczoum{top:var(--page-top);max-block-size:calc(100svh - var(--page-top) - var(--spacing-margin));scrollbar-width:thin;overscroll-behavior:contain;position:sticky;overflow-y:auto}.resources-controls.svelte-gczoum{top:calc(var(--page-top) - 8px);max-block-size:calc(100svh - var(--page-top) - var(--spacing-margin) + 16px);margin:-8px;padding:8px}.resources-search-label.svelte-gczoum{clip-path:inset(50%);white-space:nowrap;block-size:1px;inline-size:1px;margin:-1px;padding:0;position:absolute;overflow:hidden}}@media print{.resources-sidebar.svelte-gczoum,.resources-actions.svelte-gczoum,.resources-reset.svelte-gczoum{display:none}.resources-library.svelte-gczoum{display:block}.resources-intro.svelte-gczoum{margin-block-end:32px}}"}
         </style>
         {"\n  "}
+        <link rel="stylesheet" href="/aimt-brand.css" />
+        <script type="module" src="/aimt-logo-contrast.js" />
       </head>
       {"\n  "}
       <Comment>{" No preload attribute on the body: SvelteKit would register a `touchstart`\n       listener on it, and one touch listener makes WebKit walk the whole render\n       tree for touch regions after every layout. The portal opts in below. "}</Comment>
@@ -245,7 +239,7 @@ export default function Page() {
             </svg>
             {" "}
             <header class="site-header svelte-hv3zzy" aria-label="Site header">
-              <a class="header-brand svelte-hv3zzy" href="/en#top" aria-label="SYBIOSME — home">
+              <a class="header-brand svelte-hv3zzy" href="/en#top" aria-label="AiMT — home">
                 <span class="header-logo svelte-hv3zzy" aria-hidden="true">
                   <svg
                     class="h-logo w-auto "
@@ -2145,10 +2139,10 @@ export default function Page() {
                 <div class="footer-pitch">
                   <p class="footer-title text-title trim">
                     <span class="text-ink-soft">
-                      This is only the end of the page.
+                      Ready for a website that brings in calls?
                     </span>
                     <br />
-                    {" Imagine what comes next."}
+                    {" Start with a free strategy call."}
                   </p>
                   {" "}
                   <div class="footer-actions">
@@ -2156,12 +2150,12 @@ export default function Page() {
                     <a class="action-button" data-button="primary" data-variant="standard" data-caption="true" href="/en/book">
                       <span class="button-copy">
                         <span class="button-label text-button">
-                          Book a call
+                          Book a free call
                         </span>
                         {" "}
                         <Comment>{"[0"}</Comment>
                         <span class="button-caption">
-                          20min – No commitment
+                          15 minutes · No commitment
                         </span>
                         <Comment>{"]"}</Comment>
                         {" "}
@@ -2173,12 +2167,12 @@ export default function Page() {
                       <span class="button-reveal" aria-hidden="true">
                         <span class="button-copy">
                           <span class="button-label text-button">
-                            Book a call
+                            Book a free call
                           </span>
                           {" "}
                           <Comment>{"[0"}</Comment>
                           <span class="button-caption">
-                            20min – No commitment
+                            15 minutes · No commitment
                           </span>
                           <Comment>{"]"}</Comment>
                           {" "}
@@ -2251,31 +2245,31 @@ export default function Page() {
                 <div class="footer-side">
                   <div class="footer-columns">
                     <Comment>{"["}</Comment>
-                    <nav class="footer-column" aria-label="Explore">
+                    <nav class="footer-column" aria-label="Quick links">
                       <p class="text-body text-ink-soft trim">
-                        Explore
+                        Quick links
                       </p>
                       {" "}
                       <ul>
                         <Comment>{"["}</Comment>
                         <li>
                           <a href="/en#top">
-                            Websites by subscription
+                            Home
                           </a>
                         </li>
                         <li>
                           <a href="/en#process">
-                            How we create it
+                            How it works
                           </a>
                         </li>
                         <li>
                           <a href="/en#work">
-                            Our work
+                            Portfolio
                           </a>
                         </li>
                         <li>
                           <a href="/en#pricing">
-                            Pricing
+                            What’s included
                           </a>
                         </li>
                         <li>
@@ -2291,9 +2285,9 @@ export default function Page() {
                         <Comment>{"]"}</Comment>
                       </ul>
                     </nav>
-                    <nav class="footer-column" aria-label="Legal">
+                    <nav class="footer-column" aria-label="Policies & legal">
                       <p class="text-body text-ink-soft trim">
-                        Legal
+                        Policies & legal
                       </p>
                       {" "}
                       <ul>
@@ -2310,17 +2304,17 @@ export default function Page() {
                         </li>
                         <li>
                           <a href="/en/privacy">
-                            Privacy
+                            Privacy policy
                           </a>
                         </li>
                         <li>
                           <a href="/en/terms">
-                            Terms
+                            Terms of service
                           </a>
                         </li>
                         <li>
                           <a href="/en/cookies">
-                            Cookies
+                            Cookie policy
                           </a>
                         </li>
                         <Comment>{"]"}</Comment>
@@ -2547,74 +2541,6 @@ export default function Page() {
                       </noscript>
                     </div>
                     <Comment>{""}</Comment>
-                    {" "}
-                    <ul class="footer-profiles" aria-label="Follow us on LinkedIn">
-                      <Comment>{"["}</Comment>
-                      <li>
-                        <a
-                          class="footer-profile"
-                          href="https://www.linkedin.com/in/adrien-ro/"
-                          rel="noopener noreferrer"
-                          target="_blank"
-                          aria-label="Adrien Robert on LinkedIn (new tab)"
-                        >
-                          <span class="footer-profile-face">
-                            <Comment>{"[0"}</Comment>
-                            <img src="/media/team/adrien.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
-                            <Comment>{"]"}</Comment>
-                          </span>
-                          {" "}
-                          <img class="footer-profile-badge" src="/icons/ui/icon-linkedin.svg" alt="" width="16" height="16" loading="lazy" decoding="async" />
-                        </a>
-                      </li>
-                      <li>
-                        <a
-                          class="footer-profile"
-                          href="https://www.linkedin.com/in/agatheleduc-graphiste/"
-                          rel="noopener noreferrer"
-                          target="_blank"
-                          aria-label="Agathe Leduc on LinkedIn (new tab)"
-                        >
-                          <span class="footer-profile-face">
-                            <Comment>{"[0"}</Comment>
-                            <img src="/media/team/agathe.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
-                            <Comment>{"]"}</Comment>
-                          </span>
-                          {" "}
-                          <img class="footer-profile-badge" src="/icons/ui/icon-linkedin.svg" alt="" width="16" height="16" loading="lazy" decoding="async" />
-                        </a>
-                      </li>
-                      <li>
-                        <a
-                          class="footer-profile"
-                          href="https://www.linkedin.com/company/sybiosme/"
-                          rel="noopener noreferrer"
-                          target="_blank"
-                          aria-label="SYBIOSME on LinkedIn (new tab)"
-                        >
-                          <span class="footer-profile-face footer-profile-studio">
-                            <Comment>{"[-1"}</Comment>
-                            <svg
-                              class="h-logo w-auto "
-                              viewBox="0 0 56.9 47.9"
-                              role="presentation"
-                              aria-hidden="true"
-                              focusable="false"
-                              xmlns="http://www.w3.org/2000/svg"
-                            >
-                              <path
-                                fill="currentColor"
-                                d="M13.8 0.0L42.9 0.0Q44.5 0.0 45.6 1.2L45.8 1.3Q46.9 2.5 47.3 4.1L47.7 5.9Q48.1 7.5 49.5 8.4L50.0 8.7Q51.4 9.6 53.0 9.9L53.0 9.9Q54.6 10.1 55.7 11.3L55.8 11.3Q56.9 12.5 56.6 14.1L56.2 15.8Q55.9 17.4 54.4 17.9L52.6 18.5Q51.1 19.0 49.8 18.1L49.4 17.8Q48.1 16.9 47.7 15.3L47.3 13.4Q46.9 11.9 45.6 11.0L44.9 10.5Q43.6 9.6 42.0 9.6L15.1 9.5Q13.5 9.5 12.2 10.4L11.2 11.2Q9.9 12.1 9.9 13.7L9.9 15.0Q9.9 16.6 11.1 17.7L11.3 17.9Q12.5 19.0 14.1 19.0L41.9 19.1Q43.5 19.1 44.8 20.0L45.3 20.4Q46.6 21.2 47.2 22.7L48.7 26.4Q49.2 27.9 50.8 28.4L54.7 29.8Q55.6 30.1 56.2 30.9L56.2 30.9Q56.9 31.8 56.9 32.8L56.9 33.9Q56.9 35.5 55.7 36.5L55.3 36.8Q54.1 37.9 52.6 38.3L50.7 38.8Q49.1 39.2 48.6 40.7L47.3 44.2Q46.8 45.6 45.7 46.8L45.7 46.8Q44.6 47.9 43.1 47.9L14.0 47.9Q12.4 47.9 11.3 46.7L11.1 46.5Q10.0 45.4 9.6 43.8L9.1 41.9Q8.8 40.4 7.4 39.5L6.8 39.1Q5.5 38.2 3.9 38.0L3.8 38.0Q2.2 37.8 1.1 36.6L1.1 36.5Q0.0 35.4 0.3 33.8L0.7 32.1Q1.0 30.5 2.5 30.0L4.2 29.4Q5.8 28.9 7.1 29.8L7.4 30.1Q8.8 31.0 9.2 32.5L9.8 34.8Q10.2 36.4 11.6 37.2L11.9 37.4Q13.2 38.2 14.8 38.3L41.8 38.4Q43.4 38.4 44.7 37.4L45.7 36.7Q47.0 35.8 47.0 34.1L47.0 32.9Q47.0 31.2 45.8 30.2L45.6 29.9Q44.4 28.9 42.8 28.9L15.0 28.8Q13.4 28.8 12.1 27.9L11.6 27.5Q10.2 26.6 9.7 25.1L8.2 21.5Q7.6 20.0 6.1 19.5L2.2 18.1Q1.2 17.8 0.6 16.9L0.6 16.9Q0.0 16.1 0.0 15.1L0.0 14.0Q0.0 12.4 1.2 11.3L1.5 11.0Q2.8 10.0 4.3 9.6L6.1 9.1Q7.6 8.8 8.2 7.3L9.6 3.7Q10.1 2.2 11.2 1.1L11.2 1.1Q12.2 0.0 13.8 0.0Z"
-                              />
-                            </svg>
-                            <Comment>{"]"}</Comment>
-                          </span>
-                          {" "}
-                          <img class="footer-profile-badge" src="/icons/ui/icon-linkedin.svg" alt="" width="16" height="16" loading="lazy" decoding="async" />
-                        </a>
-                      </li>
-                      <Comment>{"]"}</Comment>
-                    </ul>
                   </div>
                 </div>
               </div>
@@ -2622,14 +2548,8 @@ export default function Page() {
               <div class="footer-band">
                 <div class="commerce-shell">
                   <span>
-                    © SYBIOSME 2026 — All rights reserved.
+                    © AiMT 2026 — All rights reserved.
                   </span>
-                  <span class="num whitespace-nowrap " data-clock="">
-                    Paris
-                    <Comment>{"[-1"}</Comment>
-                    <Comment>{"]"}</Comment>
-                  </span>
-                  <Comment>{""}</Comment>
                 </div>
               </div>
             </footer>

@@ -1,13 +1,13 @@
 {
-  "name": "SYBIOSME",
-  "short_name": "SYBIOSME",
+  "name": "AiMT",
+  "short_name": "AiMT",
   "description": "Votre site internet sur mesure en 10 jours. Une équipe pour votre croissance.",
   "lang": "fr",
   "start_url": "/",
   "scope": "/",
   "display": "browser",
   "background_color": "#ffffff",
-  "theme_color": "#1c1c1c",
+  "theme_color": "#010610",
   "icons": [
     {
       "src": "/icons/app/icon-192.png",

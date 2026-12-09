@@ -1,5 +1,7 @@
 /** @jsxImportSource @/lib/document */
 import { Comment } from '@/lib/document/jsx-runtime';
+import { PortfolioImages } from './portfolio-images';
+import { LandingCallToAction } from './call-request';
 
 export default function Page() {
   return (
@@ -12,21 +14,13 @@ export default function Page() {
         {"\n    "}
         <Comment>{" The mark in the tab: the SVG follows the browser's colour scheme\n         (ink on light, white on dark); the ICO — listed first, with a size,\n         so Chromium still prefers the SVG — is what Safari takes. "}</Comment>
         {"\n    "}
-        <link rel="icon" href="./favicon.ico" sizes="32x32" />
+        <link rel="icon" href="/icons/app/favicon-96.png" type="image/png" sizes="96x96" />
+        <link rel="apple-touch-icon" href="/icons/app/apple-touch-icon.png" sizes="180x180" />
+        <link rel="manifest" href="/site.webmanifest" />
         {"\n    "}
-        <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+        <meta name="application-name" content="AiMT" />
         {"\n    "}
-        <link rel="icon" href="./icons/app/favicon-96.png" type="image/png" sizes="96x96" />
-        {"\n    "}
-        <link rel="apple-touch-icon" href="./icons/app/apple-touch-icon.png" sizes="180x180" />
-        {"\n    "}
-        <link rel="mask-icon" href="./icons/app/safari-pinned-tab.svg" color="#1c1c1c" />
-        {"\n    "}
-        <link rel="manifest" href="./site.webmanifest" />
-        {"\n    "}
-        <meta name="application-name" content="SYBIOSME" />
-        {"\n    "}
-        <meta name="apple-mobile-web-app-title" content="SYBIOSME" />
+        <meta name="apple-mobile-web-app-title" content="AiMT" />
         {"\n    "}
         <meta name="theme-color" content="#1c1c1c" media="(prefers-color-scheme: dark)" />
         {"\n    "}
@@ -131,6 +125,9 @@ export default function Page() {
         {"\n\t\t"}
         <link href="./_app/immutable/assets/11.BnGDFmJ2.css" rel="stylesheet" />
         {"\n  "}
+        <link rel="stylesheet" href="/aimt-brand.css" />
+        <script type="module" src="/aimt-logo-contrast.js" />
+        <link rel="stylesheet" href="/aimt-feature-previews.css" />
       </head>
       {"\n  "}
       <Comment>{" No preload attribute on the body: SvelteKit would register a `touchstart`\n       listener on it, and one touch listener makes WebKit walk the whole render\n       tree for touch regions after every layout. The portal opts in below. "}</Comment>
@@ -168,7 +165,7 @@ export default function Page() {
               </a>
               {" "}
               <header class="site-header svelte-hv3zzy" aria-label="Site header">
-                <a class="header-brand svelte-hv3zzy" href="/en#top" aria-label="SYBIOSME — home">
+                <a class="header-brand svelte-hv3zzy" href="/en#top" aria-label="AiMT — home">
                   <span class="header-logo svelte-hv3zzy" aria-hidden="true">
                     <svg
                       class="h-logo w-auto "
@@ -1770,10 +1767,6 @@ export default function Page() {
                     aria-hidden="true"
                   />
                   {" "}
-                  <h2 class="sr-only">
-                    Our work
-                  </h2>
-                  {" "}
                   <div class="relative z-1 grid grid-cols-1" style="--gallery-span: 5.3999999999999995;">
                     <div
                       id="work"
@@ -1788,237 +1781,20 @@ export default function Page() {
                     <div class="col-start-1 row-start-1 self-start" data-gallery-frames="">
                       <div class="relative min-h-(--vh)">
                         <div class="flex min-h-(--vh) flex-col items-center justify-center py-xl max-md:py-lg relative z-1 svelte-vx7js5">
-                          <div class="shell relative w-full" data-plate="" data-lead="">
-                            <div class="grid-page w-full items-center">
-                              <p
-                                class="text-narrative col-[1/-1] mx-auto text-center text-balance md:col-[2/-2] lg:col-[3/span_8] svelte-vx7js5"
-                                style="max-inline-size: var(--coil-print, none); --coil-lines: 2"
-                                data-lead-ink=""
-                              >
-                                <Comment>{"["}</Comment>
-                                <Comment>{"[-1"}</Comment>
-                                <span class="block" data-line="ink">
-                                  <span class="block" data-rise="">
-                                    Made for you.
-                                  </span>
-                                </span>
-                                <Comment>{"]"}</Comment>
-                                <Comment>{"[1"}</Comment>
-                                <span class="block" data-line="hi">
-                                  <span class="sr-only">
-                                    Without limits.
-                                  </span>
-                                  <span data-hi="" aria-hidden="true">
-                                    <Comment>{"["}</Comment>
-                                    <Comment>{"[-1"}</Comment>
-                                    <Comment>{"["}</Comment>
-                                    <span data-ch="">
-                                      W
-                                    </span>
-                                    <span data-ch="">
-                                      i
-                                    </span>
-                                    <span data-ch="">
-                                      t
-                                    </span>
-                                    <span data-ch="">
-                                      h
-                                    </span>
-                                    <span data-ch="">
-                                      o
-                                    </span>
-                                    <span data-ch="">
-                                      u
-                                    </span>
-                                    <span data-ch="">
-                                      t
-                                    </span>
-                                    <Comment>{"]"}</Comment>
-                                    <Comment>{"]"}</Comment>
-                                    <Comment>{"[0"}</Comment>
-                                    {" "}
-                                    <Comment>{"]"}</Comment>
-                                    <Comment>{"[-1"}</Comment>
-                                    <Comment>{"["}</Comment>
-                                    <span data-ch="">
-                                      l
-                                    </span>
-                                    <span data-ch="">
-                                      i
-                                    </span>
-                                    <span data-ch="">
-                                      m
-                                    </span>
-                                    <span data-ch="">
-                                      i
-                                    </span>
-                                    <span data-ch="">
-                                      t
-                                    </span>
-                                    <span data-ch="">
-                                      s
-                                    </span>
-                                    <span data-ch="">
-                                      .
-                                    </span>
-                                    <Comment>{"]"}</Comment>
-                                    <Comment>{"]"}</Comment>
-                                    <Comment>{"]"}</Comment>
-                                  </span>
-                                </span>
-                                <Comment>{"]"}</Comment>
-                                <Comment>{"]"}</Comment>
-                              </p>
-                            </div>
-                          </div>
+                          <h2 class="shell relative z-1 text-center text-balance text-narrative" data-portfolio-intro="">
+                            <span class="block">Explore what’s possible.</span>
+                            {" "}
+                            <span class="block">Without limits.</span>
+                          </h2>
                           {" "}
                           <ul class="shell mt-2xl grid w-full gap-sm max-md:grid-cols-2 md:grid-cols-3" data-gallery-poster="">
                             <Comment>{"["}</Comment>
-                            <li class="overflow-clip rounded-media">
-                              <picture>
-                                <source type="image/avif" media="(max-width: 47.999rem)" srcset="/media/work/1-m.avif" />
-                                {" "}
-                                <source type="image/webp" media="(max-width: 47.999rem)" srcset="/media/work/1-m.webp" />
-                                {" "}
-                                <source type="image/avif" srcset="/media/work/1.avif" />
-                                {" "}
-                                <img
-                                  class="block h-auto w-full"
-                                  data-gallery-print=""
-                                  src="/media/work/1.webp"
-                                  alt="An executive recruitment website: a deep blue gradient and a heading with three levels of contrast."
-                                  width="1328"
-                                  height="876"
-                                  loading="lazy"
-                                  decoding="async"
-                                />
-                              </picture>
-                            </li>
-                            <li class="overflow-clip rounded-media">
-                              <picture>
-                                <source type="image/avif" media="(max-width: 47.999rem)" srcset="/media/work/2-m.avif" />
-                                {" "}
-                                <source type="image/webp" media="(max-width: 47.999rem)" srcset="/media/work/2-m.webp" />
-                                {" "}
-                                <source type="image/avif" srcset="/media/work/2.avif" />
-                                {" "}
-                                <img
-                                  class="block h-auto w-full"
-                                  data-gallery-print=""
-                                  src="/media/work/2.webp"
-                                  alt="An event florist website: wide capitals crossed by a bouquet of poppies on a cream background."
-                                  width="1328"
-                                  height="876"
-                                  loading="lazy"
-                                  decoding="async"
-                                />
-                              </picture>
-                            </li>
-                            <li class="overflow-clip rounded-media">
-                              <picture>
-                                <source type="image/avif" media="(max-width: 47.999rem)" srcset="/media/work/3-m.avif" />
-                                {" "}
-                                <source type="image/webp" media="(max-width: 47.999rem)" srcset="/media/work/3-m.webp" />
-                                {" "}
-                                <source type="image/avif" srcset="/media/work/3.avif" />
-                                {" "}
-                                <img
-                                  class="block h-auto w-full"
-                                  data-gallery-print=""
-                                  src="/media/work/3.webp"
-                                  alt="A rotisserie and catering website: a wide wordmark above a full-frame photograph."
-                                  width="1328"
-                                  height="876"
-                                  loading="lazy"
-                                  decoding="async"
-                                />
-                              </picture>
-                            </li>
-                            <li class="overflow-clip rounded-media">
-                              <picture>
-                                <source type="image/avif" media="(max-width: 47.999rem)" srcset="/media/work/4-m.avif" />
-                                {" "}
-                                <source type="image/webp" media="(max-width: 47.999rem)" srcset="/media/work/4-m.webp" />
-                                {" "}
-                                <source type="image/avif" srcset="/media/work/4.avif" />
-                                {" "}
-                                <img
-                                  class="block h-auto w-full"
-                                  data-gallery-print=""
-                                  src="/media/work/4.webp"
-                                  alt="A pharmaceutical biotech website: a scientific heading over a 3D composition of white and pale green molecules."
-                                  width="1328"
-                                  height="876"
-                                  loading="lazy"
-                                  decoding="async"
-                                />
-                              </picture>
-                            </li>
-                            <li class="overflow-clip rounded-media">
-                              <picture>
-                                <source type="image/avif" media="(max-width: 47.999rem)" srcset="/media/work/5-m.avif" />
-                                {" "}
-                                <source type="image/webp" media="(max-width: 47.999rem)" srcset="/media/work/5-m.webp" />
-                                {" "}
-                                <source type="image/avif" srcset="/media/work/5.avif" />
-                                {" "}
-                                <img
-                                  class="block h-auto w-full"
-                                  data-gallery-print=""
-                                  src="/media/work/5.webp"
-                                  alt="A film event website: uppercase and italic type on a black background with a cinema photograph."
-                                  width="1328"
-                                  height="876"
-                                  loading="lazy"
-                                  decoding="async"
-                                />
-                              </picture>
-                            </li>
-                            <li class="overflow-clip rounded-media">
-                              <picture>
-                                <source type="image/avif" media="(max-width: 47.999rem)" srcset="/media/work/6-m.avif" />
-                                {" "}
-                                <source type="image/webp" media="(max-width: 47.999rem)" srcset="/media/work/6-m.webp" />
-                                {" "}
-                                <source type="image/avif" srcset="/media/work/6.avif" />
-                                {" "}
-                                <img
-                                  class="block h-auto w-full"
-                                  data-gallery-print=""
-                                  src="/media/work/6.webp"
-                                  alt="An event caterer website: the name in orange capitals over a top-down photograph of plated dishes."
-                                  width="1328"
-                                  height="876"
-                                  loading="lazy"
-                                  decoding="async"
-                                />
-                              </picture>
-                            </li>
-                            <li class="overflow-clip rounded-media">
-                              <picture>
-                                <source type="image/avif" media="(max-width: 47.999rem)" srcset="/media/work/7-m.avif" />
-                                {" "}
-                                <source type="image/webp" media="(max-width: 47.999rem)" srcset="/media/work/7-m.webp" />
-                                {" "}
-                                <source type="image/avif" srcset="/media/work/7.avif" />
-                                {" "}
-                                <img
-                                  class="block h-auto w-full"
-                                  data-gallery-print=""
-                                  src="/media/work/7.webp"
-                                  alt="An event production agency website: an oversized heading on a light background and a vibrant photographic banner."
-                                  width="1328"
-                                  height="876"
-                                  loading="lazy"
-                                  decoding="async"
-                                />
-                              </picture>
-                            </li>
+                            <PortfolioImages locale="en" />
                             <Comment>{"]"}</Comment>
                             {" "}
                             <li
                               class="slot overflow-clip rounded-media svelte-vx7js5"
-                              style="--slot-type: 0.088; --slot-leading: 1; --slot-icon: 0.128; --slot-gap: 0.053; --slot-well: rgb(0 0 0 / 8%); --slot-ink: #000000; --slot-soft: #737373; --slot-ring: #b8b8b8;"
+                              style="--slot-type: 0.088; --slot-leading: 1; --slot-icon: 0.128; --slot-gap: 0.053;"
                               data-gallery-slot=""
                             >
                               <img class="slot-icon svelte-vx7js5" src="/icons/ui/sybiosme-empty-slot.svg" alt="" width="64" height="64" />
@@ -2038,6 +1814,8 @@ export default function Page() {
                       </div>
                     </div>
                   </div>
+                    {" "}
+                    <LandingCallToAction locale="en" placement="portfolio" />
                 </section>
                 <Comment>{""}</Comment>
                 {" "}
@@ -2623,7 +2401,7 @@ export default function Page() {
                           <Comment>{"["}</Comment>
                           <article class="option-card panel" data-option="starter-graphique" aria-labelledby="option-starter-graphique-name">
                             <div class="option-media-rail">
-                              <div class="option-media svelte-wrzszi" data-option-art="letter" aria-hidden="true">
+                              <div class="option-media svelte-wrzszi" data-option-art="chat" aria-hidden="true">
                                 <img src="/media/options/starter-graphique.webp" width="320" height="320" alt="" loading="lazy" class="svelte-wrzszi" />
                               </div>
                               <Comment>{""}</Comment>
@@ -2752,7 +2530,7 @@ export default function Page() {
                           </article>
                           <article class="option-card panel" data-option="visibilite-locale" aria-labelledby="option-visibilite-locale-name">
                             <div class="option-media-rail">
-                              <div class="option-media svelte-wrzszi" data-option-art="field" aria-hidden="true">
+                              <div class="option-media svelte-wrzszi" data-option-art="map" aria-hidden="true">
                                 <img src="/media/options/visibilite-locale.webp" width="320" height="320" alt="" loading="lazy" class="svelte-wrzszi" />
                               </div>
                               <Comment>{""}</Comment>
@@ -2881,7 +2659,7 @@ export default function Page() {
                           </article>
                           <article class="option-card panel" data-option="multilingue" aria-labelledby="option-multilingue-name">
                             <div class="option-media-rail">
-                              <div class="option-media svelte-wrzszi" data-option-art="globe" aria-hidden="true">
+                              <div class="option-media svelte-wrzszi" data-option-art="reviews" aria-hidden="true">
                                 <img src="/media/options/multilingue.webp" width="320" height="320" alt="" loading="lazy" class="svelte-wrzszi" />
                               </div>
                               <Comment>{""}</Comment>
@@ -3315,1562 +3093,7 @@ export default function Page() {
                           <Comment>{""}</Comment>
                         </div>
                         {" "}
-                        <form class="card-stack" novalidate="">
-                          <section class="form-panel panel" aria-labelledby="checkout-info" data-customer="">
-                            <div class="customer-heading">
-                              <h3 class="text-body text-ink-soft trim" id="checkout-info">
-                                Your details
-                              </h3>
-                              {" "}
-                              <Comment>{"[-1"}</Comment>
-                              <p class="customer-scope text-caption text-ink-soft trim">
-                                For professionals only
-                              </p>
-                              <Comment>{"]"}</Comment>
-                            </div>
-                            {" "}
-                            <Comment>{""}</Comment>
-                            <div class="height-shell  svelte-1th2naw" data-height-shell="" data-open="true">
-                              <div class="height-content  svelte-1th2naw" data-height-content="">
-                                <div class="checkout-columns">
-                                  <div class="flex flex-col  svelte-daz7n3">
-                                    <label
-                                      class="field-shell grid min-h-field cursor-text grid-cols-[minmax(0,1fr)_auto] content-center items-center gap-x-sm rounded-field bg-field px-field-x py-4 transition-[background-color] duration-(--dur-fast) ease-out data-invalid:bg-field-error focus-within:outline-2 focus-within:outline-offset-[-2px] focus-within:outline-focus svelte-daz7n3"
-                                      for="customer-first-name"
-                                      data-field-state="default"
-                                    >
-                                      <span class="field-copy svelte-daz7n3">
-                                        <span class="field-label svelte-daz7n3">
-                                          First name
-                                          <Comment>{"[0"}</Comment>
-                                          <span aria-hidden="true">
-                                            {" *"}
-                                          </span>
-                                          <Comment>{"]"}</Comment>
-                                        </span>
-                                        {" "}
-                                        <Comment>{"[-1"}</Comment>
-                                        <input
-                                          class="field-control min-w-0 w-full bg-transparent focus-visible:outline-none svelte-daz7n3"
-                                          id="customer-first-name"
-                                          name="firstName"
-                                          type="text"
-                                          placeholder="John"
-                                          required=""
-                                          autocomplete="given-name"
-                                          value=""
-                                        />
-                                        <Comment>{"]"}</Comment>
-                                      </span>
-                                      {" "}
-                                      <Comment>{"[-1"}</Comment>
-                                      <Comment>{"]"}</Comment>
-                                    </label>
-                                    {" "}
-                                    <Comment>{"[-1"}</Comment>
-                                    <Comment>{"]"}</Comment>
-                                  </div>
-                                  <Comment>{""}</Comment>
-                                  {" "}
-                                  <div class="flex flex-col  svelte-daz7n3">
-                                    <label
-                                      class="field-shell grid min-h-field cursor-text grid-cols-[minmax(0,1fr)_auto] content-center items-center gap-x-sm rounded-field bg-field px-field-x py-4 transition-[background-color] duration-(--dur-fast) ease-out data-invalid:bg-field-error focus-within:outline-2 focus-within:outline-offset-[-2px] focus-within:outline-focus svelte-daz7n3"
-                                      for="customer-last-name"
-                                      data-field-state="default"
-                                    >
-                                      <span class="field-copy svelte-daz7n3">
-                                        <span class="field-label svelte-daz7n3">
-                                          Last name
-                                          <Comment>{"[0"}</Comment>
-                                          <span aria-hidden="true">
-                                            {" *"}
-                                          </span>
-                                          <Comment>{"]"}</Comment>
-                                        </span>
-                                        {" "}
-                                        <Comment>{"[-1"}</Comment>
-                                        <input
-                                          class="field-control min-w-0 w-full bg-transparent focus-visible:outline-none svelte-daz7n3"
-                                          id="customer-last-name"
-                                          name="lastName"
-                                          type="text"
-                                          placeholder="Smith"
-                                          required=""
-                                          autocomplete="family-name"
-                                          value=""
-                                        />
-                                        <Comment>{"]"}</Comment>
-                                      </span>
-                                      {" "}
-                                      <Comment>{"[-1"}</Comment>
-                                      <Comment>{"]"}</Comment>
-                                    </label>
-                                    {" "}
-                                    <Comment>{"[-1"}</Comment>
-                                    <Comment>{"]"}</Comment>
-                                  </div>
-                                  <Comment>{""}</Comment>
-                                  {" "}
-                                  <div class="flex flex-col  svelte-daz7n3">
-                                    <label
-                                      class="field-shell grid min-h-field cursor-text grid-cols-[minmax(0,1fr)_auto] content-center items-center gap-x-sm rounded-field bg-field px-field-x py-4 transition-[background-color] duration-(--dur-fast) ease-out data-invalid:bg-field-error focus-within:outline-2 focus-within:outline-offset-[-2px] focus-within:outline-focus svelte-daz7n3"
-                                      for="customer-email"
-                                      data-field-state="default"
-                                    >
-                                      <span class="field-copy svelte-daz7n3">
-                                        <span class="field-label svelte-daz7n3">
-                                          Email
-                                          <Comment>{"[0"}</Comment>
-                                          <span aria-hidden="true">
-                                            {" *"}
-                                          </span>
-                                          <Comment>{"]"}</Comment>
-                                        </span>
-                                        {" "}
-                                        <Comment>{"[-1"}</Comment>
-                                        <input
-                                          class="field-control min-w-0 w-full bg-transparent focus-visible:outline-none svelte-daz7n3"
-                                          id="customer-email"
-                                          name="email"
-                                          type="email"
-                                          placeholder="alex@company.com"
-                                          required=""
-                                          autocomplete="email"
-                                          inputmode="email"
-                                          value=""
-                                        />
-                                        <Comment>{"]"}</Comment>
-                                      </span>
-                                      {" "}
-                                      <Comment>{"[-1"}</Comment>
-                                      <Comment>{"]"}</Comment>
-                                    </label>
-                                    {" "}
-                                    <Comment>{"[-1"}</Comment>
-                                    <Comment>{"]"}</Comment>
-                                  </div>
-                                  <Comment>{""}</Comment>
-                                  {" "}
-                                  <Comment>{"[0"}</Comment>
-                                  <div>
-                                    <div class="flex flex-col  svelte-daz7n3">
-                                      <label
-                                        class="field-shell grid min-h-field cursor-text grid-cols-[minmax(0,1fr)_auto] content-center items-center gap-x-sm rounded-field bg-field px-field-x py-4 transition-[background-color] duration-(--dur-fast) ease-out data-invalid:bg-field-error focus-within:outline-2 focus-within:outline-offset-[-2px] focus-within:outline-focus svelte-daz7n3"
-                                        for="customer-company"
-                                        data-field-state="default"
-                                      >
-                                        <span class="field-copy svelte-daz7n3">
-                                          <span class="field-label svelte-daz7n3">
-                                            Business
-                                            <Comment>{"[0"}</Comment>
-                                            <span aria-hidden="true">
-                                              {" *"}
-                                            </span>
-                                            <Comment>{"]"}</Comment>
-                                          </span>
-                                          {" "}
-                                          <Comment>{"[-1"}</Comment>
-                                          <input
-                                            class="field-control min-w-0 w-full bg-transparent focus-visible:outline-none svelte-daz7n3"
-                                            id="customer-company"
-                                            name="company"
-                                            type="text"
-                                            placeholder="Company name"
-                                            required=""
-                                            autocomplete="organization"
-                                            value=""
-                                          />
-                                          <Comment>{"]"}</Comment>
-                                        </span>
-                                        {" "}
-                                        <Comment>{"[-1"}</Comment>
-                                        <Comment>{"]"}</Comment>
-                                      </label>
-                                      {" "}
-                                      <Comment>{"[-1"}</Comment>
-                                      <Comment>{"]"}</Comment>
-                                    </div>
-                                    <Comment>{""}</Comment>
-                                  </div>
-                                  <Comment>{"]"}</Comment>
-                                  {" "}
-                                  <div class="flex flex-col  svelte-daz7n3">
-                                    <label
-                                      class="field-shell grid min-h-field cursor-text grid-cols-[minmax(0,1fr)_auto] content-center items-center gap-x-sm rounded-field bg-field px-field-x py-4 transition-[background-color] duration-(--dur-fast) ease-out data-invalid:bg-field-error focus-within:outline-2 focus-within:outline-offset-[-2px] focus-within:outline-focus svelte-daz7n3"
-                                      for="customer-address"
-                                      data-field-state="default"
-                                    >
-                                      <span class="field-copy svelte-daz7n3">
-                                        <span class="field-label svelte-daz7n3">
-                                          Billing address
-                                          <Comment>{"[0"}</Comment>
-                                          <span aria-hidden="true">
-                                            {" *"}
-                                          </span>
-                                          <Comment>{"]"}</Comment>
-                                        </span>
-                                        {" "}
-                                        <Comment>{"[-1"}</Comment>
-                                        <input
-                                          class="field-control min-w-0 w-full bg-transparent focus-visible:outline-none svelte-daz7n3"
-                                          id="customer-address"
-                                          name="address"
-                                          type="text"
-                                          placeholder="12 High Street"
-                                          required=""
-                                          autocomplete="address-line1"
-                                          value=""
-                                        />
-                                        <Comment>{"]"}</Comment>
-                                      </span>
-                                      {" "}
-                                      <Comment>{"[-1"}</Comment>
-                                      <Comment>{"]"}</Comment>
-                                    </label>
-                                    {" "}
-                                    <Comment>{"[-1"}</Comment>
-                                    <Comment>{"]"}</Comment>
-                                  </div>
-                                  <Comment>{""}</Comment>
-                                  {" "}
-                                  <label
-                                    class="field-shell min-h-field rounded-field bg-field px-field-x py-4 country-field svelte-a8cdfs"
-                                    for="customer-country"
-                                  >
-                                    <span class="text-caption text-ink-soft">
-                                      {"Billing country "}
-                                      <span aria-hidden="true">
-                                        *
-                                      </span>
-                                    </span>
-                                    {" "}
-                                    <span class="country-value svelte-a8cdfs" aria-hidden="true">
-                                      India
-                                    </span>
-                                    {" "}
-                                    <select id="customer-country" name="country" autocomplete="country" required="" class="svelte-a8cdfs">
-                                      <Comment>{"["}</Comment>
-                                      <option value="FR">
-                                        France
-                                      </option>
-                                      <option value="BE">
-                                        Belgium
-                                      </option>
-                                      <option value="CH">
-                                        Switzerland
-                                      </option>
-                                      <option value="LU">
-                                        Luxembourg
-                                      </option>
-                                      <option value="GB">
-                                        United Kingdom
-                                      </option>
-                                      <option value="US">
-                                        United States
-                                      </option>
-                                      <option value="CA">
-                                        Canada
-                                      </option>
-                                      <option value="AU">
-                                        Australia
-                                      </option>
-                                      <Comment>{"]"}</Comment>
-                                      <option disabled="">
-                                        ──────────
-                                      </option>
-                                      <Comment>{"["}</Comment>
-                                      <option value="AF">
-                                        Afghanistan
-                                      </option>
-                                      <option value="AX">
-                                        Åland Islands
-                                      </option>
-                                      <option value="AL">
-                                        Albania
-                                      </option>
-                                      <option value="DZ">
-                                        Algeria
-                                      </option>
-                                      <option value="AS">
-                                        American Samoa
-                                      </option>
-                                      <option value="AD">
-                                        Andorra
-                                      </option>
-                                      <option value="AO">
-                                        Angola
-                                      </option>
-                                      <option value="AI">
-                                        Anguilla
-                                      </option>
-                                      <option value="AQ">
-                                        Antarctica
-                                      </option>
-                                      <option value="AG">
-                                        {"Antigua & Barbuda"}
-                                      </option>
-                                      <option value="AR">
-                                        Argentina
-                                      </option>
-                                      <option value="AM">
-                                        Armenia
-                                      </option>
-                                      <option value="AW">
-                                        Aruba
-                                      </option>
-                                      <option value="AT">
-                                        Austria
-                                      </option>
-                                      <option value="AZ">
-                                        Azerbaijan
-                                      </option>
-                                      <option value="BS">
-                                        Bahamas
-                                      </option>
-                                      <option value="BH">
-                                        Bahrain
-                                      </option>
-                                      <option value="BD">
-                                        Bangladesh
-                                      </option>
-                                      <option value="BB">
-                                        Barbados
-                                      </option>
-                                      <option value="BZ">
-                                        Belize
-                                      </option>
-                                      <option value="BJ">
-                                        Benin
-                                      </option>
-                                      <option value="BM">
-                                        Bermuda
-                                      </option>
-                                      <option value="BT">
-                                        Bhutan
-                                      </option>
-                                      <option value="BO">
-                                        Bolivia
-                                      </option>
-                                      <option value="BA">
-                                        {"Bosnia & Herzegovina"}
-                                      </option>
-                                      <option value="BW">
-                                        Botswana
-                                      </option>
-                                      <option value="BV">
-                                        Bouvet Island
-                                      </option>
-                                      <option value="BR">
-                                        Brazil
-                                      </option>
-                                      <option value="IO">
-                                        British Indian Ocean Territory
-                                      </option>
-                                      <option value="VG">
-                                        British Virgin Islands
-                                      </option>
-                                      <option value="BN">
-                                        Brunei
-                                      </option>
-                                      <option value="BG">
-                                        Bulgaria
-                                      </option>
-                                      <option value="BF">
-                                        Burkina Faso
-                                      </option>
-                                      <option value="BI">
-                                        Burundi
-                                      </option>
-                                      <option value="KH">
-                                        Cambodia
-                                      </option>
-                                      <option value="CM">
-                                        Cameroon
-                                      </option>
-                                      <option value="CV">
-                                        Cape Verde
-                                      </option>
-                                      <option value="BQ">
-                                        Caribbean Netherlands
-                                      </option>
-                                      <option value="KY">
-                                        Cayman Islands
-                                      </option>
-                                      <option value="CF">
-                                        Central African Republic
-                                      </option>
-                                      <option value="TD">
-                                        Chad
-                                      </option>
-                                      <option value="CL">
-                                        Chile
-                                      </option>
-                                      <option value="CN">
-                                        China
-                                      </option>
-                                      <option value="CX">
-                                        Christmas Island
-                                      </option>
-                                      <option value="CC">
-                                        Cocos (Keeling) Islands
-                                      </option>
-                                      <option value="CO">
-                                        Colombia
-                                      </option>
-                                      <option value="KM">
-                                        Comoros
-                                      </option>
-                                      <option value="CG">
-                                        Congo - Brazzaville
-                                      </option>
-                                      <option value="CD">
-                                        Congo - Kinshasa
-                                      </option>
-                                      <option value="CK">
-                                        Cook Islands
-                                      </option>
-                                      <option value="CR">
-                                        Costa Rica
-                                      </option>
-                                      <option value="CI">
-                                        Côte d’Ivoire
-                                      </option>
-                                      <option value="HR">
-                                        Croatia
-                                      </option>
-                                      <option value="CW">
-                                        Curaçao
-                                      </option>
-                                      <option value="CY">
-                                        Cyprus
-                                      </option>
-                                      <option value="CZ">
-                                        Czechia
-                                      </option>
-                                      <option value="DK">
-                                        Denmark
-                                      </option>
-                                      <option value="DJ">
-                                        Djibouti
-                                      </option>
-                                      <option value="DM">
-                                        Dominica
-                                      </option>
-                                      <option value="DO">
-                                        Dominican Republic
-                                      </option>
-                                      <option value="EC">
-                                        Ecuador
-                                      </option>
-                                      <option value="EG">
-                                        Egypt
-                                      </option>
-                                      <option value="SV">
-                                        El Salvador
-                                      </option>
-                                      <option value="GQ">
-                                        Equatorial Guinea
-                                      </option>
-                                      <option value="ER">
-                                        Eritrea
-                                      </option>
-                                      <option value="EE">
-                                        Estonia
-                                      </option>
-                                      <option value="SZ">
-                                        Eswatini
-                                      </option>
-                                      <option value="ET">
-                                        Ethiopia
-                                      </option>
-                                      <option value="FK">
-                                        Falkland Islands
-                                      </option>
-                                      <option value="FO">
-                                        Faroe Islands
-                                      </option>
-                                      <option value="FJ">
-                                        Fiji
-                                      </option>
-                                      <option value="FI">
-                                        Finland
-                                      </option>
-                                      <option value="GF">
-                                        French Guiana
-                                      </option>
-                                      <option value="PF">
-                                        French Polynesia
-                                      </option>
-                                      <option value="TF">
-                                        French Southern Territories
-                                      </option>
-                                      <option value="GA">
-                                        Gabon
-                                      </option>
-                                      <option value="GM">
-                                        Gambia
-                                      </option>
-                                      <option value="GE">
-                                        Georgia
-                                      </option>
-                                      <option value="DE">
-                                        Germany
-                                      </option>
-                                      <option value="GH">
-                                        Ghana
-                                      </option>
-                                      <option value="GI">
-                                        Gibraltar
-                                      </option>
-                                      <option value="GR">
-                                        Greece
-                                      </option>
-                                      <option value="GL">
-                                        Greenland
-                                      </option>
-                                      <option value="GD">
-                                        Grenada
-                                      </option>
-                                      <option value="GP">
-                                        Guadeloupe
-                                      </option>
-                                      <option value="GU">
-                                        Guam
-                                      </option>
-                                      <option value="GT">
-                                        Guatemala
-                                      </option>
-                                      <option value="GG">
-                                        Guernsey
-                                      </option>
-                                      <option value="GN">
-                                        Guinea
-                                      </option>
-                                      <option value="GW">
-                                        Guinea-Bissau
-                                      </option>
-                                      <option value="GY">
-                                        Guyana
-                                      </option>
-                                      <option value="HT">
-                                        Haiti
-                                      </option>
-                                      <option value="HM">
-                                        {"Heard & McDonald Islands"}
-                                      </option>
-                                      <option value="HN">
-                                        Honduras
-                                      </option>
-                                      <option value="HK">
-                                        Hong Kong SAR China
-                                      </option>
-                                      <option value="HU">
-                                        Hungary
-                                      </option>
-                                      <option value="IS">
-                                        Iceland
-                                      </option>
-                                      <option value="IN" selected="">
-                                        India
-                                      </option>
-                                      <option value="ID">
-                                        Indonesia
-                                      </option>
-                                      <option value="IQ">
-                                        Iraq
-                                      </option>
-                                      <option value="IE">
-                                        Ireland
-                                      </option>
-                                      <option value="IM">
-                                        Isle of Man
-                                      </option>
-                                      <option value="IL">
-                                        Israel
-                                      </option>
-                                      <option value="IT">
-                                        Italy
-                                      </option>
-                                      <option value="JM">
-                                        Jamaica
-                                      </option>
-                                      <option value="JP">
-                                        Japan
-                                      </option>
-                                      <option value="JE">
-                                        Jersey
-                                      </option>
-                                      <option value="JO">
-                                        Jordan
-                                      </option>
-                                      <option value="KZ">
-                                        Kazakhstan
-                                      </option>
-                                      <option value="KE">
-                                        Kenya
-                                      </option>
-                                      <option value="KI">
-                                        Kiribati
-                                      </option>
-                                      <option value="XK">
-                                        Kosovo
-                                      </option>
-                                      <option value="KW">
-                                        Kuwait
-                                      </option>
-                                      <option value="KG">
-                                        Kyrgyzstan
-                                      </option>
-                                      <option value="LA">
-                                        Laos
-                                      </option>
-                                      <option value="LV">
-                                        Latvia
-                                      </option>
-                                      <option value="LB">
-                                        Lebanon
-                                      </option>
-                                      <option value="LS">
-                                        Lesotho
-                                      </option>
-                                      <option value="LR">
-                                        Liberia
-                                      </option>
-                                      <option value="LY">
-                                        Libya
-                                      </option>
-                                      <option value="LI">
-                                        Liechtenstein
-                                      </option>
-                                      <option value="LT">
-                                        Lithuania
-                                      </option>
-                                      <option value="MO">
-                                        Macao SAR China
-                                      </option>
-                                      <option value="MG">
-                                        Madagascar
-                                      </option>
-                                      <option value="MW">
-                                        Malawi
-                                      </option>
-                                      <option value="MY">
-                                        Malaysia
-                                      </option>
-                                      <option value="MV">
-                                        Maldives
-                                      </option>
-                                      <option value="ML">
-                                        Mali
-                                      </option>
-                                      <option value="MT">
-                                        Malta
-                                      </option>
-                                      <option value="MH">
-                                        Marshall Islands
-                                      </option>
-                                      <option value="MQ">
-                                        Martinique
-                                      </option>
-                                      <option value="MR">
-                                        Mauritania
-                                      </option>
-                                      <option value="MU">
-                                        Mauritius
-                                      </option>
-                                      <option value="YT">
-                                        Mayotte
-                                      </option>
-                                      <option value="MX">
-                                        Mexico
-                                      </option>
-                                      <option value="FM">
-                                        Micronesia
-                                      </option>
-                                      <option value="MD">
-                                        Moldova
-                                      </option>
-                                      <option value="MC">
-                                        Monaco
-                                      </option>
-                                      <option value="MN">
-                                        Mongolia
-                                      </option>
-                                      <option value="ME">
-                                        Montenegro
-                                      </option>
-                                      <option value="MS">
-                                        Montserrat
-                                      </option>
-                                      <option value="MA">
-                                        Morocco
-                                      </option>
-                                      <option value="MZ">
-                                        Mozambique
-                                      </option>
-                                      <option value="MM">
-                                        Myanmar (Burma)
-                                      </option>
-                                      <option value="NA">
-                                        Namibia
-                                      </option>
-                                      <option value="NR">
-                                        Nauru
-                                      </option>
-                                      <option value="NP">
-                                        Nepal
-                                      </option>
-                                      <option value="NL">
-                                        Netherlands
-                                      </option>
-                                      <option value="NC">
-                                        New Caledonia
-                                      </option>
-                                      <option value="NZ">
-                                        New Zealand
-                                      </option>
-                                      <option value="NI">
-                                        Nicaragua
-                                      </option>
-                                      <option value="NE">
-                                        Niger
-                                      </option>
-                                      <option value="NG">
-                                        Nigeria
-                                      </option>
-                                      <option value="NU">
-                                        Niue
-                                      </option>
-                                      <option value="NF">
-                                        Norfolk Island
-                                      </option>
-                                      <option value="MK">
-                                        North Macedonia
-                                      </option>
-                                      <option value="MP">
-                                        Northern Mariana Islands
-                                      </option>
-                                      <option value="NO">
-                                        Norway
-                                      </option>
-                                      <option value="OM">
-                                        Oman
-                                      </option>
-                                      <option value="PK">
-                                        Pakistan
-                                      </option>
-                                      <option value="PW">
-                                        Palau
-                                      </option>
-                                      <option value="PS">
-                                        Palestinian Territories
-                                      </option>
-                                      <option value="PA">
-                                        Panama
-                                      </option>
-                                      <option value="PG">
-                                        Papua New Guinea
-                                      </option>
-                                      <option value="PY">
-                                        Paraguay
-                                      </option>
-                                      <option value="PE">
-                                        Peru
-                                      </option>
-                                      <option value="PH">
-                                        Philippines
-                                      </option>
-                                      <option value="PN">
-                                        Pitcairn Islands
-                                      </option>
-                                      <option value="PL">
-                                        Poland
-                                      </option>
-                                      <option value="PT">
-                                        Portugal
-                                      </option>
-                                      <option value="PR">
-                                        Puerto Rico
-                                      </option>
-                                      <option value="QA">
-                                        Qatar
-                                      </option>
-                                      <option value="RE">
-                                        Réunion
-                                      </option>
-                                      <option value="RO">
-                                        Romania
-                                      </option>
-                                      <option value="RW">
-                                        Rwanda
-                                      </option>
-                                      <option value="WS">
-                                        Samoa
-                                      </option>
-                                      <option value="SM">
-                                        San Marino
-                                      </option>
-                                      <option value="ST">
-                                        {"São Tomé & Príncipe"}
-                                      </option>
-                                      <option value="SA">
-                                        Saudi Arabia
-                                      </option>
-                                      <option value="SN">
-                                        Senegal
-                                      </option>
-                                      <option value="RS">
-                                        Serbia
-                                      </option>
-                                      <option value="SC">
-                                        Seychelles
-                                      </option>
-                                      <option value="SL">
-                                        Sierra Leone
-                                      </option>
-                                      <option value="SG">
-                                        Singapore
-                                      </option>
-                                      <option value="SX">
-                                        Sint Maarten
-                                      </option>
-                                      <option value="SK">
-                                        Slovakia
-                                      </option>
-                                      <option value="SI">
-                                        Slovenia
-                                      </option>
-                                      <option value="SB">
-                                        Solomon Islands
-                                      </option>
-                                      <option value="SO">
-                                        Somalia
-                                      </option>
-                                      <option value="ZA">
-                                        South Africa
-                                      </option>
-                                      <option value="GS">
-                                        {"South Georgia & South Sandwich Islands"}
-                                      </option>
-                                      <option value="KR">
-                                        South Korea
-                                      </option>
-                                      <option value="SS">
-                                        South Sudan
-                                      </option>
-                                      <option value="ES">
-                                        Spain
-                                      </option>
-                                      <option value="LK">
-                                        Sri Lanka
-                                      </option>
-                                      <option value="BL">
-                                        St. Barthélemy
-                                      </option>
-                                      <option value="SH">
-                                        St. Helena
-                                      </option>
-                                      <option value="KN">
-                                        {"St. Kitts & Nevis"}
-                                      </option>
-                                      <option value="LC">
-                                        St. Lucia
-                                      </option>
-                                      <option value="MF">
-                                        St. Martin
-                                      </option>
-                                      <option value="PM">
-                                        {"St. Pierre & Miquelon"}
-                                      </option>
-                                      <option value="VC">
-                                        {"St. Vincent & Grenadines"}
-                                      </option>
-                                      <option value="SD">
-                                        Sudan
-                                      </option>
-                                      <option value="SR">
-                                        Suriname
-                                      </option>
-                                      <option value="SJ">
-                                        {"Svalbard & Jan Mayen"}
-                                      </option>
-                                      <option value="SE">
-                                        Sweden
-                                      </option>
-                                      <option value="TW">
-                                        Taiwan
-                                      </option>
-                                      <option value="TJ">
-                                        Tajikistan
-                                      </option>
-                                      <option value="TZ">
-                                        Tanzania
-                                      </option>
-                                      <option value="TH">
-                                        Thailand
-                                      </option>
-                                      <option value="TL">
-                                        Timor-Leste
-                                      </option>
-                                      <option value="TG">
-                                        Togo
-                                      </option>
-                                      <option value="TK">
-                                        Tokelau
-                                      </option>
-                                      <option value="TO">
-                                        Tonga
-                                      </option>
-                                      <option value="TT">
-                                        {"Trinidad & Tobago"}
-                                      </option>
-                                      <option value="TN">
-                                        Tunisia
-                                      </option>
-                                      <option value="TR">
-                                        Türkiye
-                                      </option>
-                                      <option value="TM">
-                                        Turkmenistan
-                                      </option>
-                                      <option value="TC">
-                                        {"Turks & Caicos Islands"}
-                                      </option>
-                                      <option value="TV">
-                                        Tuvalu
-                                      </option>
-                                      <option value="UM">
-                                        U.S. Outlying Islands
-                                      </option>
-                                      <option value="VI">
-                                        U.S. Virgin Islands
-                                      </option>
-                                      <option value="UG">
-                                        Uganda
-                                      </option>
-                                      <option value="UA">
-                                        Ukraine
-                                      </option>
-                                      <option value="AE">
-                                        United Arab Emirates
-                                      </option>
-                                      <option value="UY">
-                                        Uruguay
-                                      </option>
-                                      <option value="UZ">
-                                        Uzbekistan
-                                      </option>
-                                      <option value="VU">
-                                        Vanuatu
-                                      </option>
-                                      <option value="VA">
-                                        Vatican City
-                                      </option>
-                                      <option value="VE">
-                                        Venezuela
-                                      </option>
-                                      <option value="VN">
-                                        Vietnam
-                                      </option>
-                                      <option value="WF">
-                                        {"Wallis & Futuna"}
-                                      </option>
-                                      <option value="EH">
-                                        Western Sahara
-                                      </option>
-                                      <option value="YE">
-                                        Yemen
-                                      </option>
-                                      <option value="ZM">
-                                        Zambia
-                                      </option>
-                                      <option value="ZW">
-                                        Zimbabwe
-                                      </option>
-                                      <Comment>{"]"}</Comment>
-                                    </select>
-                                    {" "}
-                                    <span class="country-chevron svelte-a8cdfs">
-                                      <span class="disclosure-icon svelte-x50s6b" aria-hidden="true">
-                                        <span class="down svelte-x50s6b" />
-                                        <span class="up svelte-x50s6b" />
-                                      </span>
-                                      <Comment>{""}</Comment>
-                                    </span>
-                                  </label>
-                                  {" "}
-                                  <div class="flex flex-col  svelte-daz7n3">
-                                    <label
-                                      class="field-shell grid min-h-field cursor-text grid-cols-[minmax(0,1fr)_auto] content-center items-center gap-x-sm rounded-field bg-field px-field-x py-4 transition-[background-color] duration-(--dur-fast) ease-out data-invalid:bg-field-error focus-within:outline-2 focus-within:outline-offset-[-2px] focus-within:outline-focus svelte-daz7n3"
-                                      for="customer-postal"
-                                      data-field-state="default"
-                                    >
-                                      <span class="field-copy svelte-daz7n3">
-                                        <span class="field-label svelte-daz7n3">
-                                          Postal / ZIP code
-                                          <Comment>{"[0"}</Comment>
-                                          <span aria-hidden="true">
-                                            {" *"}
-                                          </span>
-                                          <Comment>{"]"}</Comment>
-                                        </span>
-                                        {" "}
-                                        <Comment>{"[-1"}</Comment>
-                                        <input
-                                          class="field-control min-w-0 w-full bg-transparent focus-visible:outline-none svelte-daz7n3"
-                                          id="customer-postal"
-                                          name="postalCode"
-                                          type="text"
-                                          placeholder="75001"
-                                          required=""
-                                          autocomplete="postal-code"
-                                          value=""
-                                        />
-                                        <Comment>{"]"}</Comment>
-                                      </span>
-                                      {" "}
-                                      <Comment>{"[-1"}</Comment>
-                                      <Comment>{"]"}</Comment>
-                                    </label>
-                                    {" "}
-                                    <Comment>{"[-1"}</Comment>
-                                    <Comment>{"]"}</Comment>
-                                  </div>
-                                  <Comment>{""}</Comment>
-                                  {" "}
-                                  <div class="flex flex-col  svelte-daz7n3">
-                                    <label
-                                      class="field-shell grid min-h-field cursor-text grid-cols-[minmax(0,1fr)_auto] content-center items-center gap-x-sm rounded-field bg-field px-field-x py-4 transition-[background-color] duration-(--dur-fast) ease-out data-invalid:bg-field-error focus-within:outline-2 focus-within:outline-offset-[-2px] focus-within:outline-focus svelte-daz7n3"
-                                      for="customer-city"
-                                      data-field-state="default"
-                                    >
-                                      <span class="field-copy svelte-daz7n3">
-                                        <span class="field-label svelte-daz7n3">
-                                          City
-                                          <Comment>{"[0"}</Comment>
-                                          <span aria-hidden="true">
-                                            {" *"}
-                                          </span>
-                                          <Comment>{"]"}</Comment>
-                                        </span>
-                                        {" "}
-                                        <Comment>{"[-1"}</Comment>
-                                        <input
-                                          class="field-control min-w-0 w-full bg-transparent focus-visible:outline-none svelte-daz7n3"
-                                          id="customer-city"
-                                          name="city"
-                                          type="text"
-                                          placeholder="Paris"
-                                          required=""
-                                          autocomplete="address-level2"
-                                          value=""
-                                        />
-                                        <Comment>{"]"}</Comment>
-                                      </span>
-                                      {" "}
-                                      <Comment>{"[-1"}</Comment>
-                                      <Comment>{"]"}</Comment>
-                                    </label>
-                                    {" "}
-                                    <Comment>{"[-1"}</Comment>
-                                    <Comment>{"]"}</Comment>
-                                  </div>
-                                  <Comment>{""}</Comment>
-                                  {" "}
-                                  <Comment>{"[-1"}</Comment>
-                                  <Comment>{"]"}</Comment>
-                                </div>
-                                <Comment>{""}</Comment>
-                              </div>
-                              <Comment>{""}</Comment>
-                            </div>
-                            <Comment>{""}</Comment>
-                            <Comment>{""}</Comment>
-                          </section>
-                          <Comment>{""}</Comment>
-                          <Comment>{""}</Comment>
-                          <section class="form-panel panel payment-panel svelte-1ydt8gi" aria-labelledby="checkout-pay" aria-busy="true" data-loading="true">
-                            <div class="payment-heading svelte-1ydt8gi">
-                              <h3 class="text-body text-ink-soft trim svelte-1ydt8gi" id="checkout-pay">
-                                Payment
-                              </h3>
-                              <Comment>{"[-1"}</Comment>
-                              <Comment>{"]"}</Comment>
-                              {" "}
-                              <Comment>{""}</Comment>
-                              <div class="height-shell payment-lock-shell svelte-1th2naw" data-height-shell="" data-open="true">
-                                <div class="height-content  svelte-1th2naw" data-height-content="">
-                                  <p class="payment-lock text-caption svelte-1ydt8gi" id="payment-lock">
-                                    <span class="text-ink-soft svelte-1ydt8gi">
-                                      Complete your details to continue to payment.
-                                    </span>
-                                    {" "}
-                                    <button type="button" class="payment-lock-action svelte-1ydt8gi">
-                                      See what’s missing
-                                    </button>
-                                  </p>
-                                  <Comment>{""}</Comment>
-                                </div>
-                                <Comment>{""}</Comment>
-                              </div>
-                              <Comment>{""}</Comment>
-                              <Comment>{""}</Comment>
-                            </div>
-                            {" "}
-                            <fieldset class="payment-methods svelte-1ydt8gi" aria-label="Payment method" inert="" data-locked="true">
-                              <div class="payment-method svelte-1ydt8gi">
-                                <label class="method-choice svelte-1ydt8gi" for="pay-express">
-                                  <input
-                                    id="pay-express"
-                                    class="method-radio svelte-1ydt8gi"
-                                    type="radio"
-                                    name="payment-method"
-                                    value="express"
-                                    checked=""
-                                    aria-controls="express-fields"
-                                  />
-                                  {" "}
-                                  <span data-radio="" data-checked="true" class="radio-mark  svelte-m43rdx" aria-hidden="true">
-                                    <span class="svelte-m43rdx" />
-                                  </span>
-                                  <Comment>{""}</Comment>
-                                  {" "}
-                                  <span class="method-copy svelte-1ydt8gi">
-                                    <span class="text-body svelte-1ydt8gi">
-                                      Express checkout
-                                    </span>
-                                    <span class="text-caption text-ink-soft svelte-1ydt8gi">
-                                      With your preferred account or wallet
-                                    </span>
-                                  </span>
-                                </label>
-                                {" "}
-                                <Comment>{""}</Comment>
-                                <div id="express-fields" class="height-shell  svelte-1th2naw" data-height-shell="" data-open="true">
-                                  <div class="height-content  svelte-1th2naw" data-height-content="">
-                                    <div class="method-content express-content svelte-1ydt8gi">
-                                      <div class="wallet-well svelte-1ydt8gi" inert="" data-pending="true" style="--wallet-rows: 2;">
-                                        <div hidden="" class="svelte-1ydt8gi">
-                                          <div class="svelte-1ydt8gi" />
-                                        </div>
-                                        {" "}
-                                        <Comment>{"[0"}</Comment>
-                                        <div class="wallet-skeleton svelte-1ydt8gi" aria-hidden="true">
-                                          <Comment>{"["}</Comment>
-                                          <span class="svelte-1ydt8gi" />
-                                          <span class="svelte-1ydt8gi" />
-                                          <span class="svelte-1ydt8gi" />
-                                          <span class="svelte-1ydt8gi" />
-                                          <Comment>{"]"}</Comment>
-                                        </div>
-                                        <Comment>{"]"}</Comment>
-                                      </div>
-                                    </div>
-                                    <Comment>{""}</Comment>
-                                  </div>
-                                  <Comment>{""}</Comment>
-                                </div>
-                                <Comment>{""}</Comment>
-                                <Comment>{""}</Comment>
-                              </div>
-                              {" "}
-                              <div class="payment-method svelte-1ydt8gi">
-                                <label class="method-choice svelte-1ydt8gi" for="pay-card">
-                                  <input
-                                    id="pay-card"
-                                    class="method-radio svelte-1ydt8gi"
-                                    type="radio"
-                                    name="payment-method"
-                                    value="card"
-                                    aria-controls="card-fields"
-                                  />
-                                  {" "}
-                                  <span data-radio="" class="radio-mark  svelte-m43rdx" aria-hidden="true">
-                                    <span class="svelte-m43rdx" />
-                                  </span>
-                                  <Comment>{""}</Comment>
-                                  {" "}
-                                  <span class="method-copy svelte-1ydt8gi">
-                                    <span class="text-body svelte-1ydt8gi">
-                                      Credit or debit card
-                                    </span>
-                                    <span class="text-caption text-ink-soft svelte-1ydt8gi">
-                                      Visa, Mastercard, AMEX, Discover, UnionPay
-                                    </span>
-                                  </span>
-                                </label>
-                                {" "}
-                                <Comment>{""}</Comment>
-                                <div id="card-fields" class="height-shell  svelte-1th2naw" data-height-shell="" data-open="false" inert="" aria-hidden="true">
-                                  <div class="height-content  svelte-1th2naw" data-height-content="">
-                                    <div class="method-content svelte-1ydt8gi">
-                                      <Comment>{"[0"}</Comment>
-                                      <p class="sr-only svelte-1ydt8gi" role="status">
-                                        Loading secure payment…
-                                      </p>
-                                      <Comment>{"]"}</Comment>
-                                      {" "}
-                                      <div class="card-fields svelte-1ydt8gi">
-                                        <div class="card-number svelte-1ydt8gi">
-                                          <div class="secure-field svelte-1d6gz41">
-                                            <div
-                                              role="group"
-                                              aria-label="Card number"
-                                              class="field-shell grid min-h-field grid-cols-[minmax(0,1fr)_auto] content-center items-center gap-x-sm rounded-field bg-field px-field-x py-4 transition-[background-color] duration-(--dur-fast) ease-out data-invalid:bg-field-error data-focused:outline-2 data-focused:outline-offset-[-2px] data-focused:outline-focus"
-                                            >
-                                              <div class="field-copy svelte-1d6gz41 with-icon">
-                                                <button type="button" tabindex="-1" class="field-label svelte-1d6gz41" disabled="">
-                                                  Card number
-                                                </button>
-                                                {" "}
-                                                <div id="secure-cardNumber" class="secure-control svelte-1d6gz41" />
-                                              </div>
-                                              {" "}
-                                              <Comment>{"[-1"}</Comment>
-                                              <Comment>{"]"}</Comment>
-                                            </div>
-                                            {" "}
-                                            <Comment>{"[-1"}</Comment>
-                                            <Comment>{"]"}</Comment>
-                                          </div>
-                                          <Comment>{""}</Comment>
-                                        </div>
-                                        {" "}
-                                        <div class="secure-field svelte-1d6gz41">
-                                          <div
-                                            role="group"
-                                            aria-label="Expiry date"
-                                            class="field-shell grid min-h-field grid-cols-[minmax(0,1fr)_auto] content-center items-center gap-x-sm rounded-field bg-field px-field-x py-4 transition-[background-color] duration-(--dur-fast) ease-out data-invalid:bg-field-error data-focused:outline-2 data-focused:outline-offset-[-2px] data-focused:outline-focus"
-                                          >
-                                            <div class="field-copy svelte-1d6gz41">
-                                              <button type="button" tabindex="-1" class="field-label svelte-1d6gz41" disabled="">
-                                                Expiry date
-                                              </button>
-                                              {" "}
-                                              <div id="secure-cardExpiry" class="secure-control svelte-1d6gz41" />
-                                            </div>
-                                            {" "}
-                                            <Comment>{"[-1"}</Comment>
-                                            <Comment>{"]"}</Comment>
-                                          </div>
-                                          {" "}
-                                          <Comment>{"[-1"}</Comment>
-                                          <Comment>{"]"}</Comment>
-                                        </div>
-                                        <Comment>{""}</Comment>
-                                        {" "}
-                                        <div class="secure-field svelte-1d6gz41">
-                                          <div
-                                            role="group"
-                                            aria-label="CVC"
-                                            class="field-shell grid min-h-field grid-cols-[minmax(0,1fr)_auto] content-center items-center gap-x-sm rounded-field bg-field px-field-x py-4 transition-[background-color] duration-(--dur-fast) ease-out data-invalid:bg-field-error data-focused:outline-2 data-focused:outline-offset-[-2px] data-focused:outline-focus"
-                                          >
-                                            <div class="field-copy svelte-1d6gz41">
-                                              <button type="button" tabindex="-1" class="field-label svelte-1d6gz41" disabled="">
-                                                CVC
-                                              </button>
-                                              {" "}
-                                              <div id="secure-cardCvc" class="secure-control svelte-1d6gz41" />
-                                            </div>
-                                            {" "}
-                                            <Comment>{"[-1"}</Comment>
-                                            <Comment>{"]"}</Comment>
-                                          </div>
-                                          {" "}
-                                          <Comment>{"[-1"}</Comment>
-                                          <Comment>{"]"}</Comment>
-                                        </div>
-                                        <Comment>{""}</Comment>
-                                      </div>
-                                    </div>
-                                    <Comment>{""}</Comment>
-                                  </div>
-                                  <Comment>{""}</Comment>
-                                </div>
-                                <Comment>{""}</Comment>
-                                <Comment>{""}</Comment>
-                              </div>
-                              {" "}
-                              <div class="payment-method svelte-1ydt8gi unavailable">
-                                <label class="method-choice svelte-1ydt8gi" for="pay-sepa">
-                                  <input
-                                    id="pay-sepa"
-                                    class="method-radio svelte-1ydt8gi"
-                                    type="radio"
-                                    name="payment-method"
-                                    value="sepa_debit"
-                                    aria-controls="sepa-fields"
-                                  />
-                                  {" "}
-                                  <span data-radio="" class="radio-mark  svelte-m43rdx" aria-hidden="true">
-                                    <span class="svelte-m43rdx" />
-                                  </span>
-                                  <Comment>{""}</Comment>
-                                  {" "}
-                                  <span class="method-copy svelte-1ydt8gi">
-                                    <span class="text-body svelte-1ydt8gi">
-                                      SEPA Direct Debit
-                                    </span>
-                                    <span class="text-caption text-ink-soft svelte-1ydt8gi">
-                                      Automatic debit from your bank account
-                                    </span>
-                                  </span>
-                                  {" "}
-                                  <span class="method-mark svelte-1ydt8gi">
-                                    <span
-                                      class="payment-mark grid flex-none place-items-center rounded-pill bg-mark-sepa text-mark-sepa-ink svelte-y2irn6"
-                                      data-payment-mark="sepa"
-                                      aria-hidden="true"
-                                    >
-                                      <svg class="fill-current svelte-y2irn6" width="36" height="10" viewBox="0 0 36 10" focusable="false">
-                                        <Comment>{"["}</Comment>
-                                        <path d="M7.99916 3.17102H5.5357C5.5357 2.76254 5.48815 2.48848 5.39352 2.34885C5.24688 2.14247 4.84236 2.03905 4.18017 2.03905C3.53696 2.03905 3.11065 2.09845 2.90265 2.2175C2.69465 2.33701 2.59041 2.59663 2.59041 2.99636C2.59041 3.35822 2.6827 3.59678 2.86752 3.71085C2.99986 3.79203 3.17483 3.8396 3.39267 3.8538L3.88949 3.8893C4.95432 3.96053 5.61932 4.01094 5.88447 4.03958C6.72655 4.12525 7.33697 4.3515 7.71573 4.71809C8.01368 5.00422 8.19146 5.37815 8.24815 5.83965C8.28141 6.11584 8.29781 6.42847 8.29781 6.77566C8.29781 7.57606 8.22215 8.16204 8.07107 8.53336C7.79678 9.21496 7.1805 9.64545 6.22177 9.82626C5.82006 9.9027 5.20566 9.94081 4.37904 9.94081C2.99939 9.94081 2.03809 9.85798 1.49513 9.69113C0.828961 9.48689 0.389534 9.07296 0.177082 8.44982C0.058559 8.10287 0 7.52494 0 6.71602H2.46346C2.46346 6.80619 2.46369 6.87529 2.46369 6.92286C2.46369 7.35454 2.58643 7.63191 2.83168 7.75568C3.0015 7.84088 3.20645 7.88561 3.44748 7.89106H4.35327C4.81542 7.89106 5.11032 7.86715 5.23751 7.81911C5.46402 7.72918 5.61276 7.58434 5.68373 7.38388C5.72145 7.26035 5.74018 7.10083 5.74018 6.90535C5.74018 6.46776 5.58208 6.20151 5.26633 6.1059C5.14804 6.06827 4.59899 6.01549 3.61848 5.94899C2.83097 5.89219 2.28403 5.83752 1.97789 5.7845C1.17141 5.63209 0.633842 5.31851 0.365642 4.84258C0.129767 4.43836 0.011946 3.82658 0.011946 3.00796C0.011946 2.38482 0.0756582 1.88498 0.203083 1.50916C0.330507 1.1331 0.535932 0.847683 0.819357 0.652435C1.23466 0.352581 1.76614 0.176739 2.41286 0.1242C2.95114 0.07663 3.54821 0.0524902 4.205 0.0524902C5.23892 0.0524902 5.97583 0.112603 6.41502 0.231645C7.48712 0.522743 8.02305 1.33782 8.02305 2.67734C8.02305 2.78715 8.01508 2.95139 7.99916 3.17102Z" />
-                                        <path d="M18.8303 9.94085V0H22.6898H23.2956H23.7638C24.4405 0 24.9568 0.0556162 25.3116 0.167322C26.123 0.424103 26.6674 0.950208 26.9464 1.74493C27.0902 2.16217 27.1623 2.79027 27.1623 3.62901C27.1623 4.63744 27.0825 5.36187 26.9243 5.80325C26.6079 6.6756 25.9567 7.17827 24.9732 7.30844C24.8574 7.32808 24.3653 7.34536 23.4965 7.35955L23.0571 7.37423H21.4784V9.94085H18.8303ZM21.4784 5.06817H23.129C23.6525 5.04924 23.9709 5.00853 24.0854 4.94487C24.2419 4.85801 24.347 4.68383 24.3993 4.42279C24.4328 4.24907 24.4494 3.99064 24.4494 3.64747C24.4494 3.22692 24.4161 2.91523 24.3494 2.7117C24.2543 2.42652 24.0261 2.25305 23.665 2.18986C23.5933 2.18039 23.4223 2.17518 23.1513 2.17518H21.4784V5.06817Z" />
-                                        <path d="M32.8142 8.22291H29.2737L28.798 9.94086H26.0583L29.0146 0H33.0091L36.0014 9.94086H33.3194L32.8142 8.22291ZM32.2883 6.28628L31.0476 1.9771L29.8436 6.28628H32.2883Z" />
-                                        <path d="M15.1742 1.39807C16.2662 1.39807 17.2411 1.90642 17.8818 2.70256L18.4526 1.46599C17.5599 0.613522 16.3449 0.0878906 15.0049 0.0878906C12.9183 0.0878906 11.1334 1.36115 10.401 3.16358H9.28788L8.63062 4.58712H10.0625C10.0517 4.71918 10.0447 4.85124 10.0447 4.98614C10.0447 5.1492 10.0531 5.3106 10.0691 5.46988H9.34949L8.69245 6.89389H10.4352C11.1885 8.65065 12.9511 9.88391 15.0049 9.88391C16.04 9.88391 17.0003 9.57056 17.7956 9.03523V7.29006C17.1552 8.0268 16.2185 8.49232 15.1742 8.49232C13.9536 8.49232 12.8799 7.8564 12.2547 6.89389H15.9036L16.5609 5.46988H11.7178C11.6928 5.29853 11.6794 5.1234 11.6794 4.94496C11.6794 4.82426 11.6855 4.70498 11.6972 4.58712H16.9682L17.6253 3.16358H12.1528C12.7581 2.1083 13.8843 1.39807 15.1742 1.39807Z" />
-                                        <Comment>{"]"}</Comment>
-                                      </svg>
-                                    </span>
-                                    <Comment>{""}</Comment>
-                                  </span>
-                                </label>
-                                {" "}
-                                <Comment>{""}</Comment>
-                                <div id="sepa-fields" class="height-shell  svelte-1th2naw" data-height-shell="" data-open="false" inert="" aria-hidden="true">
-                                  <div class="height-content  svelte-1th2naw" data-height-content="">
-                                    <div class="method-content svelte-1ydt8gi">
-                                      <div class="secure-field svelte-1d6gz41">
-                                        <div
-                                          role="group"
-                                          aria-label="IBAN"
-                                          class="field-shell grid min-h-field grid-cols-[minmax(0,1fr)_auto] content-center items-center gap-x-sm rounded-field bg-field px-field-x py-4 transition-[background-color] duration-(--dur-fast) ease-out data-invalid:bg-field-error data-focused:outline-2 data-focused:outline-offset-[-2px] data-focused:outline-focus"
-                                        >
-                                          <div class="field-copy svelte-1d6gz41">
-                                            <button type="button" tabindex="-1" class="field-label svelte-1d6gz41" disabled="">
-                                              IBAN
-                                            </button>
-                                            {" "}
-                                            <div id="secure-iban" class="secure-control svelte-1d6gz41" />
-                                          </div>
-                                          {" "}
-                                          <Comment>{"[-1"}</Comment>
-                                          <Comment>{"]"}</Comment>
-                                        </div>
-                                        {" "}
-                                        <Comment>{"[-1"}</Comment>
-                                        <Comment>{"]"}</Comment>
-                                      </div>
-                                      <Comment>{""}</Comment>
-                                      {" "}
-                                      <p class="sepa-mandate text-caption text-ink-soft svelte-1ydt8gi">
-                                        By providing your IBAN and confirming this payment, you authorise SYBIOSME and Stripe, its payment provider, to send instructions to your bank to debit your account, and your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms of your agreement with your bank. A refund must be claimed within 8 weeks of the date your account was debited.
-                                      </p>
-                                    </div>
-                                    <Comment>{""}</Comment>
-                                  </div>
-                                  <Comment>{""}</Comment>
-                                </div>
-                                <Comment>{""}</Comment>
-                                <Comment>{""}</Comment>
-                              </div>
-                            </fieldset>
-                            {" "}
-                            <div class="payment-footer svelte-1ydt8gi">
-                              <div class="payment-terms text-caption text-ink-soft svelte-1ydt8gi" id="payment-terms">
-                                <p class="svelte-1ydt8gi">
-                                  {"By confirming your payment, you accept the "}
-                                  <a href="/en/terms" target="_blank" rel="noopener" class="svelte-1ydt8gi">
-                                    Terms
-                                  </a>
-                                  {" and your subscription of $119 per month, with an obligation to pay. No minimum term: cancel at any time, effective at the end of the current period."}
-                                </p>
-                                {" "}
-                                <p class="svelte-1ydt8gi">
-                                  {"Your data is processed under our "}
-                                  <a href="/en/privacy" target="_blank" rel="noopener" class="svelte-1ydt8gi">
-                                    privacy policy
-                                  </a>
-                                  .
-                                </p>
-                                {" "}
-                                <p class="svelte-1ydt8gi">
-                                  {"VAT not applicable under Article 293 B of the French General Tax Code. "}
-                                  <Comment>{"[-1"}</Comment>
-                                  <Comment>{"]"}</Comment>
-                                </p>
-                              </div>
-                              {" "}
-                              <div class="payment-action svelte-1ydt8gi">
-                                <Comment>{"[-1"}</Comment>
-                                <button
-                                  class="action-button button-block"
-                                  data-button="primary"
-                                  data-variant="price"
-                                  type="submit"
-                                  disabled=""
-                                  aria-disabled="true"
-                                  aria-describedby="payment-lock"
-                                >
-                                  <span class="button-copy">
-                                    <span class="button-label text-button">
-                                      Start my project
-                                    </span>
-                                    {" "}
-                                    <Comment>{"[-1"}</Comment>
-                                    <Comment>{"]"}</Comment>
-                                    {" "}
-                                    <Comment>{"[0"}</Comment>
-                                    <span class="button-trail text-button">
-                                      <Comment>{"[-1"}</Comment>
-                                      <Comment>{"]"}</Comment>
-                                      <span class="num">
-                                        <span class="number-ticker svelte-1qttx84" data-ticker="119">
-                                          <span data-ticker-source="" class="svelte-1qttx84">
-                                            $119
-                                          </span>
-                                        </span>
-                                        <Comment>{""}</Comment>
-                                      </span>
-                                      <Comment>{"[0"}</Comment>
-                                      <span class="text-caption">
-                                        {" /month"}
-                                      </span>
-                                      <Comment>{"]"}</Comment>
-                                    </span>
-                                    <Comment>{"]"}</Comment>
-                                    <Comment>{""}</Comment>
-                                  </span>
-                                  {" "}
-                                  <span class="button-reveal" aria-hidden="true">
-                                    <span class="button-copy">
-                                      <span class="button-label text-button">
-                                        Start my project
-                                      </span>
-                                      {" "}
-                                      <Comment>{"[-1"}</Comment>
-                                      <Comment>{"]"}</Comment>
-                                      {" "}
-                                      <Comment>{"[0"}</Comment>
-                                      <span class="button-trail text-button">
-                                        <Comment>{"[-1"}</Comment>
-                                        <Comment>{"]"}</Comment>
-                                        <span class="num">
-                                          <span class="number-ticker svelte-1qttx84" data-ticker="119">
-                                            <span data-ticker-source="" class="svelte-1qttx84">
-                                              $119
-                                            </span>
-                                          </span>
-                                          <Comment>{""}</Comment>
-                                        </span>
-                                        <Comment>{"[0"}</Comment>
-                                        <span class="text-caption">
-                                          {" /month"}
-                                        </span>
-                                        <Comment>{"]"}</Comment>
-                                      </span>
-                                      <Comment>{"]"}</Comment>
-                                      <Comment>{""}</Comment>
-                                    </span>
-                                  </span>
-                                  {" "}
-                                  <span class="button-arrow" aria-hidden="true">
-                                    <svg class="block fill-current " viewBox="0 0 17 15" aria-hidden="true" focusable="false">
-                                      <path d="M16.56 8.555L10.56 14.555C10.26 14.855 9.88 14.995 9.5 14.995C9.12 14.995 8.74 14.855 8.44 14.555C7.86 13.975 7.86 13.015 8.44 12.435L11.88 8.995H1.5C0.68 8.995 0 8.315 0 7.495C0 6.675 0.68 5.995 1.5 5.995H11.88L8.44 2.555C7.86 1.975 7.86 1.015 8.44 0.435C9.02 -0.145 9.98 -0.145 10.56 0.435L16.56 6.435C17.14 7.015 17.14 7.975 16.56 8.555Z" />
-                                    </svg>
-                                    <Comment>{""}</Comment>
-                                  </span>
-                                  {" "}
-                                  <Comment>{"[-1"}</Comment>
-                                  <Comment>{"]"}</Comment>
-                                  <Comment>{""}</Comment>
-                                </button>
-                                <Comment>{"]"}</Comment>
-                                <Comment>{""}</Comment>
-                                {" "}
-                                <Comment>{"[-1"}</Comment>
-                                <Comment>{"]"}</Comment>
-                                {" "}
-                                <ul class="payment-assurances feature-list svelte-1ydt8gi" data-columns="1">
-                                  <Comment>{"["}</Comment>
-                                  <li class="svelte-1ydt8gi">
-                                    <img
-                                      src="/icons/ui/icon-checkmark.svg"
-                                      width="17"
-                                      height="16"
-                                      alt=""
-                                      aria-hidden="true"
-                                      class="check-icon svelte-oxbvp4"
-                                      data-align="text"
-                                    />
-                                    <Comment>{""}</Comment>
-                                    <span data-fit-copy="" class="svelte-1ydt8gi">
-                                      Secure payment by
-                                      <Comment>{"[0"}</Comment>
-                                      <img class="stripe-wordmark svelte-1ydt8gi" src="/icons/ui/logo-stripe.svg" width="50" height="21" alt="Stripe" />
-                                      <Comment>{"]"}</Comment>
-                                    </span>
-                                  </li>
-                                  <li class="svelte-1ydt8gi">
-                                    <img
-                                      src="/icons/ui/icon-checkmark.svg"
-                                      width="17"
-                                      height="16"
-                                      alt=""
-                                      aria-hidden="true"
-                                      class="check-icon svelte-oxbvp4"
-                                      data-align="text"
-                                    />
-                                    <Comment>{""}</Comment>
-                                    <span data-fit-copy="" class="svelte-1ydt8gi">
-                                      Delivered within 10 days
-                                      <Comment>{"[-1"}</Comment>
-                                      <Comment>{"]"}</Comment>
-                                    </span>
-                                  </li>
-                                  <li class="svelte-1ydt8gi">
-                                    <img
-                                      src="/icons/ui/icon-checkmark.svg"
-                                      width="17"
-                                      height="16"
-                                      alt=""
-                                      aria-hidden="true"
-                                      class="check-icon svelte-oxbvp4"
-                                      data-align="text"
-                                    />
-                                    <Comment>{""}</Comment>
-                                    <span data-fit-copy="" class="svelte-1ydt8gi">
-                                      Refunded if delivery is late
-                                      <Comment>{"[-1"}</Comment>
-                                      <Comment>{"]"}</Comment>
-                                    </span>
-                                  </li>
-                                  <li class="svelte-1ydt8gi">
-                                    <img
-                                      src="/icons/ui/icon-checkmark.svg"
-                                      width="17"
-                                      height="16"
-                                      alt=""
-                                      aria-hidden="true"
-                                      class="check-icon svelte-oxbvp4"
-                                      data-align="text"
-                                    />
-                                    <Comment>{""}</Comment>
-                                    <span data-fit-copy="" class="svelte-1ydt8gi">
-                                      Cancel at any time
-                                      <Comment>{"[-1"}</Comment>
-                                      <Comment>{"]"}</Comment>
-                                    </span>
-                                  </li>
-                                  <Comment>{"]"}</Comment>
-                                </ul>
-                                {" "}
-                                <Comment>{"[-1"}</Comment>
-                                <Comment>{"]"}</Comment>
-                              </div>
-                            </div>
-                          </section>
-                          <Comment>{""}</Comment>
-                        </form>
+                        <LandingCallToAction locale="en" placement="offer" />
                       </section>
                     </fieldset>
                     {" "}
@@ -7146,17 +5369,6 @@ export default function Page() {
                   </div>
                 </section>
                 <Comment>{""}</Comment>
-                {" "}
-                <div id="awwwards" style="position: fixed; z-index: 999; transform: translateY(-50%); top: 50%; right: 0">
-                  <a href="https://www.awwwards.com/sites/sybiosme" target="_blank" rel="noopener" aria-label="Awwwards — Honors Mention">
-                    <svg width="53.08" height="171.358" aria-hidden="true">
-                      <path class="js-color-bg" fill="white" d="M0 0h53.08v171.358H0z" />
-                      <g class="js-color-text" fill="black">
-                        <path d="M20.047 153.665v-1.9h3.888v-4.093h-3.888v-1.9h10.231v1.9h-4.59v4.093h4.59v1.9zM29.898 142.236c-.331.565-.784.997-1.359 1.294s-1.222.446-1.944.446c-.721 0-1.369-.149-1.943-.446a3.316 3.316 0 0 1-1.36-1.294c-.331-.564-.497-1.232-.497-2.002s.166-1.438.497-2.002a3.316 3.316 0 0 1 1.36-1.294c.574-.297 1.223-.445 1.943-.445.723 0 1.369.148 1.944.445a3.307 3.307 0 0 1 1.359 1.294c.331.564.497 1.232.497 2.002s-.166 1.438-.497 2.002m-1.703-3.347c-.435-.33-.967-.496-1.601-.496-.633 0-1.166.166-1.601.496-.433.332-.649.78-.649 1.346 0 .564.217 1.013.649 1.345.435.331.968.497 1.601.497.634 0 1.166-.166 1.601-.497.435-.332.649-.78.649-1.345.001-.566-.214-1.014-.649-1.346M22.911 134.852v-1.813h1.186a3.335 3.335 0 0 1-.951-1.009 2.423 2.423 0 0 1-.352-1.271c0-.682.19-1.229.57-1.645.381-.413.932-.621 1.652-.621h5.262v1.812h-4.721c-.419 0-.727.096-.921.285-.195.19-.292.447-.292.769 0 .302.115.58.35.833.234.254.577.458 1.03.613.454.156.993.234 1.616.234h2.938v1.813h-7.367zM29.898 125.136a3.314 3.314 0 0 1-1.359 1.294c-.575.297-1.222.445-1.944.445-.721 0-1.369-.148-1.943-.445a3.322 3.322 0 0 1-1.36-1.294c-.331-.565-.497-1.232-.497-2.002 0-.771.166-1.438.497-2.003a3.313 3.313 0 0 1 1.36-1.293c.574-.297 1.223-.446 1.943-.446.723 0 1.369.149 1.944.446s1.028.728 1.359 1.293.497 1.232.497 2.003c.001.769-.166 1.436-.497 2.002m-1.703-3.347c-.435-.331-.967-.497-1.601-.497-.633 0-1.166.166-1.601.497-.433.331-.649.778-.649 1.345 0 .564.217 1.013.649 1.344.435.332.968.498 1.601.498.634 0 1.166-.166 1.601-.498.435-.331.649-.779.649-1.344.001-.567-.214-1.014-.649-1.345M22.911 117.75v-1.812h1.199c-.419-.265-.742-.586-.972-.966s-.345-.784-.345-1.213c0-.272.05-.569.146-.892l1.682.336a1.429 1.429 0 0 0-.205.76c0 .576.261 1.048.783 1.418.521.37 1.342.557 2.461.557h2.617v1.812h-7.366zM29.812 111.252c-.391.511-.857.851-1.403 1.016l-.776-1.446c.381-.138.68-.329.893-.577.215-.249.321-.544.321-.885a1.2 1.2 0 0 0-.168-.658c-.112-.175-.294-.263-.548-.263-.225 0-.406.105-.548.313-.142.21-.291.534-.446.973-.019.068-.058.17-.117.307-.224.565-.506 1.004-.848 1.315-.34.313-.779.467-1.314.467-.381 0-.727-.102-1.039-.306a2.185 2.185 0 0 1-.744-.84 2.554 2.554 0 0 1-.279-1.207c0-.497.105-.949.314-1.359.211-.408.506-.725.886-.949l.993 1.082c-.43.292-.644.686-.644 1.184a.84.84 0 0 0 .154.504.471.471 0 0 0 .401.212c.176 0 .338-.103.49-.307.15-.205.334-.604.547-1.199.205-.564.474-1.001.805-1.308.332-.308.756-.46 1.271-.46.721 0 1.299.229 1.732.687s.65 1.057.65 1.797c.001.759-.194 1.396-.583 1.907M35.481 17.006l-4.782 14.969h-3.266l-2.584-9.682-2.584 9.682h-3.268l-4.782-14.969h3.713l2.673 10.276 2.525-10.276h3.445l2.524 10.276 2.674-10.276zM37.978 27.163c1.426 0 2.496 1.068 2.496 2.495 0 1.425-1.07 2.495-2.496 2.495-1.425 0-2.494-1.07-2.494-2.495-.001-1.427 1.069-2.495 2.494-2.495" />
-                      </g>
-                    </svg>
-                  </a>
-                </div>
                 <Comment>{"]"}</Comment>
                 <Comment>{"]"}</Comment>
                 <Comment>{""}</Comment>
@@ -7167,10 +5379,10 @@ export default function Page() {
                   <div class="footer-pitch">
                     <p class="footer-title text-title trim">
                       <span class="text-ink-soft">
-                        This is only the end of the page.
+                        Ready for a website that brings in calls?
                       </span>
                       <br />
-                      {" Imagine what comes next."}
+                      {" Start with a free strategy call."}
                     </p>
                     {" "}
                     <div class="footer-actions">
@@ -7178,12 +5390,12 @@ export default function Page() {
                       <a class="action-button" data-button="primary" data-variant="standard" data-caption="true" href="/en/book">
                         <span class="button-copy">
                           <span class="button-label text-button">
-                            Book a call
+                            Book a free call
                           </span>
                           {" "}
                           <Comment>{"[0"}</Comment>
                           <span class="button-caption">
-                            20min – No commitment
+                            15 minutes · No commitment
                           </span>
                           <Comment>{"]"}</Comment>
                           {" "}
@@ -7195,12 +5407,12 @@ export default function Page() {
                         <span class="button-reveal" aria-hidden="true">
                           <span class="button-copy">
                             <span class="button-label text-button">
-                              Book a call
+                              Book a free call
                             </span>
                             {" "}
                             <Comment>{"[0"}</Comment>
                             <span class="button-caption">
-                              20min – No commitment
+                              15 minutes · No commitment
                             </span>
                             <Comment>{"]"}</Comment>
                             {" "}
@@ -7273,31 +5485,31 @@ export default function Page() {
                   <div class="footer-side">
                     <div class="footer-columns">
                       <Comment>{"["}</Comment>
-                      <nav class="footer-column" aria-label="Explore">
+                      <nav class="footer-column" aria-label="Quick links">
                         <p class="text-body text-ink-soft trim">
-                          Explore
+                          Quick links
                         </p>
                         {" "}
                         <ul>
                           <Comment>{"["}</Comment>
                           <li>
                             <a href="/en#top">
-                              Websites by subscription
+                              Home
                             </a>
                           </li>
                           <li>
                             <a href="/en#process">
-                              How we create it
+                              How it works
                             </a>
                           </li>
                           <li>
                             <a href="/en#work">
-                              Our work
+                              Portfolio
                             </a>
                           </li>
                           <li>
                             <a href="/en#pricing">
-                              Pricing
+                              What’s included
                             </a>
                           </li>
                           <li>
@@ -7313,18 +5525,13 @@ export default function Page() {
                           <Comment>{"]"}</Comment>
                         </ul>
                       </nav>
-                      <nav class="footer-column" aria-label="Legal">
+                      <nav class="footer-column" aria-label="Policies & legal">
                         <p class="text-body text-ink-soft trim">
-                          Legal
+                          Policies & legal
                         </p>
                         {" "}
                         <ul>
                           <Comment>{"["}</Comment>
-                          <li>
-                            <a href="/en/sitemap">
-                              Sitemap
-                            </a>
-                          </li>
                           <li>
                             <a href="/en/legal-notice">
                               Legal notice
@@ -7332,17 +5539,17 @@ export default function Page() {
                           </li>
                           <li>
                             <a href="/en/privacy">
-                              Privacy
+                              Privacy policy
                             </a>
                           </li>
                           <li>
                             <a href="/en/terms">
-                              Terms
+                              Terms of service
                             </a>
                           </li>
                           <li>
                             <a href="/en/cookies">
-                              Cookies
+                              Cookie policy
                             </a>
                           </li>
                           <Comment>{"]"}</Comment>
@@ -7569,98 +5776,6 @@ export default function Page() {
                         </noscript>
                       </div>
                       <Comment>{""}</Comment>
-                      {" "}
-                      <ul class="footer-profiles" aria-label="Follow us on LinkedIn">
-                        <Comment>{"["}</Comment>
-                        <li>
-                          <a
-                            class="footer-profile"
-                            href="https://www.linkedin.com/in/adrien-ro/"
-                            rel="noopener noreferrer"
-                            target="_blank"
-                            aria-label="Adrien Robert on LinkedIn (new tab)"
-                          >
-                            <span class="footer-profile-face">
-                              <Comment>{"[0"}</Comment>
-                              <img src="/media/team/adrien.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
-                              <Comment>{"]"}</Comment>
-                            </span>
-                            {" "}
-                            <img
-                              class="footer-profile-badge"
-                              src="/icons/ui/icon-linkedin.svg"
-                              alt=""
-                              width="16"
-                              height="16"
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </a>
-                        </li>
-                        <li>
-                          <a
-                            class="footer-profile"
-                            href="https://www.linkedin.com/in/agatheleduc-graphiste/"
-                            rel="noopener noreferrer"
-                            target="_blank"
-                            aria-label="Agathe Leduc on LinkedIn (new tab)"
-                          >
-                            <span class="footer-profile-face">
-                              <Comment>{"[0"}</Comment>
-                              <img src="/media/team/agathe.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
-                              <Comment>{"]"}</Comment>
-                            </span>
-                            {" "}
-                            <img
-                              class="footer-profile-badge"
-                              src="/icons/ui/icon-linkedin.svg"
-                              alt=""
-                              width="16"
-                              height="16"
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </a>
-                        </li>
-                        <li>
-                          <a
-                            class="footer-profile"
-                            href="https://www.linkedin.com/company/sybiosme/"
-                            rel="noopener noreferrer"
-                            target="_blank"
-                            aria-label="SYBIOSME on LinkedIn (new tab)"
-                          >
-                            <span class="footer-profile-face footer-profile-studio">
-                              <Comment>{"[-1"}</Comment>
-                              <svg
-                                class="h-logo w-auto "
-                                viewBox="0 0 56.9 47.9"
-                                role="presentation"
-                                aria-hidden="true"
-                                focusable="false"
-                                xmlns="http://www.w3.org/2000/svg"
-                              >
-                                <path
-                                  fill="currentColor"
-                                  d="M13.8 0.0L42.9 0.0Q44.5 0.0 45.6 1.2L45.8 1.3Q46.9 2.5 47.3 4.1L47.7 5.9Q48.1 7.5 49.5 8.4L50.0 8.7Q51.4 9.6 53.0 9.9L53.0 9.9Q54.6 10.1 55.7 11.3L55.8 11.3Q56.9 12.5 56.6 14.1L56.2 15.8Q55.9 17.4 54.4 17.9L52.6 18.5Q51.1 19.0 49.8 18.1L49.4 17.8Q48.1 16.9 47.7 15.3L47.3 13.4Q46.9 11.9 45.6 11.0L44.9 10.5Q43.6 9.6 42.0 9.6L15.1 9.5Q13.5 9.5 12.2 10.4L11.2 11.2Q9.9 12.1 9.9 13.7L9.9 15.0Q9.9 16.6 11.1 17.7L11.3 17.9Q12.5 19.0 14.1 19.0L41.9 19.1Q43.5 19.1 44.8 20.0L45.3 20.4Q46.6 21.2 47.2 22.7L48.7 26.4Q49.2 27.9 50.8 28.4L54.7 29.8Q55.6 30.1 56.2 30.9L56.2 30.9Q56.9 31.8 56.9 32.8L56.9 33.9Q56.9 35.5 55.7 36.5L55.3 36.8Q54.1 37.9 52.6 38.3L50.7 38.8Q49.1 39.2 48.6 40.7L47.3 44.2Q46.8 45.6 45.7 46.8L45.7 46.8Q44.6 47.9 43.1 47.9L14.0 47.9Q12.4 47.9 11.3 46.7L11.1 46.5Q10.0 45.4 9.6 43.8L9.1 41.9Q8.8 40.4 7.4 39.5L6.8 39.1Q5.5 38.2 3.9 38.0L3.8 38.0Q2.2 37.8 1.1 36.6L1.1 36.5Q0.0 35.4 0.3 33.8L0.7 32.1Q1.0 30.5 2.5 30.0L4.2 29.4Q5.8 28.9 7.1 29.8L7.4 30.1Q8.8 31.0 9.2 32.5L9.8 34.8Q10.2 36.4 11.6 37.2L11.9 37.4Q13.2 38.2 14.8 38.3L41.8 38.4Q43.4 38.4 44.7 37.4L45.7 36.7Q47.0 35.8 47.0 34.1L47.0 32.9Q47.0 31.2 45.8 30.2L45.6 29.9Q44.4 28.9 42.8 28.9L15.0 28.8Q13.4 28.8 12.1 27.9L11.6 27.5Q10.2 26.6 9.7 25.1L8.2 21.5Q7.6 20.0 6.1 19.5L2.2 18.1Q1.2 17.8 0.6 16.9L0.6 16.9Q0.0 16.1 0.0 15.1L0.0 14.0Q0.0 12.4 1.2 11.3L1.5 11.0Q2.8 10.0 4.3 9.6L6.1 9.1Q7.6 8.8 8.2 7.3L9.6 3.7Q10.1 2.2 11.2 1.1L11.2 1.1Q12.2 0.0 13.8 0.0Z"
-                                />
-                              </svg>
-                              <Comment>{"]"}</Comment>
-                            </span>
-                            {" "}
-                            <img
-                              class="footer-profile-badge"
-                              src="/icons/ui/icon-linkedin.svg"
-                              alt=""
-                              width="16"
-                              height="16"
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </a>
-                        </li>
-                        <Comment>{"]"}</Comment>
-                      </ul>
                     </div>
                   </div>
                 </div>
@@ -7668,14 +5783,8 @@ export default function Page() {
                 <div class="footer-band">
                   <div class="commerce-shell">
                     <span>
-                      © SYBIOSME 2026 — All rights reserved.
+                      © AiMT 2026 — All rights reserved.
                     </span>
-                    <span class="num whitespace-nowrap " data-clock="">
-                      Paris
-                      <Comment>{"[-1"}</Comment>
-                      <Comment>{"]"}</Comment>
-                    </span>
-                    <Comment>{""}</Comment>
                   </div>
                 </div>
               </footer>

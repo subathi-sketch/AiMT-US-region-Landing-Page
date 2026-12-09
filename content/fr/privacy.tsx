@@ -12,21 +12,13 @@ export default function Page() {
         {"\n    "}
         <Comment>{" The mark in the tab: the SVG follows the browser's colour scheme\n         (ink on light, white on dark); the ICO — listed first, with a size,\n         so Chromium still prefers the SVG — is what Safari takes. "}</Comment>
         {"\n    "}
-        <link rel="icon" href="../favicon.ico" sizes="32x32" />
+        <link rel="icon" href="/icons/app/favicon-96.png" type="image/png" sizes="96x96" />
+        <link rel="apple-touch-icon" href="/icons/app/apple-touch-icon.png" sizes="180x180" />
+        <link rel="manifest" href="/site.webmanifest" />
         {"\n    "}
-        <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+        <meta name="application-name" content="AiMT" />
         {"\n    "}
-        <link rel="icon" href="../icons/app/favicon-96.png" type="image/png" sizes="96x96" />
-        {"\n    "}
-        <link rel="apple-touch-icon" href="../icons/app/apple-touch-icon.png" sizes="180x180" />
-        {"\n    "}
-        <link rel="mask-icon" href="../icons/app/safari-pinned-tab.svg" color="#1c1c1c" />
-        {"\n    "}
-        <link rel="manifest" href="../site.webmanifest" />
-        {"\n    "}
-        <meta name="application-name" content="SYBIOSME" />
-        {"\n    "}
-        <meta name="apple-mobile-web-app-title" content="SYBIOSME" />
+        <meta name="apple-mobile-web-app-title" content="AiMT" />
         {"\n    "}
         <meta name="theme-color" content="#1c1c1c" media="(prefers-color-scheme: dark)" />
         {"\n    "}
@@ -87,6 +79,8 @@ export default function Page() {
         {"\n\t\t"}
         <link href="../_app/immutable/assets/MeasureChoice.CeBZFUHb.css" rel="stylesheet" disabled="" media="(max-width: 0)" />
         {"\n  "}
+        <link rel="stylesheet" href="/aimt-brand.css" />
+        <script type="module" src="/aimt-logo-contrast.js" />
       </head>
       {"\n  "}
       <Comment>{" No preload attribute on the body: SvelteKit would register a `touchstart`\n       listener on it, and one touch listener makes WebKit walk the whole render\n       tree for touch regions after every layout. The portal opts in below. "}</Comment>
@@ -124,7 +118,7 @@ export default function Page() {
               </a>
               {" "}
               <header class="site-header svelte-hv3zzy" aria-label="En-tête du site">
-                <a class="header-brand svelte-hv3zzy" href="/fr#top" aria-label="SYBIOSME — accueil">
+                <a class="header-brand svelte-hv3zzy" href="/fr#top" aria-label="AiMT — accueil">
                   <span class="header-logo svelte-hv3zzy" aria-hidden="true">
                     <svg
                       class="h-logo w-auto "
@@ -2143,10 +2137,10 @@ export default function Page() {
                   <div class="footer-pitch">
                     <p class="footer-title text-title trim">
                       <span class="text-ink-soft">
-                        Ce n’est que la fin de la page.
+                        Prêt à recevoir plus d’appels grâce à votre site ?
                       </span>
                       <br />
-                      {" Imaginez la suite."}
+                      {" Commençons par un appel gratuit."}
                     </p>
                     {" "}
                     <div class="footer-actions">
@@ -2154,12 +2148,12 @@ export default function Page() {
                       <a class="action-button" data-button="primary" data-variant="standard" data-caption="true" href="/fr/book">
                         <span class="button-copy">
                           <span class="button-label text-button">
-                            Réserver un appel
+                            Réserver un appel gratuit
                           </span>
                           {" "}
                           <Comment>{"[0"}</Comment>
                           <span class="button-caption">
-                            20min – Sans engagement
+                            15 minutes · Sans engagement
                           </span>
                           <Comment>{"]"}</Comment>
                           {" "}
@@ -2171,12 +2165,12 @@ export default function Page() {
                         <span class="button-reveal" aria-hidden="true">
                           <span class="button-copy">
                             <span class="button-label text-button">
-                              Réserver un appel
+                              Réserver un appel gratuit
                             </span>
                             {" "}
                             <Comment>{"[0"}</Comment>
                             <span class="button-caption">
-                              20min – Sans engagement
+                              15 minutes · Sans engagement
                             </span>
                             <Comment>{"]"}</Comment>
                             {" "}
@@ -2249,31 +2243,31 @@ export default function Page() {
                   <div class="footer-side">
                     <div class="footer-columns">
                       <Comment>{"["}</Comment>
-                      <nav class="footer-column" aria-label="Explorer">
+                      <nav class="footer-column" aria-label="Liens utiles">
                         <p class="text-body text-ink-soft trim">
-                          Explorer
+                          Liens utiles
                         </p>
                         {" "}
                         <ul>
                           <Comment>{"["}</Comment>
                           <li>
                             <a href="/fr#top">
-                              Le site par abonnement
+                              Accueil
                             </a>
                           </li>
                           <li>
                             <a href="/fr#process">
-                              Les étapes de création
+                              Notre méthode
                             </a>
                           </li>
                           <li>
                             <a href="/fr#work">
-                              Réalisations
+                              Portfolio
                             </a>
                           </li>
                           <li>
                             <a href="/fr#pricing">
-                              Tarifs
+                              Ce qui est inclus
                             </a>
                           </li>
                           <li>
@@ -2289,9 +2283,9 @@ export default function Page() {
                           <Comment>{"]"}</Comment>
                         </ul>
                       </nav>
-                      <nav class="footer-column" aria-label="Légales">
+                      <nav class="footer-column" aria-label="Informations légales">
                         <p class="text-body text-ink-soft trim">
-                          Légales
+                          Informations légales
                         </p>
                         {" "}
                         <ul>
@@ -2308,17 +2302,17 @@ export default function Page() {
                           </li>
                           <li>
                             <a href="/fr/privacy" aria-current="page">
-                              Confidentialité
+                              Politique de confidentialité
                             </a>
                           </li>
                           <li>
                             <a href="/fr/terms">
-                              CGV
+                              Conditions générales
                             </a>
                           </li>
                           <li>
                             <a href="/fr/cookies">
-                              Cookies
+                              Politique des cookies
                             </a>
                           </li>
                           <Comment>{"]"}</Comment>
@@ -2545,98 +2539,6 @@ export default function Page() {
                         </noscript>
                       </div>
                       <Comment>{""}</Comment>
-                      {" "}
-                      <ul class="footer-profiles" aria-label="Nous suivre sur LinkedIn">
-                        <Comment>{"["}</Comment>
-                        <li>
-                          <a
-                            class="footer-profile"
-                            href="https://www.linkedin.com/in/adrien-ro/"
-                            rel="noopener noreferrer"
-                            target="_blank"
-                            aria-label="Adrien Robert sur LinkedIn (nouvel onglet)"
-                          >
-                            <span class="footer-profile-face">
-                              <Comment>{"[0"}</Comment>
-                              <img src="/media/team/adrien.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
-                              <Comment>{"]"}</Comment>
-                            </span>
-                            {" "}
-                            <img
-                              class="footer-profile-badge"
-                              src="/icons/ui/icon-linkedin.svg"
-                              alt=""
-                              width="16"
-                              height="16"
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </a>
-                        </li>
-                        <li>
-                          <a
-                            class="footer-profile"
-                            href="https://www.linkedin.com/in/agatheleduc-graphiste/"
-                            rel="noopener noreferrer"
-                            target="_blank"
-                            aria-label="Agathe Leduc sur LinkedIn (nouvel onglet)"
-                          >
-                            <span class="footer-profile-face">
-                              <Comment>{"[0"}</Comment>
-                              <img src="/media/team/agathe.webp" alt="" width="128" height="128" loading="lazy" decoding="async" />
-                              <Comment>{"]"}</Comment>
-                            </span>
-                            {" "}
-                            <img
-                              class="footer-profile-badge"
-                              src="/icons/ui/icon-linkedin.svg"
-                              alt=""
-                              width="16"
-                              height="16"
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </a>
-                        </li>
-                        <li>
-                          <a
-                            class="footer-profile"
-                            href="https://www.linkedin.com/company/sybiosme/"
-                            rel="noopener noreferrer"
-                            target="_blank"
-                            aria-label="SYBIOSME sur LinkedIn (nouvel onglet)"
-                          >
-                            <span class="footer-profile-face footer-profile-studio">
-                              <Comment>{"[-1"}</Comment>
-                              <svg
-                                class="h-logo w-auto "
-                                viewBox="0 0 56.9 47.9"
-                                role="presentation"
-                                aria-hidden="true"
-                                focusable="false"
-                                xmlns="http://www.w3.org/2000/svg"
-                              >
-                                <path
-                                  fill="currentColor"
-                                  d="M13.8 0.0L42.9 0.0Q44.5 0.0 45.6 1.2L45.8 1.3Q46.9 2.5 47.3 4.1L47.7 5.9Q48.1 7.5 49.5 8.4L50.0 8.7Q51.4 9.6 53.0 9.9L53.0 9.9Q54.6 10.1 55.7 11.3L55.8 11.3Q56.9 12.5 56.6 14.1L56.2 15.8Q55.9 17.4 54.4 17.9L52.6 18.5Q51.1 19.0 49.8 18.1L49.4 17.8Q48.1 16.9 47.7 15.3L47.3 13.4Q46.9 11.9 45.6 11.0L44.9 10.5Q43.6 9.6 42.0 9.6L15.1 9.5Q13.5 9.5 12.2 10.4L11.2 11.2Q9.9 12.1 9.9 13.7L9.9 15.0Q9.9 16.6 11.1 17.7L11.3 17.9Q12.5 19.0 14.1 19.0L41.9 19.1Q43.5 19.1 44.8 20.0L45.3 20.4Q46.6 21.2 47.2 22.7L48.7 26.4Q49.2 27.9 50.8 28.4L54.7 29.8Q55.6 30.1 56.2 30.9L56.2 30.9Q56.9 31.8 56.9 32.8L56.9 33.9Q56.9 35.5 55.7 36.5L55.3 36.8Q54.1 37.9 52.6 38.3L50.7 38.8Q49.1 39.2 48.6 40.7L47.3 44.2Q46.8 45.6 45.7 46.8L45.7 46.8Q44.6 47.9 43.1 47.9L14.0 47.9Q12.4 47.9 11.3 46.7L11.1 46.5Q10.0 45.4 9.6 43.8L9.1 41.9Q8.8 40.4 7.4 39.5L6.8 39.1Q5.5 38.2 3.9 38.0L3.8 38.0Q2.2 37.8 1.1 36.6L1.1 36.5Q0.0 35.4 0.3 33.8L0.7 32.1Q1.0 30.5 2.5 30.0L4.2 29.4Q5.8 28.9 7.1 29.8L7.4 30.1Q8.8 31.0 9.2 32.5L9.8 34.8Q10.2 36.4 11.6 37.2L11.9 37.4Q13.2 38.2 14.8 38.3L41.8 38.4Q43.4 38.4 44.7 37.4L45.7 36.7Q47.0 35.8 47.0 34.1L47.0 32.9Q47.0 31.2 45.8 30.2L45.6 29.9Q44.4 28.9 42.8 28.9L15.0 28.8Q13.4 28.8 12.1 27.9L11.6 27.5Q10.2 26.6 9.7 25.1L8.2 21.5Q7.6 20.0 6.1 19.5L2.2 18.1Q1.2 17.8 0.6 16.9L0.6 16.9Q0.0 16.1 0.0 15.1L0.0 14.0Q0.0 12.4 1.2 11.3L1.5 11.0Q2.8 10.0 4.3 9.6L6.1 9.1Q7.6 8.8 8.2 7.3L9.6 3.7Q10.1 2.2 11.2 1.1L11.2 1.1Q12.2 0.0 13.8 0.0Z"
-                                />
-                              </svg>
-                              <Comment>{"]"}</Comment>
-                            </span>
-                            {" "}
-                            <img
-                              class="footer-profile-badge"
-                              src="/icons/ui/icon-linkedin.svg"
-                              alt=""
-                              width="16"
-                              height="16"
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </a>
-                        </li>
-                        <Comment>{"]"}</Comment>
-                      </ul>
                     </div>
                   </div>
                 </div>
@@ -2644,14 +2546,8 @@ export default function Page() {
                 <div class="footer-band">
                   <div class="commerce-shell">
                     <span>
-                      © SYBIOSME 2026 — Tous droits réservés.
+                      © AiMT 2026 — Tous droits réservés.
                     </span>
-                    <span class="num whitespace-nowrap " data-clock="">
-                      Paris
-                      <Comment>{"[-1"}</Comment>
-                      <Comment>{"]"}</Comment>
-                    </span>
-                    <Comment>{""}</Comment>
                   </div>
                 </div>
               </footer>

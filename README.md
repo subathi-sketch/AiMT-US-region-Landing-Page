@@ -28,6 +28,10 @@ intact when editing sections that the bundles hydrate. The TSX runs on
 the server, and the captured SvelteKit runtime controls the interactive
 elements in the browser.
 
-The login and booking pages are local previews. Authentication, payments,
-appointment availability, promo validation, and form submissions require
-live service integrations.
+The free-call form saves requests as individual JSON files in
+`.data/call-requests/`. Set `AIMT_CALL_REQUESTS_DIR` to a private,
+persistent writable directory to store them elsewhere. Requests are
+available there for manual follow-up.
+
+Authentication, payments, live scheduling, and promo validation require
+service integrations.

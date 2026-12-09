@@ -1,0 +1,281 @@
+:root {
+  --aimt-electric-blue: #2c5cfa;
+  --aimt-vibrant-purple: #8f42fa;
+  --aimt-midnight-ink: #010610;
+  --aimt-white: #fff;
+  --aimt-off-white: #f8f8fa;
+  --aimt-soft-lavender: #bebffc;
+  --aimt-bright-blue: #4095fa;
+  --aimt-royal-violet: #5846f6;
+  --aimt-hero-blue: #17358f;
+  --aimt-hero-purple: #351264;
+
+  /* These token names are read by the existing styles and animation bundles. */
+  --color-brand-ink: var(--aimt-midnight-ink);
+  --color-brand-void: var(--aimt-midnight-ink);
+  --color-brand-paper: var(--aimt-off-white);
+  --color-brand-orange: var(--aimt-electric-blue);
+  --color-brand-orange-deep: var(--aimt-royal-violet);
+  --ground-hero-1: var(--aimt-hero-blue);
+  --ground-hero-2: var(--aimt-hero-purple);
+  --ground-hero-3: var(--aimt-electric-blue);
+  --ground-hero-4: var(--aimt-vibrant-purple);
+  --ground-deep-2: var(--aimt-midnight-ink);
+  --ground-deep-3: var(--aimt-electric-blue);
+  --ground-deep-4: var(--aimt-vibrant-purple);
+  --ground-linen-1: var(--aimt-off-white);
+  --ground-linen-3: var(--aimt-off-white);
+  --ground-paper-4: var(--aimt-off-white);
+  --sweep-1: var(--aimt-bright-blue);
+  --sweep-2: var(--aimt-electric-blue);
+  --sweep-3: var(--aimt-royal-violet);
+  --sweep-4: var(--aimt-vibrant-purple);
+  --tile-presence-1: var(--aimt-hero-blue);
+  --tile-presence-2: var(--aimt-hero-purple);
+  --tile-presence-3: var(--aimt-electric-blue);
+  --tile-presence-4: var(--aimt-vibrant-purple);
+  --tile-presence-flat: var(--aimt-hero-blue);
+  --tile-croissance-1: var(--tile-presence-1);
+  --tile-croissance-2: var(--tile-presence-2);
+  --tile-croissance-3: var(--tile-presence-3);
+  --tile-croissance-4: var(--tile-presence-4);
+  --tile-croissance-flat: var(--tile-presence-flat);
+  --tile-partenaire-1: var(--tile-presence-1);
+  --tile-partenaire-2: var(--tile-presence-2);
+  --tile-partenaire-3: var(--tile-presence-3);
+  --tile-partenaire-4: var(--tile-presence-4);
+  --tile-partenaire-flat: var(--tile-presence-flat);
+}
+
+html:not([data-ground-live]) .hero-section[data-section='hero'] {
+  background: linear-gradient(120deg, var(--aimt-hero-blue), var(--aimt-hero-purple));
+}
+
+@media (forced-colors: none) {
+  .hero-section[data-section='hero'] .hero-growth {
+    color: var(--aimt-soft-lavender);
+  }
+}
+
+@supports (background-clip: text) {
+  @media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+    .hero-section[data-section='hero'] .hero-growth {
+      background-color: var(--aimt-soft-lavender);
+      background-image: linear-gradient(
+        100deg,
+        var(--aimt-soft-lavender) 40%,
+        var(--aimt-off-white) 50%,
+        var(--aimt-soft-lavender) 60%
+      );
+      color: transparent;
+    }
+  }
+}
+
+.option-card .option-media[data-halftone-on] {
+  background: linear-gradient(135deg, #828282, #545454);
+}
+
+.site-header .header-brand {
+  --aimt-logo-lettering: var(--aimt-midnight-ink);
+  --aimt-logo-edge: rgb(255 255 255 / 55%);
+  inline-size: 136px;
+  block-size: 72px;
+  mix-blend-mode: normal;
+  transition: translate 420ms ease, opacity 360ms ease;
+}
+
+[data-aimt-logo-scrolled-away] .site-header .header-brand:not(:focus-visible) {
+  translate: 0 calc(-100% - var(--header-inset) - var(--safe-t) - 8px);
+  opacity: 0;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header .header-brand {
+    transition: none;
+  }
+}
+
+.site-header .header-actions > .header-control:not([data-header-item='contact']),
+.site-header .header-fallback {
+  display: none;
+}
+
+.no-js .site-header > .header-toolbar[role='presentation'] {
+  display: block;
+}
+
+.site-header .header-brand[data-aimt-logo-tone='light'],
+html:has([data-section='hero']) .site-header .header-brand:not([data-aimt-logo-tone]) {
+  --aimt-logo-lettering: var(--aimt-white);
+  --aimt-logo-edge: rgb(1 6 16 / 55%);
+}
+
+.site-header .header-brand .header-logo {
+  inline-size: 128px;
+  block-size: 100%;
+  mask: none;
+  -webkit-mask: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  position: relative;
+  filter: drop-shadow(0 0 1px var(--aimt-logo-edge));
+}
+
+.header-logo::before,
+.header-logo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.header-logo::before {
+  background: url('/aimt-logo.png') center / contain no-repeat;
+  clip-path: inset(0 0 54% 0);
+}
+
+.header-logo::after {
+  background: var(--aimt-logo-lettering);
+  -webkit-mask: url('/aimt-logo.png') center / contain no-repeat;
+  mask: url('/aimt-logo.png') center / contain no-repeat;
+  clip-path: inset(46% 0 0);
+}
+
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .site-header .header-brand .header-logo {
+    filter: none;
+  }
+
+  .header-logo::after {
+    background: transparent;
+    -webkit-backdrop-filter: blur(10px) grayscale(1) contrast(100) brightness(.99) invert(1);
+    backdrop-filter: blur(10px) grayscale(1) contrast(100) brightness(.99) invert(1);
+  }
+}
+
+@media (forced-colors: active) {
+  .header-logo::after {
+    forced-color-adjust: none;
+    background: CanvasText;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+.login-home[aria-label] svg.login-mark {
+  inline-size: 128px;
+  block-size: 72px;
+  background: url('/aimt-logo.png') center / contain no-repeat;
+}
+
+.footer-profile .footer-profile-studio,
+footer[data-surface='void'] .footer-profile .footer-profile-studio {
+  background: var(--aimt-white) url('/aimt-logo.png') center / 87% auto no-repeat;
+}
+
+/* Retain the SVG nodes that the compiled components hydrate. */
+.header-logo .h-logo,
+.login-mark > path,
+.footer-profile-studio .h-logo {
+  opacity: 0;
+}
+
+.project-card > .button-reach:is(:hover, :focus-visible) > .action-button[data-button='secondary'] {
+  --button-fill: var(--aimt-electric-blue);
+}
+
+.plan-tile-copy .plan-title-row > .text-heading {
+  font-size: calc(var(--text-heading) * 1.32);
+}
+
+.plan-card .plan-title-row > [data-badge] {
+  background: var(--aimt-soft-lavender);
+  color: var(--aimt-midnight-ink);
+}
+
+#options .section-dot {
+  background-color: var(--aimt-vibrant-purple);
+}
+
+.footer-column a:is(:hover, :focus-visible) {
+  text-decoration: underline var(--aimt-vibrant-purple);
+  text-underline-offset: .2em;
+}
+
+.plan-tile-copy > .plan-description {
+  font-size: calc(var(--text-body) * 1.28);
+  line-height: 1.22;
+}
+
+.plan-details > :is(.feature-lead, .feature-list) {
+  font-size: calc(var(--text-body) * 1.14);
+  line-height: 1.22;
+}
+
+[data-section='subscription'] .desktop-summary > .sticky-panel {
+  /* Fit the recap under the header when possible. A taller recap scrolls
+     with the page until its total reaches the bottom of the viewport. */
+  inset-block-start: min(
+    var(--header-clearance),
+    calc(100dvh - var(--header-inset) - var(--aimt-recap-height, 0px))
+  );
+  max-block-size: none;
+  overflow: visible;
+}
+
+[data-portfolio-intro] {
+  padding-block: clamp(2.75rem, 8vw, 7rem) clamp(1.5rem, 4vw, 3.5rem);
+}
+
+[data-section='portfolio'] [data-gallery-slot] {
+  --slot-well: var(--aimt-soft-lavender);
+  --slot-ink: var(--aimt-midnight-ink);
+  --slot-soft: var(--aimt-hero-blue);
+  --slot-ring: var(--aimt-hero-blue);
+  background: var(--slot-well);
+}
+
+[data-gallery-slot] .slot-icon {
+  filter: brightness(0);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-scrolly-live][data-halftone-live]:not([data-gallery-dead]) [data-portfolio-intro] {
+    max-inline-size: min(100%, 52rem);
+    padding-block: 0;
+    color: var(--aimt-midnight-ink);
+    font-size: clamp(1.75rem, 4.6vw, 4.5rem);
+    opacity: var(--portfolio-intro-opacity, 0);
+  }
+}
+
+.portfolio-card-links {
+  display: none;
+  position: absolute;
+  inset: 0 0 auto;
+  block-size: var(--lvh);
+  z-index: 3;
+  pointer-events: none;
+}
+
+[data-scrolly-live][data-halftone-live][data-gallery-live] .portfolio-card-links {
+  display: block;
+}
+
+.portfolio-card-links > :not([hidden]) {
+  position: absolute;
+  inset: 0;
+  pointer-events: auto;
+}
+
+.portfolio-card-links > a:focus-visible {
+  background: rgb(44 92 250 / 22%);
+}
+
+@media (prefers-reduced-motion: reduce), print {
+  [data-scrolly-live][data-halftone-live][data-gallery-live] .portfolio-card-links {
+    display: none;
+  }
+}

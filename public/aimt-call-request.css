@@ -1,0 +1,204 @@
+@font-face {
+  font-family: 'Call Request Grotesk';
+  src: url('/fonts/OverusedGrotesk-Book.woff2') format('woff2');
+  font-display: swap;
+}
+
+.call-request-dialog,
+.call-request-page {
+  color: var(--aimt-midnight-ink);
+  font-family: 'Call Request Grotesk', system-ui, sans-serif;
+}
+
+.call-request-dialog {
+  position: fixed;
+  inset: 0;
+  width: min(36rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  padding: 0;
+  margin: auto;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 1.5rem;
+  background: var(--aimt-white);
+  box-shadow: 0 1.5rem 5rem #01061038;
+}
+
+.call-request-dialog::backdrop {
+  background: #010610a8;
+}
+
+.call-request-page {
+  margin: 0;
+  background: var(--aimt-off-white);
+}
+
+.landing-call-cta {
+  position: relative;
+  z-index: 1;
+}
+
+.landing-call-cta[data-landing-cta='portfolio'] {
+  display: flex;
+  justify-content: center;
+  padding: clamp(1rem, 3vw, 2.5rem) 1rem clamp(2rem, 5vw, 4rem);
+}
+
+.landing-call-cta[data-landing-cta='offer'] {
+  margin-block-start: clamp(1.25rem, 3vw, 2rem);
+}
+
+.landing-call-cta a {
+  display: inline-flex;
+  align-items: center;
+  gap: .75em;
+  min-block-size: 3rem;
+  padding: .65em 1.2em;
+  border-radius: 999px;
+  background: var(--aimt-electric-blue);
+  color: var(--aimt-white);
+  font-size: clamp(1rem, 1.4vw, 1.25rem);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.landing-call-cta a:hover {
+  background: var(--aimt-hero-blue);
+}
+
+.landing-call-cta a:focus-visible {
+  outline: 2px solid var(--aimt-hero-blue);
+  outline-offset: 3px;
+}
+
+.call-request-main {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: clamp(1rem, 5vw, 3rem) 1rem;
+}
+
+.call-request-home {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: fit-content;
+  margin-bottom: 1rem;
+  color: #1c3bb0;
+}
+
+.call-request-home img {
+  width: 92px;
+  height: auto;
+}
+
+.call-request-card {
+  position: relative;
+  box-sizing: border-box;
+  padding: clamp(1.25rem, 5vw, 2.25rem);
+  border-radius: inherit;
+  background: var(--aimt-white);
+}
+
+.call-request-page .call-request-card {
+  border-radius: 1.5rem;
+}
+
+.call-request-card :is(h1, h2) {
+  margin: 0;
+  font-size: clamp(1.75rem, 6vw, 2.5rem);
+  line-height: 1.1;
+  font-weight: 600;
+}
+
+.call-request-dialog h2 { margin-right: 2.5rem; }
+
+.call-request-description {
+  margin: .65rem 0 1.4rem;
+  color: #4a4f5b;
+  line-height: 1.45;
+}
+
+.call-request-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--aimt-soft-lavender);
+  color: var(--aimt-midnight-ink);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.call-request-close:hover {
+  background: var(--aimt-vibrant-purple);
+  color: var(--aimt-white);
+}
+
+.call-request-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .9rem 1rem;
+}
+
+@media (min-width: 34rem) {
+  .call-request-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .call-request-details { grid-column: 1 / -1; }
+}
+
+.call-request-fields label {
+  display: grid;
+  gap: .35rem;
+  font-size: .95rem;
+}
+
+.call-request-fields input,
+.call-request-fields textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: .65rem .75rem;
+  border: 1px solid #b9bdc9;
+  border-radius: .6rem;
+  background: var(--aimt-off-white);
+  color: inherit;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.call-request-fields textarea { resize: vertical; }
+
+.call-request-card :is(button, input, textarea):focus-visible,
+.call-request-home:focus-visible {
+  outline: 2px solid var(--aimt-electric-blue);
+  outline-offset: 2px;
+}
+
+.call-request-submit {
+  width: 100%;
+  min-height: 3rem;
+  margin-top: 1.25rem;
+  padding: .65rem 1rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--aimt-electric-blue);
+  color: var(--aimt-white);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.call-request-submit:hover:not(:disabled) { background: #214bd8; }
+.call-request-submit:disabled { opacity: .65; cursor: wait; }
+
+.call-request-status {
+  margin: .9rem 0 0;
+  color: #16603a;
+  line-height: 1.4;
+}
+
+.call-request-status:empty { margin: 0; }
+.call-request-status[data-error] { color: #a5232c; }

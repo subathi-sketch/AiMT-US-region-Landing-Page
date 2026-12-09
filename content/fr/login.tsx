@@ -12,21 +12,13 @@ export default function Page() {
         {"\n    "}
         <Comment>{" The mark in the tab: the SVG follows the browser's colour scheme\n         (ink on light, white on dark); the ICO — listed first, with a size,\n         so Chromium still prefers the SVG — is what Safari takes. "}</Comment>
         {"\n    "}
-        <link rel="icon" href="../favicon.ico" sizes="32x32" />
+        <link rel="icon" href="/icons/app/favicon-96.png" type="image/png" sizes="96x96" />
+        <link rel="apple-touch-icon" href="/icons/app/apple-touch-icon.png" sizes="180x180" />
+        <link rel="manifest" href="/site.webmanifest" />
         {"\n    "}
-        <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+        <meta name="application-name" content="AiMT" />
         {"\n    "}
-        <link rel="icon" href="../icons/app/favicon-96.png" type="image/png" sizes="96x96" />
-        {"\n    "}
-        <link rel="apple-touch-icon" href="../icons/app/apple-touch-icon.png" sizes="180x180" />
-        {"\n    "}
-        <link rel="mask-icon" href="../icons/app/safari-pinned-tab.svg" color="#1c1c1c" />
-        {"\n    "}
-        <link rel="manifest" href="../site.webmanifest" />
-        {"\n    "}
-        <meta name="application-name" content="SYBIOSME" />
-        {"\n    "}
-        <meta name="apple-mobile-web-app-title" content="SYBIOSME" />
+        <meta name="apple-mobile-web-app-title" content="AiMT" />
         {"\n    "}
         <meta name="theme-color" content="#1c1c1c" media="(prefers-color-scheme: dark)" />
         {"\n    "}
@@ -88,6 +80,8 @@ export default function Page() {
         {"\n\t\t"}
         <link href="../_app/immutable/assets/26.DygXnCkd.css" rel="stylesheet" disabled="" media="(max-width: 0)" />
         {"\n  "}
+        <link rel="stylesheet" href="/aimt-brand.css" />
+        <script type="module" src="/aimt-logo-contrast.js" />
       </head>
       {"\n  "}
       <Comment>{" No preload attribute on the body: SvelteKit would register a `touchstart`\n       listener on it, and one touch listener makes WebKit walk the whole render\n       tree for touch regions after every layout. The portal opts in below. "}</Comment>
@@ -111,7 +105,7 @@ export default function Page() {
               <main class="login-column svelte-u8kflf" id="main">
                 <Comment>{""}</Comment>
                 <section class="p-card  svelte-3z51hp" data-padding="default" aria-labelledby="login-title">
-                  <a class="login-home svelte-hsv0qk" href="/fr" aria-label="SYBIOSME, retour au site">
+                  <a class="login-home svelte-hsv0qk" href="/fr" aria-label="AiMT, retour au site">
                     <svg
                       class="h-logo w-auto login-mark"
                       viewBox="0 0 56.9 47.9"
