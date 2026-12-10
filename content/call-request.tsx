@@ -37,7 +37,7 @@ const copy = {
   },
 };
 
-export function LandingCallToAction({ locale, placement }: { locale: Locale; placement: 'portfolio' | 'offer' }) {
+export function LandingCallToAction({ locale, placement }: { locale: Locale; placement: 'pricing' | 'offer' }) {
   return (
     <div class="landing-call-cta" data-landing-cta={placement}>
       <a href={`/${locale}/book`}>{copy[locale].title}<span aria-hidden="true">→</span></a>

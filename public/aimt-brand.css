@@ -198,6 +198,11 @@ footer[data-surface='void'] .footer-profile .footer-profile-studio {
   background-color: var(--aimt-vibrant-purple);
 }
 
+.footer-band > .commerce-shell {
+  justify-content: center;
+  text-align: center;
+}
+
 .footer-column a:is(:hover, :focus-visible) {
   text-decoration: underline var(--aimt-vibrant-purple);
   text-underline-offset: .2em;
@@ -242,6 +247,10 @@ footer[data-surface='void'] .footer-profile .footer-profile-studio {
 }
 
 @media (prefers-reduced-motion: no-preference) {
+  [data-scrolly-live][data-halftone-live]:not([data-gallery-dead]) [data-section='portfolio'] {
+    pointer-events: none;
+  }
+
   [data-scrolly-live][data-halftone-live]:not([data-gallery-dead]) [data-portfolio-intro] {
     max-inline-size: min(100%, 52rem);
     padding-block: 0;

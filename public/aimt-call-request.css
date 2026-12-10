@@ -35,18 +35,11 @@
 }
 
 .landing-call-cta {
-  position: relative;
-  z-index: 1;
+  padding-inline: var(--card-padding);
 }
 
-.landing-call-cta[data-landing-cta='portfolio'] {
-  display: flex;
-  justify-content: center;
-  padding: clamp(1rem, 3vw, 2.5rem) 1rem clamp(2rem, 5vw, 4rem);
-}
-
-.landing-call-cta[data-landing-cta='offer'] {
-  margin-block-start: clamp(1.25rem, 3vw, 2rem);
+.landing-call-cta[data-landing-cta='pricing'] {
+  margin-block-end: clamp(1.5rem, 3vw, 2.5rem);
 }
 
 .landing-call-cta a {

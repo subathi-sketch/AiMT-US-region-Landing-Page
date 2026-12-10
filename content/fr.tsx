@@ -1822,8 +1822,6 @@ export default function Page() {
                       </div>
                     </div>
                   </div>
-                    {" "}
-                    <LandingCallToAction locale="fr" placement="portfolio" />
                 </section>
                 <Comment>{""}</Comment>
                 {" "}
@@ -1855,6 +1853,8 @@ export default function Page() {
                         </h2>
                       </header>
                       <Comment>{""}</Comment>
+                      {" "}
+                      <LandingCallToAction locale="fr" placement="pricing" />
                     </div>
                     {" "}
                     <fieldset class="subscription-content" aria-label="Votre commande">
